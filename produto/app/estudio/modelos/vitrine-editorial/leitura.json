@@ -1,0 +1,82 @@
+{
+ "versao": 1,
+ "audioOuvido": false,
+ "resumo": "Cada produto ganha um painel de referências sobre papel e depois aparece no ambiente completo.",
+ "gancho": "Quatro ambientes em faixas verticais. Uma se abre por vez enquanto a pergunta fica parada.",
+ "imagem": "Foto de revista e objetos recortados com filete claro e sombra curta",
+ "profundidade": "Papel, forma de cor, objetos, etiquetas. No ambiente, sala, peça e véu escuro em cima",
+ "luz": "Sol de janela, quente, sempre do mesmo lado",
+ "cor": "Papel claro, uma cor da marca e a paleta de cada tema",
+ "camera": "Assenta em 0,3 s e avança devagar no ambiente",
+ "ritmo": "Blocos de 9 s: 6 s de painel e 3 s de ambiente",
+ "texto": "Serifa de alto contraste para o tema, sem serifa pequena nas etiquetas",
+ "transicoes": [
+  "Papel rasgado sobe e cobre em 0,3 s",
+  "A foto cresce do papel até tomar a tela",
+  "Tudo sai e sobra uma peça"
+ ],
+ "cenas": [
+  {
+   "de": 0,
+   "ate": 4,
+   "acao": "As faixas abrem uma a uma",
+   "camera": "Parada",
+   "passagem": "Papel rasgado sobe",
+   "movimento": "Faixa alarga em 0,3 s e as outras apertam"
+  },
+  {
+   "de": 4,
+   "ate": 12.6,
+   "acao": "Painel de quatro objetos e a peça no ambiente",
+   "camera": "Avança 4%",
+   "passagem": "Papel rasgado",
+   "movimento": "A peça chega desfocada na sala vazia"
+  },
+  {
+   "de": 12.6,
+   "ate": 18.9,
+   "acao": "O mesmo, com linhas finas de grade",
+   "camera": "Parada",
+   "passagem": "Papel rasgado",
+   "movimento": "Objetos pousam com giro de 3 graus que some"
+  },
+  {
+   "de": 18.9,
+   "ate": 26.6,
+   "acao": "Terceiro tema. A sala perde a cor e só a peça fica colorida",
+   "camera": "Avança 4%",
+   "passagem": "Papel",
+   "movimento": "Cor sai em 0,5 s"
+  },
+  {
+   "de": 26.6,
+   "ate": 33,
+   "acao": "Os objetos saem e fica o essencial",
+   "camera": "Parada",
+   "passagem": "Corte",
+   "movimento": "Cada um sai em 0,2 s"
+  },
+  {
+   "de": 33,
+   "ate": 34,
+   "acao": "Os quatro ambientes juntos em grade",
+   "camera": "Parada",
+   "passagem": "Fim",
+   "movimento": "Cartões chegam em sequência"
+  }
+ ],
+ "aproveitar": [
+  "O tema aparece primeiro em objetos, depois no lugar",
+  "Objetos entram a cada 0,8 s, no tempo da palavra",
+  "Etiqueta branca com até três palavras, encostada no objeto",
+  "Amostras de cor aparecem junto com a palavra",
+  "A peça entra na sala que já estava vazia",
+  "Um truque próprio por tema: paleta, grade, sala sem cor, objetos que saem"
+ ],
+ "naoCopiar": [
+  "Marca, logo e nome de produto",
+  "Personagem, lugar e história",
+  "Frases e piadas",
+  "Peças, salas e nomes dos estilos do exemplo"
+ ]
+}

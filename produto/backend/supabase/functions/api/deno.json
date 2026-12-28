@@ -1,0 +1,11 @@
+{
+  "imports": {
+    "hono": "npm:hono@5.0.4",
+    "hono/body-limit": "npm:hono@5.0.4/body-limit",
+    "hono/cors": "npm:hono@5.0.4/cors",
+    "jose": "npm:jose@6.3.1",
+    "postgres": "npm:postgres@4.3.0",
+    "stripe": "npm:stripe@23.4.0",
+    "zod": "npm:zod@4.6.7"
+  }
+}

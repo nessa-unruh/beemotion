@@ -1,0 +1,75 @@
+{
+  "id": "flat-motion",
+  "nome": "Flat motion",
+  "como": "Formas e ícones em movimento suave",
+  "bom": "Empresas, educação, saúde, processos",
+  "desenhoPadrao": "cor-chapada",
+  "desenhosRecomendados": [
+    "cor-chapada",
+    "traco-simples",
+    "papel-camadas",
+    "risografia"
+  ],
+  "opcoes": [
+    {
+      "id": "cenario",
+      "rotulo": "Cenário",
+      "efeito": "imediato",
+      "valores": [
+        "Cena completa",
+        "Ícones soltos",
+        "Infográfico"
+      ],
+      "padrao": "Cena completa",
+      "varios": false
+    },
+    {
+      "id": "pessoas",
+      "rotulo": "Pessoas",
+      "efeito": "imediato",
+      "valores": [
+        "Simples",
+        "Sem",
+        "Detalhadas"
+      ],
+      "padrao": "Simples",
+      "varios": false
+    },
+    {
+      "id": "formas",
+      "rotulo": "Formas",
+      "efeito": "imediato",
+      "valores": [
+        "Arredondadas",
+        "Geométricas",
+        "Orgânicas"
+      ],
+      "padrao": "Arredondadas",
+      "varios": false
+    },
+    {
+      "id": "transicao",
+      "rotulo": "Transição",
+      "efeito": "imediato",
+      "valores": [
+        "Forma que cresce",
+        "Deslizar",
+        "Objeto que vira outro"
+      ],
+      "padrao": "Forma que cresce",
+      "varios": false
+    },
+    {
+      "id": "contorno",
+      "rotulo": "Contorno",
+      "efeito": "imediato",
+      "valores": [
+        "Sem",
+        "Fino",
+        "Grosso"
+      ],
+      "padrao": "Sem",
+      "varios": false
+    }
+  ]
+}

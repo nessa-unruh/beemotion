@@ -1,0 +1,184 @@
+{
+ "versao": 1,
+ "audioOuvido": false,
+ "resumo": "Um idoso só quer dormir, os barulhos se acumulam e um fone resolve tudo. Funciona porque cada ação tem causa visível, o exagero cresce até a metade e o silêncio vira a piada.",
+ "gancho": "0 a 2,1 s: ronco com o quadro já entortando, texto curto acima da cabeça e, a 1,43 s, uma broca atravessa a parede. O problema é entendido sem som.",
+ "imagem": "Desenho com volume, pele e tecido detalhados, traço de caricatura. Uma imagem recortada por emoção, no mesmo lugar da tela.",
+ "profundidade": "Quatro planos: parede, personagem, partículas e objetos desfocados na frente, cada um com velocidade própria.",
+ "luz": "Luz quente lateral de janela sobre ambiente azul esverdeado. No produto, raios quentes saem de trás dele.",
+ "cor": "Azul esverdeado escuro no fundo, vermelho na poltrona e amarelo como destaque no produto e na palavra principal.",
+ "camera": "Aproxima devagar na espera, treme no impacto, corta para close no susto e no alívio, e corre entre as partes do produto.",
+ "ritmo": "Média de 2,5 s por corte. Acúmulo a cada 1,2 s entre 3 e 7 s, parada seca aos 7,9 s, respiro de 19,5 a 21 s e final parado.",
+ "texto": "De uma a cinco palavras, no terço de cima, entrada palavra por palavra. Uma palavra em destaque. Etiqueta fixa nas partes do produto.",
+ "transicoes": [
+  "Corte seco no pico do susto",
+  "Luz da caixa cobre o quadro antes da troca",
+  "Poeira esconde a troca do cenário inteiro pelo destruído",
+  "Escurece e clareia para o final"
+ ],
+ "cenas": [
+  {
+   "de": 0,
+   "ate": 2.13,
+   "comeca": "Homem ronca na poltrona, plano inteiro",
+   "termina": "Pulo de susto com a broca na parede",
+   "acao": "A parede treme, o quadro entorta e a broca atravessa",
+   "planos": [
+    "fundo: parede com quadro e janela",
+    "assunto: personagem na poltrona",
+    "frente: poeira e objetos desfocados"
+   ],
+   "camera": "Aproxima devagar e treme no impacto",
+   "passagem": "Corte seco para o rosto",
+   "texto": "Ele só queria dormir.",
+   "movimento": "Quadro avisa 0,4 s antes, a broca entra em poucos quadros e as palavras voam para os lados"
+  },
+  {
+   "de": 2.13,
+   "ate": 3,
+   "comeca": "Close do grito",
+   "termina": "Tijolos passam na frente do rosto",
+   "acao": "Reage ao susto",
+   "planos": [
+    "fundo: sala fora de foco",
+    "assunto: rosto",
+    "frente: tijolos"
+   ],
+   "camera": "Close com tremor que diminui",
+   "passagem": "Corte seco",
+   "texto": "",
+   "movimento": "O rosto entra maior e assenta, os tijolos abrem o quadro"
+  },
+  {
+   "de": 3,
+   "ate": 7.8,
+   "comeca": "Vizinha com furadeira entra borrada pela esquerda",
+   "termina": "Grito com o travesseiro nos ouvidos",
+   "acao": "Furadeira, trombone e cachorro entram e se acumulam",
+   "planos": [
+    "fundo: parede com quadro e janela",
+    "assunto: personagem na poltrona",
+    "frente: poeira e objetos desfocados"
+   ],
+   "camera": "Salta a cada som e fecha no grito",
+   "passagem": "Parada seca",
+   "texto": "A furadeira. O trombone. O cachorro! SILÊNCIO!",
+   "movimento": "Cada entrada tem desfoque, passa do ponto e assenta. O homem encolhe junto"
+  },
+  {
+   "de": 7.8,
+   "ate": 12,
+   "comeca": "Personagem sozinho, surpreso",
+   "termina": "Fone paira sobre as mãos",
+   "acao": "Caixa cai no colo, abre e a luz mostra o fone",
+   "planos": [
+    "fundo: parede com quadro e janela",
+    "assunto: personagem na poltrona",
+    "frente: poeira e objetos desfocados"
+   ],
+   "camera": "Aproxima na abertura até a luz tomar o quadro",
+   "passagem": "O fone sobe para o centro",
+   "texto": "Até que chegou uma caixa.",
+   "movimento": "A caixa aparece antes do contato, o corpo afunda e solta poeira"
+  },
+  {
+   "de": 12,
+   "ate": 17.2,
+   "comeca": "Fone se abre em partes",
+   "termina": "Fone fechado com lascas de luz",
+   "acao": "Cada parte fica nítida por vez",
+   "planos": [
+    "fundo: raios quentes",
+    "assunto: parte da vez",
+    "frente: próxima parte desfocada"
+   ],
+   "camera": "Corre de uma parte para a outra em saltos curtos",
+   "passagem": "As partes se fecham com um estalo",
+   "texto": "Almofada macia, Alto-falante, Placa com microfone, Concha externa",
+   "movimento": "Saltos de 0,2 s e leitura de 0,6 a 1 s, a etiqueta fica no mesmo lugar"
+  },
+  {
+   "de": 17.2,
+   "ate": 20.87,
+   "comeca": "Homem recebe o fone",
+   "termina": "Close sorrindo de olhos fechados",
+   "acao": "Coloca o fone e relaxa",
+   "planos": [
+    "fundo: parede com quadro e janela",
+    "assunto: personagem na poltrona",
+    "frente: poeira e objetos desfocados"
+   ],
+   "camera": "Desacelera e corta para close",
+   "passagem": "Corte seco",
+   "texto": "E o mundo... calou.",
+   "movimento": "Troca de pose em 2 ou 3 quadros coberta pelo movimento, depois quase nada se mexe"
+  },
+  {
+   "de": 20.87,
+   "ate": 24.07,
+   "comeca": "Parede começa a cair",
+   "termina": "Vizinhos paralisados no buraco",
+   "acao": "A parede desaba e ele não percebe",
+   "planos": [
+    "fundo: buraco e vizinhos",
+    "assunto: homem tranquilo",
+    "frente: tijolos caindo"
+   ],
+   "camera": "Parada, com tremor curto",
+   "passagem": "Corte para close",
+   "texto": "A parede caiu. Ele nem viu.",
+   "movimento": "Tijolos caem rápido e a poeira demora a baixar, o homem não reage"
+  },
+  {
+   "de": 24.07,
+   "ate": 26.97,
+   "comeca": "Close com um olho aberto",
+   "termina": "Volta à calma com vizinhos sem graça",
+   "acao": "Levanta uma concha, o barulho volta, e solta",
+   "planos": [
+    "fundo: parede com quadro e janela",
+    "assunto: personagem na poltrona",
+    "frente: poeira e objetos desfocados"
+   ],
+   "camera": "Close e volta ao plano inteiro",
+   "passagem": "Escurece",
+   "texto": "",
+   "movimento": "A mesma sala alterna entre caos e calma, com a mudança em um corte"
+  },
+  {
+   "de": 26.97,
+   "ate": 30.51,
+   "comeca": "Sala escura",
+   "termina": "Todos dormem com fone",
+   "acao": "A turma que fazia barulho dorme aos pés dele",
+   "planos": [
+    "fundo: parede com quadro e janela",
+    "assunto: personagem na poltrona",
+    "frente: poeira e objetos desfocados"
+   ],
+   "camera": "Quase parada",
+   "passagem": "Fim",
+   "texto": "Shhh.",
+   "movimento": "Só respiração, letras de sono e poeira"
+  }
+ ],
+ "aproveitar": [
+  "Dar um aviso pequeno do problema de 0,3 a 0,5 s antes do impacto principal, ainda dentro dos 2 primeiros segundos",
+  "Cortar para o close em até 0,7 s depois do impacto, no pico da reação",
+  "Acumular três elementos, um a cada 1,2 s, sem tirar os anteriores do quadro",
+  "Depois do ponto mais cheio, parar tudo em um corte e deixar o quadro vazio por 0,5 s",
+  "Trocar de pose em 2 ou 3 quadros, escondida por impacto, poeira ou objeto na frente",
+  "Manter um móvel fixo no lugar enquanto o corpo muda de pose, para a troca parecer movimento",
+  "Mostrar uma parte do produto por vez, nítida, com as outras desfocadas, em saltos de 0,2 s e leitura de 0,6 a 1 s",
+  "Deixar a etiqueta sempre no mesmo ponto e trocar só a palavra",
+  "Colocar a virada entre 65% e 80% do vídeo, com o maior acontecimento e o personagem sem reagir",
+  "Baixar o volume a menos de um quarto no momento em que a solução funciona",
+  "Terminar com o resultado do conflito resolvido e uma palavra só na tela",
+  "Reservar o amarelo de destaque para o produto e para a palavra principal"
+ ],
+ "naoCopiar": [
+  "O personagem, a poltrona e a sala",
+  "Os vizinhos, a furadeira, o trombone e o cachorro",
+  "As frases e o final com todos dormindo"
+ ]
+}

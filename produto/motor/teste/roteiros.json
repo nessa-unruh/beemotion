@@ -1,0 +1,641 @@
+{
+ "hamburguer": {
+  "estilo": "produto-camadas",
+  "paleta": "brasa",
+  "nomes": {
+   "produto-pao-base": "c-pao-base",
+   "produto-alface": "c-alface",
+   "produto-carne": "c-carne",
+   "produto-queijo": "c-queijo",
+   "produto-tomate": "c-tomate",
+   "produto-cebola": "c-cebola",
+   "produto-picles": "c-picles",
+   "produto-pao-topo": "c-pao-topo"
+  },
+  "roteiro": {
+   "titulo": "Por dentro do hambúrguer",
+   "produto": {
+    "nome": "Hambúrguer",
+    "camadas": [
+     {
+      "id": "pao-base",
+      "nome": "Pão tostado",
+      "beneficio": "Segura o molho"
+     },
+     {
+      "id": "alface",
+      "nome": "Alface",
+      "beneficio": "Crocante até o fim"
+     },
+     {
+      "id": "carne",
+      "nome": "Carne",
+      "beneficio": "Selada na chapa"
+     },
+     {
+      "id": "queijo",
+      "nome": "Queijo",
+      "beneficio": "Derrete em cima"
+     },
+     {
+      "id": "tomate",
+      "nome": "Tomate",
+      "beneficio": "Cortado na hora"
+     },
+     {
+      "id": "cebola",
+      "nome": "Cebola roxa",
+      "beneficio": "Doce e leve"
+     },
+     {
+      "id": "picles",
+      "nome": "Picles",
+      "beneficio": "O toque azedo"
+     },
+     {
+      "id": "pao-topo",
+      "nome": "Gergelim",
+      "beneficio": "Pão macio"
+     }
+    ]
+   },
+   "cenas": [
+    {
+     "id": "c1",
+     "linha": "O segredo está",
+     "destaque": "no meio.",
+     "fala": "O segredo de um bom hambúrguer está no meio."
+    },
+    {
+     "id": "c2",
+     "linha": "Cada camada tem",
+     "destaque": "um papel.",
+     "fala": "Cada camada tem um papel, do pão tostado ao gergelim."
+    },
+    {
+     "id": "c3",
+     "linha": "Tudo começa pela",
+     "destaque": "carne.",
+     "fala": "Tudo começa pela carne, selada na chapa."
+    },
+    {
+     "id": "c4",
+     "linha": "Agora monte",
+     "destaque": "o seu.",
+     "fala": "Agora é com você. Monte o seu."
+    }
+   ]
+  }
+ },
+ "templo": {
+  "estilo": "documentario-25d",
+  "paleta": "girassol",
+  "nomes": {
+   "c1": "explorador",
+   "c1-fundo": "fundo-templo",
+   "c2": "estatua",
+   "c3": "explorador",
+   "c4": "estatua",
+   "c4-fundo": "fundo-templo"
+  },
+  "roteiro": {
+   "titulo": "A porta do templo",
+   "cenas": [
+    {
+     "id": "c1",
+     "linha": "Uma porta fechada por",
+     "destaque": "séculos.",
+     "imagem": "x",
+     "cenario": "x",
+     "fala": "Durante séculos, ninguém passou por esta porta."
+    },
+    {
+     "id": "c2",
+     "linha": "Do outro lado,",
+     "destaque": "um rosto.",
+     "imagem": "x",
+     "fala": "Do outro lado, havia um rosto de pedra."
+    },
+    {
+     "id": "c3",
+     "linha": "Quem entrou primeiro",
+     "destaque": "não voltou.",
+     "imagem": "x",
+     "cenario": "c1",
+     "fala": "Quem entrou primeiro não voltou para contar."
+    },
+    {
+     "id": "c4",
+     "linha": "E a pergunta",
+     "destaque": "continua.",
+     "imagem": "x",
+     "cenario": "x",
+     "fala": "E a pergunta continua lá dentro."
+    }
+   ]
+  }
+ },
+ "atraso": {
+  "estilo": "cartoon-articulado",
+  "paleta": "girassol",
+  "nomes": {
+   "ator-beto": "cartoon"
+  },
+  "pontos": {
+   "beto": "cartoon"
+  },
+  "roteiro": {
+   "titulo": "Atrasado de novo",
+   "personagens": [
+    {
+     "id": "beto",
+     "nome": "Beto",
+     "descricao": "x"
+    }
+   ],
+   "cenas": [
+    {
+     "id": "c1",
+     "linha": "O despertador",
+     "destaque": "não tocou!",
+     "quem": "beto",
+     "fala": "O despertador não tocou!",
+     "atores": [
+      {
+       "quem": "beto",
+       "acao": "susto"
+      }
+     ]
+    },
+    {
+     "id": "c2",
+     "linha": "Banho, café,",
+     "destaque": "corre!",
+     "quem": "beto",
+     "fala": "Banho, café, corre!",
+     "atores": [
+      {
+       "quem": "beto",
+       "acao": "correr"
+      }
+     ]
+    },
+    {
+     "id": "c3",
+     "linha": "Espera aí.",
+     "destaque": "É domingo?",
+     "quem": "beto",
+     "fala": "Espera aí. Hoje é domingo?",
+     "atores": [
+      {
+       "quem": "beto",
+       "acao": "pensar"
+      }
+     ]
+    },
+    {
+     "id": "c4",
+     "linha": "Volta para",
+     "destaque": "a cama.",
+     "quem": "beto",
+     "fala": "Volta para a cama!",
+     "atores": [
+      {
+       "quem": "beto",
+       "acao": "comemorar"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "raposa": {
+  "estilo": "animacao-classica",
+  "paleta": "girassol",
+  "nomes": {
+   "ator-lia": "menina",
+   "ator-rapo": "raposa",
+   "c1-fundo": "fundo-floresta"
+  },
+  "pontos": {
+   "lia": "menina",
+   "rapo": "raposa"
+  },
+  "opcoes": {
+   "genero": "aventura"
+  },
+  "roteiro": {
+   "titulo": "Lia e a raposa",
+   "personagens": [
+    {
+     "id": "lia",
+     "nome": "Lia",
+     "descricao": "x"
+    },
+    {
+     "id": "rapo",
+     "nome": "Raposa",
+     "descricao": "x"
+    }
+   ],
+   "cenas": [
+    {
+     "id": "c1",
+     "linha": "Lia entrou na",
+     "destaque": "floresta.",
+     "fala": "Naquela noite, Lia entrou sozinha na floresta.",
+     "cenario": "x",
+     "atores": [
+      {
+       "quem": "lia",
+       "acao": "andar"
+      }
+     ]
+    },
+    {
+     "id": "c2",
+     "linha": "Alguém passou",
+     "destaque": "correndo.",
+     "fala": "De repente, alguém passou correndo.",
+     "cenario": "c1",
+     "atores": [
+      {
+       "quem": "rapo",
+       "acao": "correr"
+      }
+     ]
+    },
+    {
+     "id": "c3",
+     "linha": "Era só uma",
+     "destaque": "raposa.",
+     "fala": "Era só uma raposa, com frio.",
+     "cenario": "c1",
+     "atores": [
+      {
+       "quem": "lia",
+       "acao": "falar"
+      },
+      {
+       "quem": "rapo",
+       "acao": "parado"
+      }
+     ]
+    },
+    {
+     "id": "c4",
+     "linha": "E as duas seguiram",
+     "destaque": "juntas.",
+     "fala": "E as duas seguiram juntas.",
+     "cenario": "c1",
+     "atores": [
+      {
+       "quem": "lia",
+       "acao": "andar"
+      },
+      {
+       "quem": "rapo",
+       "acao": "andar"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "caixa": {
+  "estilo": "animacao-classica",
+  "combinacao": {
+   "tipo": "animacao-produto",
+   "produto": "Caixa de som portátil redonda, com luz em volta e botões em cima",
+   "fotos": []
+  },
+  "paleta": "framboesa",
+  "desenho": "3d-cinema",
+  "opcoes": {
+   "genero": "comedia",
+   "personagens": "1"
+  },
+  "nomes": {
+   "ator-gel": "mascote",
+   "c1-fundo": "fundo-casa",
+   "produto": "s-inteira",
+   "produto-base": "s-base",
+   "produto-bateria": "s-bateria",
+   "produto-placa": "s-placa",
+   "produto-falante": "s-falante",
+   "produto-topo": "s-topo"
+  },
+  "pontos": {
+   "gel": "mascote"
+  },
+  "roteiro": {
+   "titulo": "A rua em silêncio",
+   "personagens": [
+    {
+     "id": "gel",
+     "nome": "Gelito",
+     "descricao": "Casquinha de sorvete com rosto, luvas e tênis brancos"
+    }
+   ],
+   "produto": {
+    "nome": "Caixa de som",
+    "inteiro": "Caixa de som portátil redonda, fechada, vista um pouco de cima",
+    "efeito": "nenhuma",
+    "detalhes": [
+     {
+      "id": "botoes",
+      "texto": "Botões em cima",
+      "ponto": [
+       0.5,
+       0.07
+      ]
+     },
+     {
+      "id": "tecido",
+      "texto": "Capa de tecido",
+      "ponto": [
+       0.5,
+       0.42
+      ]
+     },
+     {
+      "id": "luz",
+      "texto": "Luz em volta",
+      "ponto": [
+       0.5,
+       0.93
+      ]
+     }
+    ],
+    "camadas": [
+     {
+      "id": "base",
+      "nome": "Base",
+      "descricao": "Metade de baixo do corpo, isolado, na mesma luz e no mesmo ângulo das outras partes",
+      "largura": 1
+     },
+     {
+      "id": "bateria",
+      "nome": "Bateria",
+      "descricao": "Conjunto de baterias, isolado, na mesma luz e no mesmo ângulo das outras partes",
+      "largura": 0.78
+     },
+     {
+      "id": "placa",
+      "nome": "Placa",
+      "descricao": "Placa de circuito, isolado, na mesma luz e no mesmo ângulo das outras partes",
+      "largura": 0.82
+     },
+     {
+      "id": "falante",
+      "nome": "Alto-falante",
+      "descricao": "Alto-falante redondo, isolado, na mesma luz e no mesmo ângulo das outras partes",
+      "largura": 0.86
+     },
+     {
+      "id": "topo",
+      "nome": "Botões",
+      "descricao": "Metade de cima, com os botões, isolado, na mesma luz e no mesmo ângulo das outras partes",
+      "largura": 1
+     }
+    ]
+   },
+   "cenas": [
+    {
+     "id": "c1",
+     "linha": "A rua estava",
+     "destaque": "em silêncio.",
+     "fala": "A rua estava em silêncio.",
+     "cenario": "Casa em rua chuvosa à noite, com uma janela acesa",
+     "atores": [
+      {
+       "quem": "gel",
+       "acao": "triste"
+      }
+     ],
+     "movimento": "Gelito encolhe os ombros na chuva",
+     "quem": "narrador"
+    },
+    {
+     "id": "c2",
+     "linha": "Até que ela",
+     "destaque": "chegou.",
+     "fala": "Até que ela chegou.",
+     "cenario": "c1",
+     "contato": "chega",
+     "atores": [
+      {
+       "quem": "gel",
+       "acao": "susto"
+      }
+     ],
+     "movimento": "A caixa de som cai na rua, e Gelito leva um susto",
+     "quem": "narrador"
+    },
+    {
+     "id": "c3",
+     "linha": "O que tem",
+     "destaque": "aí dentro?",
+     "fala": "O que tem aí dentro? Bateria, placa e alto-falante.",
+     "cenario": "c1",
+     "contato": "abre",
+     "atores": [
+      {
+       "quem": "gel",
+       "acao": "apontar"
+      }
+     ],
+     "movimento": "Gelito toca na caixa, e ela se abre em partes",
+     "quem": "narrador"
+    },
+    {
+     "id": "c4",
+     "linha": "E por fora,",
+     "destaque": "capricho.",
+     "fala": "E por fora, tecido e luz.",
+     "cenario": "c1",
+     "contato": "detalhe",
+     "atores": [],
+     "movimento": "A câmera passa perto dos botões, do tecido e da luz",
+     "quem": "narrador"
+    },
+    {
+     "id": "c5",
+     "linha": "Aí a festa",
+     "destaque": "começou.",
+     "fala": "Aí a festa começou.",
+     "cenario": "c1",
+     "contato": "em-cima",
+     "atores": [
+      {
+       "quem": "gel",
+       "acao": "comemorar"
+      }
+     ],
+     "movimento": "Gelito pula em cima da caixa e dança",
+     "quem": "narrador"
+    },
+    {
+     "id": "c6",
+     "linha": "Leve o som",
+     "destaque": "pra rua.",
+     "fala": "Leve o som pra rua.",
+     "cenario": "c1",
+     "contato": "ao-lado",
+     "atores": [
+      {
+       "quem": "gel",
+       "acao": "acenar"
+      }
+     ],
+     "movimento": "Gelito se apoia na caixa e acena",
+     "quem": "narrador"
+    }
+   ]
+  }
+ },
+ "lanche": {
+  "estilo": "cartoon-articulado",
+  "combinacao": {
+   "tipo": "animacao-produto",
+   "produto": "Hambúrguer com alface, carne, queijo e tomate, no pão com gergelim",
+   "fotos": []
+  },
+  "paleta": "girassol",
+  "opcoes": {},
+  "nomes": {
+   "ator-beto": "cartoon",
+   "produto-pao-base": "c-pao-base",
+   "produto-alface": "c-alface",
+   "produto-carne": "c-carne",
+   "produto-queijo": "c-queijo",
+   "produto-tomate": "c-tomate",
+   "produto-pao-topo": "c-pao-topo"
+  },
+  "pontos": {
+   "beto": "cartoon"
+  },
+  "roteiro": {
+   "titulo": "A fome do Beto",
+   "personagens": [
+    {
+     "id": "beto",
+     "nome": "Beto",
+     "descricao": "Homem ruivo de bigode, camisa amarela e calça roxa"
+    }
+   ],
+   "produto": {
+    "nome": "Hambúrguer",
+    "camadas": [
+     {
+      "id": "pao-base",
+      "nome": "Pão",
+      "beneficio": "Segura o molho"
+     },
+     {
+      "id": "alface",
+      "nome": "Alface",
+      "beneficio": "Crocante até o fim"
+     },
+     {
+      "id": "carne",
+      "nome": "Carne",
+      "beneficio": "Selada na chapa"
+     },
+     {
+      "id": "queijo",
+      "nome": "Queijo",
+      "beneficio": "Derrete em cima"
+     },
+     {
+      "id": "tomate",
+      "nome": "Tomate",
+      "beneficio": "Cortado na hora"
+     },
+     {
+      "id": "pao-topo",
+      "nome": "Gergelim",
+      "beneficio": "Pão macio"
+     }
+    ],
+    "efeito": "nenhuma"
+   },
+   "cenas": [
+    {
+     "id": "c1",
+     "linha": "O Beto tinha uma",
+     "destaque": "fome!",
+     "fala": "O Beto tinha uma fome!",
+     "atores": [
+      {
+       "quem": "beto",
+       "acao": "correr"
+      }
+     ],
+     "movimento": "Beto cruza a tela correndo",
+     "quem": "narrador"
+    },
+    {
+     "id": "c2",
+     "linha": "Aí caiu",
+     "destaque": "do céu.",
+     "fala": "Aí caiu do céu.",
+     "contato": "chega",
+     "atores": [
+      {
+       "quem": "beto",
+       "acao": "susto"
+      }
+     ],
+     "movimento": "O hambúrguer cai ao lado dele",
+     "quem": "narrador"
+    },
+    {
+     "id": "c3",
+     "linha": "Ele foi",
+     "destaque": "conferir.",
+     "fala": "Ele foi conferir: carne, queijo e tomate.",
+     "contato": "abre",
+     "atores": [
+      {
+       "quem": "beto",
+       "acao": "apontar"
+      }
+     ],
+     "movimento": "Beto toca no pão, e o hambúrguer se abre",
+     "quem": "narrador"
+    },
+    {
+     "id": "c4",
+     "linha": "E não quis",
+     "destaque": "dividir.",
+     "fala": "E não quis dividir.",
+     "contato": "em-cima",
+     "atores": [
+      {
+       "quem": "beto",
+       "acao": "comemorar"
+      }
+     ],
+     "movimento": "Beto sobe no hambúrguer e comemora",
+     "quem": "narrador"
+    },
+    {
+     "id": "c5",
+     "linha": "Peça o",
+     "destaque": "seu.",
+     "fala": "Peça o seu.",
+     "contato": "ao-lado",
+     "atores": [
+      {
+       "quem": "beto",
+       "acao": "acenar"
+      }
+     ],
+     "movimento": "Beto se apoia no hambúrguer e acena",
+     "quem": "narrador"
+    }
+   ]
+  }
+ }
+}

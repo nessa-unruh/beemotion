@@ -1,0 +1,79 @@
+{
+  "id": "documentario-25d",
+  "nome": "Documentário cinematográfico 2.5D",
+  "como": "Foto em camadas, com luz de cena e câmera passeando",
+  "bom": "História, arte, biografias, mistério",
+  "desenhoPadrao": "foto-realista",
+  "desenhosRecomendados": [
+    "foto-realista",
+    "foto-pb-grao",
+    "tinta-oleo",
+    "gravura-antiga"
+  ],
+  "opcoes": [
+    {
+      "id": "clima",
+      "rotulo": "Clima",
+      "efeito": "imediato",
+      "valores": [
+        "Misterioso",
+        "Emocionante",
+        "Solene",
+        "Nostálgico"
+      ],
+      "padrao": "Misterioso",
+      "varios": false
+    },
+    {
+      "id": "luz",
+      "rotulo": "Luz",
+      "efeito": "imediato",
+      "valores": [
+        "Foco de galeria",
+        "Janela",
+        "Noite",
+        "Luz de vela"
+      ],
+      "padrao": "Foco de galeria",
+      "varios": false
+    },
+    {
+      "id": "camera",
+      "rotulo": "Câmera",
+      "efeito": "imediato",
+      "valores": [
+        "Aproximar",
+        "Afastar",
+        "Lateral",
+        "Sobrevoo"
+      ],
+      "padrao": "Aproximar",
+      "varios": false
+    },
+    {
+      "id": "elementos",
+      "rotulo": "Elementos",
+      "efeito": "imediato",
+      "valores": [
+        "Poeira no ar",
+        "Fotos antigas",
+        "Papel rasgado",
+        "Molduras"
+      ],
+      "padrao": "Poeira no ar",
+      "varios": false
+    },
+    {
+      "id": "profundidade",
+      "rotulo": "Profundidade",
+      "efeito": "imediato",
+      "valores": [
+        "Média",
+        "Suave",
+        "Forte"
+      ],
+      "padrao": "Média",
+      "varios": false
+    }
+  ]
+}

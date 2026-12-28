@@ -1,0 +1,65 @@
+{
+ "versao": 1,
+ "audioOuvido": false,
+ "resumo": "Um homem exausto toma um gole de café e desperta em pânico. A piada é o contraste: dois segundos quase parados e, em um quadro, tudo muda de tamanho, de cor e de fundo.",
+ "gancho": "No primeiro quadro já existe um personagem estranho, com um estado claro: olheira, pálpebra pesada, cueca de coração e caneca na mão.",
+ "imagem": "Desenho 2D de contorno grosso e escuro, cabeça maior que o tronco, nariz enorme, rosto com barba por fazer, manchas e rugas. Nenhuma superfície fica vazia.",
+ "profundidade": "Janela com cidade ao longe, armário e cafeteira no meio, geladeira cortada pela borda e luminária pendurada perto da câmera. O fundo é levemente desfocado.",
+ "luz": "Madrugada azul e um cone de luz quente que desce da luminária sobre ele. A sombra chapada cai sempre para o mesmo lado.",
+ "cor": "Azul e roxo frios na cozinha, com caneca amarela e cueca vermelha. No grito, amarelo e laranja tomam a tela inteira.",
+ "camera": "Aproxima de 1,02 a 1,12 em dois segundos, vai a 1,30 na antecipação e treme forte no grito.",
+ "ritmo": "2,4 s de calma e 1,6 s de explosão. O gole começa em 1,4 s e a antecipação dura 0,38 s.",
+ "texto": "Letra gorda e arredondada com contorno grosso, uma ou duas palavras acima da cabeça. No grito, letras em arco, cada uma tremendo por conta própria.",
+ "transicoes": [
+  "Corte no pico da antecipação, com o fundo trocado por raios no mesmo quadro"
+ ],
+ "cenas": [
+  {
+   "de": 0,
+   "ate": 2.4,
+   "comeca": "De pé, sonolento, com a caneca na mão",
+   "termina": "Encolhido, de olho arregalado e a caneca tremendo",
+   "acao": "Pisca pesado, bebe, sente o efeito e encolhe",
+   "planos": [
+    "fundo: janela com lua e prédios",
+    "meio: armário, bancada e cafeteira",
+    "assunto: o personagem",
+    "frente: luminária e cone de luz"
+   ],
+   "camera": "Aproxima devagar e acelera no fim",
+   "passagem": "Corte seco na explosão",
+   "texto": "Só um cafezinho…",
+   "movimento": "O corpo balança pela cintura, a cabeça tomba depois, a pálpebra cai de um olho por vez. Antes do grito, o corpo achata para 80% da altura"
+  },
+  {
+   "de": 2.4,
+   "ate": 4,
+   "comeca": "O rosto estica e a caneca voa",
+   "termina": "Corre no lugar, gritando",
+   "acao": "Grita com o corpo inteiro",
+   "planos": [
+    "fundo: raios girando e pontos",
+    "assunto: rosto esticado",
+    "frente: grãos de café voando"
+   ],
+   "camera": "Tremor forte que diminui em cerca de um segundo",
+   "passagem": "Fim",
+   "texto": "ACORDEI!",
+   "movimento": "A boca cresce até ocupar metade do rosto, os olhos dobram de altura, a sobrancelha sobe para fora da cabeça, sai fumaça das orelhas e as pernas correm no ar"
+  }
+ ],
+ "aproveitar": [
+  "Personagem com defeito engraçado e um estado que se entende em um segundo",
+  "Cenário completo e com luz própria, mais escuro que o personagem",
+  "Calma longa antes de um exagero curto",
+  "Antecipação que achata o corpo antes de esticar",
+  "No pico, o rosto muda de forma, não só de expressão",
+  "Trocar o fundo inteiro no momento da emoção mais forte",
+  "Objetos da cena reagem junto: caneca, grãos, cabelo, fumaça",
+  "Letra do mesmo mundo do desenho, com contorno grosso"
+ ],
+ "naoCopiar": [
+  "O homem de cueca, a cozinha e a caneca",
+  "A piada do café e as frases"
+ ]
+}

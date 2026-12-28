@@ -1,0 +1,83 @@
+{
+  "id": "produto-camadas",
+  "nome": "Produto em camadas",
+  "como": "O produto se desmonta e remonta, com etiqueta em cada parte",
+  "bom": "Comida, cosméticos, eletrônicos, roupas",
+  "desenhoPadrao": "foto-realista",
+  "desenhosRecomendados": [
+    "foto-realista",
+    "3d-fofo",
+    "massinha",
+    "cor-chapada"
+  ],
+  "opcoes": [
+    {
+      "id": "movimento",
+      "rotulo": "Movimento",
+      "efeito": "imediato",
+      "valores": [
+        "Desmontar",
+        "Montar",
+        "Cair em camadas",
+        "Girar"
+      ],
+      "padrao": "Desmontar",
+      "varios": false
+    },
+    {
+      "id": "quantidade-de-camadas",
+      "rotulo": "Quantidade de camadas",
+      "efeito": "imediato",
+      "valores": [
+        "6",
+        "3",
+        "4",
+        "5",
+        "7",
+        "8"
+      ],
+      "padrao": "6",
+      "varios": false
+    },
+    {
+      "id": "etiquetas",
+      "rotulo": "Etiquetas",
+      "efeito": "imediato",
+      "valores": [
+        "Nome",
+        "Benefício",
+        "Número",
+        "Preço",
+        "Sem etiqueta"
+      ],
+      "padrao": "Nome",
+      "varios": false
+    },
+    {
+      "id": "fundo",
+      "rotulo": "Fundo",
+      "efeito": "imediato",
+      "valores": [
+        "Círculo atrás",
+        "Cor única",
+        "Duas cores",
+        "Raios"
+      ],
+      "padrao": "Círculo atrás",
+      "varios": false
+    },
+    {
+      "id": "detalhes",
+      "rotulo": "Detalhes",
+      "efeito": "imediato",
+      "valores": [
+        "Ingredientes voando",
+        "Respingos",
+        "Fumaça",
+        "Brilho"
+      ],
+      "padrao": "Ingredientes voando",
+      "varios": false
+    }
+  ]
+}

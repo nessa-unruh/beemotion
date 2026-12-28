@@ -1,0 +1,12 @@
+// Cada valor de cada opção e cada desenho recomendado muda o quadro, pelo mesmo caminho das edições (ajustes.json).
+import fs from 'fs'; import assert from 'assert'; import { abrir } from './navegador.mjs';
+const temas = JSON.parse(fs.readFileSync(new URL('./temas.json', import.meta.url))), { pagina, fechar } = await abrir(); let ruim = 0, n = 0;
+for (const [estilo, tema] of [['poster-editorial', 'juros'], ['tipografia-animada', 'vaga'], ['colagem-grafica', 'museu']]) {
+  const r = await pagina.evaluate(async ({ estilo, t }) => {
+    await M.carregarFontes(); const e = M.ESTILOS.find((x) => x.id === estilo), EXT = { relogio: 'png' }, cs = t.cenas.map(([linha, destaque, img], i) => ({ id: 'c' + (i + 1), linha, destaque, imagem: img, fala: '' })), arq = (c) => { const k = t.cenas[+/c(\d)/.exec(c)[1] - 1][2]; return `/teste/imagens/${k}.${EXT[k] ?? 'webp'}`; };
+    const base = M.montarReceita({ pedido: { titulo: 'x', tema: '', estilo, desenho: e.desenhosRecomendados[1], opcoes: {}, paleta: M.PALETAS[0], fontes: e.fontes, voz: { modo: 'sem' } }, roteiro: { cenas: cs } }), rec = await M.carregarRecursos(base, arq), cv = document.createElement('canvas'), m = await M.Motor.criar(cv, 0.12, rec), g = document.createElement('canvas').getContext('2d', { willReadFrequently: true }); g.canvas.width = 130; g.canvas.height = 230;
+    const ver = (valores) => { const q = M.aplicarAjustes(base, { valores }); m.definirReceita(q); const out = []; for (const i of [1, 2]) for (const s of [0.05, 0.12, 0.3, 0.6, 1.3]) { const x = m.tl.itens[i]; m.desenhar(x.inicio + s); g.drawImage(cv, 0, 0, 130, 230); out.push(g.getImageData(0, 0, 130, 230).data); } return out; }, dif = (a, b) => Math.max(...a.map((x, k) => { let s = 0; for (let i = 0; i < x.length; i += 4) if (Math.abs(x[i] - b[k][i]) + Math.abs(x[i + 1] - b[k][i + 1]) > 26) s++; return s / (x.length / 4); }));
+    const o0 = ver({}), l = []; for (const o of e.opcoes) for (const v of o.valores) if (v.id !== o.padrao) l.push([`${o.id}=${v.id}`, dif(o0, ver({ [`estilo.opcoes.${o.id}`]: v.id }))]); for (const d of M.DESENHOS.filter((d) => d.motor && d.id !== e.desenhosRecomendados[1])) l.push([`desenho=${d.id}`, dif(o0, ver({ 'estilo.desenho': d.id }))]); m.destruir(); return l; }, { estilo, t: temas[tema] });
+  n += r.length; for (const [k, d] of r) if (d < 0.004) { ruim++; console.log('SEM EFEITO', estilo, k, d); } console.log(estilo, r.map(([k, d]) => `${k} ${(d * 100).toFixed(1)}%`).join(' | '));
+}
+await fechar(); console.log(n, 'mudanças,', ruim, 'sem efeito'); assert.equal(ruim, 0);

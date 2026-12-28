@@ -1,0 +1,2 @@
+import { Motor } from './motor/motor'; import { carregarFontes } from './motor/fontes'; import { Receita, aplicarAjustes, OPCOES, LIMITES } from './motor/receita'; import { exportar, conferir } from './motor/exportar'; import { gerarSom } from './motor/som'; import { carregarImagens } from './imagens'; import { DA_CENA, DO_VIDEO } from './painel/controles'; import base from '../receitas/padaria.json';
+(window as any).lab = { Motor, carregarFontes, Receita, aplicarAjustes, OPCOES, LIMITES, exportar, conferir, gerarSom, carregarImagens, base, DA_CENA, DO_VIDEO };

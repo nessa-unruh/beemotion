@@ -1,0 +1,87 @@
+{
+ "versao": 1,
+ "audioOuvido": false,
+ "resumo": "Um esnobe despreza um hambúrguer, dá uma mordida, salta de prazer e vira rei dentro de uma nuvem de fumaça. Um lugar só, com um segundo personagem de costas assistindo.",
+ "gancho": "Silhueta impossível sob um foco de luz, com o objeto do desprezo na ponta dos dedos.",
+ "imagem": "Contorno marrom fino que engrossa nas curvas, volume pintado com suavidade, mãos longas e expressivas. O cenário é pintura, mais escuro e menos nítido que as figuras.",
+ "profundidade": "Cortina e lustre emolduram. Alguém de costas, grande, na frente. O personagem no círculo de luz. Salão desfocado no fundo.",
+ "luz": "Foco de cima, com feixe visível e círculo no chão. Resto na penumbra verde, com lâmpadas quentes.",
+ "cor": "Verde-escuro no lugar, vinho e mostarda na figura, vermelho nas cortinas.",
+ "camera": "Parada. A força está na troca de pose.",
+ "ritmo": "2,5 s de desdém, 1,2 s de mordida, 0,3 s encolhido, 0,7 s no ar, 0,6 s de fumaça e 1,8 s de resultado.",
+ "texto": "Letra gorda e larga em maiúsculas, creme, com a palavra forte em amarelo. Uma palavra por vez, entrando torta e assentando.",
+ "transicoes": [
+  "A fumaça cobre a figura e, quando abre, ela é outra"
+ ],
+ "cenas": [
+  {
+   "de": 0,
+   "ate": 2.5,
+   "comeca": "De pé, curvado para trás, com o objeto nos dedos",
+   "termina": "Fala com desprezo",
+   "acao": "Desdenha",
+   "planos": [
+    "moldura: cortina e lustre",
+    "frente: cozinheiro de costas",
+    "assunto: o esnobe no foco",
+    "fundo: salão"
+   ],
+   "camera": "Parada",
+   "passagem": "Troca de pose",
+   "texto": "Hambúrguer? Que coisa vulgar!",
+   "movimento": "Só boca, pálpebra e um balanço leve do corpo"
+  },
+  {
+   "de": 2.5,
+   "ate": 3.73,
+   "comeca": "Morde com as duas mãos",
+   "termina": "Agachado, de olho parado",
+   "acao": "Morde, mastiga e encolhe",
+   "planos": [
+    "os mesmos"
+   ],
+   "camera": "Parada",
+   "passagem": "Salto",
+   "movimento": "Bochecha cheia, migalhas, joelhos cedendo. Encolhe para menos da metade da altura"
+  },
+  {
+   "de": 3.73,
+   "ate": 4.5,
+   "comeca": "Estica no ar",
+   "termina": "Flutua gritando",
+   "acao": "Explode de prazer",
+   "planos": [
+    "os mesmos, com riscos em volta"
+   ],
+   "camera": "Tremor curto",
+   "passagem": "Fumaça",
+   "movimento": "Pescoço, braços e pernas esticados, língua para fora, sombra pequena no chão"
+  },
+  {
+   "de": 4.5,
+   "ate": 7,
+   "comeca": "Nuvem cobre tudo",
+   "termina": "Rei barrigudo, satisfeito",
+   "acao": "Aparece transformado, e quem assistia aprova",
+   "planos": [
+    "os mesmos, com brilhos"
+   ],
+   "camera": "Parada",
+   "passagem": "Fim",
+   "texto": "Virei rei!",
+   "movimento": "A nuvem cresce em 0,2 s, abre em pedaços, e a figura assenta com balanço da barriga e da capa"
+  }
+ ],
+ "aproveitar": [
+  "Contraste entre silhueta fina e silhueta enorme",
+  "Encolher muito antes de esticar muito",
+  "Trocar a figura escondida pela fumaça",
+  "Um observador na frente que reage no fim",
+  "Foco de luz que separa a figura do fundo",
+  "Lugar elegante para uma situação ridícula"
+ ],
+ "naoCopiar": [
+  "O esnobe de casaca, o cozinheiro e o salão",
+  "A transformação em rei e as frases"
+ ]
+}

@@ -1,0 +1,88 @@
+{
+ "versao": 1,
+ "audioOuvido": false,
+ "resumo": "Um homem lê o jornal e, sem olhar, come o próprio chinelo no lugar do jantar que o cachorro pegou. Quem assiste sabe antes dele, e o fim é o olhar dos dois.",
+ "gancho": "Sala cheia de coisas acontecendo e um cachorro que espia a comida.",
+ "imagem": "Nanquim preto irregular, cor chapada com hachura e pontilhado, papel áspero por cima de tudo. Olhos redondos quase encostados, nariz grande, bigode.",
+ "profundidade": "Televisão e gato cortados na frente, poltrona e mesa no meio, estante, janela e avó no fundo. Tudo nítido, como página impressa.",
+ "luz": "Abajur amarelo e brilho da televisão. Noite azul na janela. Sem sombra dramática.",
+ "cor": "Verde-oliva, mostarda, turquesa, marrom e vinho, todas um pouco amareladas.",
+ "camera": "Começa aberta, desliza para o assunto em 1,5 s e fecha no rosto no fim.",
+ "ritmo": "1,5 s de apresentação, 1,2 s de roubo, 1,5 s de engano, 3 s de satisfação e 0,9 s de descoberta.",
+ "texto": "Letra serifada torta e divertida, creme, com a palavra forte em amarelo, na parede livre.",
+ "transicoes": [
+  "Sem corte: só a câmera"
+ ],
+ "cenas": [
+  {
+   "de": 0,
+   "ate": 1.5,
+   "comeca": "Sala inteira, ele lê",
+   "termina": "O cachorro olha o prato",
+   "acao": "Apresenta o lugar e o plano do cachorro",
+   "planos": [
+    "frente: televisão, gato e brinquedos",
+    "assunto: homem na poltrona",
+    "lado: cachorro e prato",
+    "fundo: avó, janela e estante"
+   ],
+   "camera": "Aberta, quase parada",
+   "passagem": "A câmera desliza",
+   "texto": "Enquanto isso,",
+   "movimento": "Página do jornal, ronco da avó, rabo e orelha: pequenos ciclos independentes"
+  },
+  {
+   "de": 1.5,
+   "ate": 4.2,
+   "comeca": "O cachorro pega o lanche",
+   "termina": "O homem morde o chinelo",
+   "acao": "Troca o jantar pelo chinelo sem perceber",
+   "planos": [
+    "os mesmos, mais perto"
+   ],
+   "camera": "Desliza para o par",
+   "passagem": "Continua",
+   "texto": "na hora do jantar…",
+   "movimento": "A mão tateia a mesa sem o rosto sair do jornal"
+  },
+  {
+   "de": 4.2,
+   "ate": 7.1,
+   "comeca": "Mastiga satisfeito",
+   "termina": "Elogia o molho",
+   "acao": "Aprova o que comeu",
+   "planos": [
+    "os mesmos"
+   ],
+   "camera": "Parada",
+   "passagem": "Aproxima",
+   "texto": "Hum! Hoje caprichou no molho!",
+   "movimento": "Bochecha, sobrancelha e chinelo na mão. O cachorro mastiga ao lado, no próprio ritmo"
+  },
+  {
+   "de": 7.1,
+   "ate": 8.1,
+   "comeca": "Aproxima do rosto",
+   "termina": "Os dois se olham",
+   "acao": "Percebe",
+   "planos": [
+    "rosto e cachorro"
+   ],
+   "camera": "Fecha em 0,25 s",
+   "passagem": "Fim",
+   "movimento": "Olho arregala, gota de suor, tudo para"
+  }
+ ],
+ "aproveitar": [
+  "A plateia sabe antes do personagem",
+  "Ação principal calma e piada ao lado",
+  "Cenário que conta quem mora ali",
+  "Vários ciclos pequenos ao mesmo tempo",
+  "Câmera que revela em vez de cortar",
+  "Final parado no olhar"
+ ],
+ "naoCopiar": [
+  "A família, o cachorro, a sala e o chinelo",
+  "As frases"
+ ]
+}

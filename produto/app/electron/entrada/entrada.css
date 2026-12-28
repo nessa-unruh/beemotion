@@ -1,0 +1,27 @@
+* { box-sizing: border-box; }
+body { margin: 0; min-height: 100vh; padding: 28px 40px; background: var(--fundo); color: var(--texto); font: var(--t-3)/1.5 var(--fonte); user-select: none; display: flex; flex-direction: column; }
+header { display: flex; align-items: center; gap: var(--e-3); font-size: var(--t-4); font-weight: 600; margin-bottom: 32px; }
+header img { width: 40px; height: 40px; }
+main { flex: 1; min-height: 0; display: flex; flex-direction: column; }
+h1 { font-size: var(--t-5); line-height: 1.15; font-weight: 600; margin: 0 0 var(--e-2); letter-spacing: -.01em; }
+p { margin: 0 0 var(--e-5); color: var(--fraco); }
+form { display: grid; gap: var(--e-4); }
+label { display: grid; gap: 6px; font-size: var(--t-2); color: var(--fraco); }
+input { height: 44px; padding: 0 var(--e-3); font: inherit; font-size: var(--t-3); color: var(--texto); background: var(--sulco); border: 1px solid var(--borda); border-radius: var(--raio-m); user-select: text; }
+button { height: 44px; padding: 0 var(--e-4); font: inherit; font-weight: 600; border-radius: var(--raio-botao); border: 1px solid var(--borda); background: transparent; color: var(--texto); cursor: pointer; }
+button:hover { background: var(--elevado); }
+button.acao { background: var(--acao); border-color: var(--acao); color: var(--acao-txt); }
+button.acao:hover { background: var(--acao-sobre); }
+button.texto { border: 0; height: auto; padding: 6px 0; font-weight: 500; color: var(--fraco); text-align: left; }
+button.texto:hover { background: none; color: var(--texto); text-decoration: underline; }
+:is(button, input):focus-visible { outline: 2px solid var(--acao); outline-offset: 2px; }
+.pilha { display: grid; gap: var(--e-3); }
+.linha { display: flex; justify-content: space-between; gap: var(--e-4); }
+.ou { display: flex; align-items: center; gap: var(--e-3); color: var(--fraco); font-size: var(--t-2); margin: var(--e-4) 0; }
+.ou::before, .ou::after { content: ''; flex: 1; height: 1px; background: var(--linha); }
+.erro, .aviso { margin: 0 0 var(--e-4); padding: var(--e-3); border-radius: var(--raio-m); background: var(--painel); color: var(--erro); font-size: var(--t-2); }
+.aviso { color: var(--sucesso); }
+.espera { height: 3px; background: var(--linha); overflow: hidden; border-radius: 2px; }
+.espera::after { content: ''; display: block; width: 35%; height: 100%; background: var(--acao); animation: vai 1.2s infinite var(--curva); }
+@keyframes vai { from { transform: translateX(-100%); } to { transform: translateX(300%); } }
+@media (prefers-reduced-motion: reduce) { .espera::after { animation-duration: 4s; } }

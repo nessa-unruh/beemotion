@@ -1,0 +1,4 @@
+#!/bin/sh
+P="$(cd "$(dirname "$0")" && pwd)"
+export BEEMOTION_RAIZ="$P"
+exec node "$P/sistema/beemotion.mjs" "$@"

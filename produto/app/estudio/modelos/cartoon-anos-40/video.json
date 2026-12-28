@@ -1,0 +1,125 @@
+{
+ "versao": 3,
+ "motor": "cenas",
+ "titulo": "Virei rei",
+ "semente": 7,
+ "cores": {
+  "papel": "#fff4d8",
+  "tinta": "#2a1710",
+  "destaque": "#ffce54"
+ },
+ "fontes": "chango+familjen-grotesk",
+ "audio": {
+  "musica": "suingue",
+  "bpm": 112,
+  "trilha": 0.5,
+  "efeitos": 0.8,
+  "voz": 0
+ },
+ "cenas": [
+  {
+   "id": "desdem",
+   "nome": "Despreza o hambúrguer",
+   "duracao": 2.5,
+   "voz": null,
+   "textos": [
+    {
+     "id": "d1",
+     "texto": "HAMBÚRGUER?",
+     "em": 0,
+     "ate": 1.1
+    },
+    {
+     "id": "d2",
+     "texto": "QUE COISA",
+     "em": 1.18,
+     "ate": null
+    },
+    {
+     "id": "d3",
+     "texto": "VULGAR!",
+     "em": 1.7,
+     "ate": null
+    }
+   ],
+   "sons": []
+  },
+  {
+   "id": "morde",
+   "nome": "Morde e segura",
+   "duracao": 1.22,
+   "textos": [],
+   "sons": [
+    {
+     "id": "m1",
+     "tipo": "estalo",
+     "nome": "Mordida",
+     "em": 0.02,
+     "volume": 0.9
+    },
+    {
+     "id": "m2",
+     "tipo": "subida",
+     "nome": "Segurando",
+     "em": 0.74,
+     "volume": 0.5
+    }
+   ],
+   "voz": null
+  },
+  {
+   "id": "salto",
+   "nome": "Salta de espanto",
+   "duracao": 0.93,
+   "trilha": 0,
+   "textos": [],
+   "sons": [
+    {
+     "id": "s1",
+     "tipo": "vento",
+     "nome": "Salto",
+     "em": 0,
+     "volume": 0.8
+    },
+    {
+     "id": "s2",
+     "tipo": "impacto",
+     "nome": "Fumaça",
+     "em": 0.76,
+     "volume": 0.9
+    }
+   ],
+   "voz": null
+  },
+  {
+   "id": "rei",
+   "nome": "Vira rei",
+   "duracao": 2.35,
+   "voz": null,
+   "textos": [
+    {
+     "id": "r1",
+     "texto": "VIREI REI!",
+     "em": 0.23,
+     "ate": null
+    }
+   ],
+   "sons": [
+    {
+     "id": "r1s",
+     "tipo": "toque",
+     "nome": "Chão",
+     "em": 0.1,
+     "volume": 0.7
+    },
+    {
+     "id": "r2s",
+     "tipo": "sino",
+     "nome": "Sinal do cozinheiro",
+     "em": 1.43,
+     "volume": 0.5
+    }
+   ]
+  }
+ ]
+}

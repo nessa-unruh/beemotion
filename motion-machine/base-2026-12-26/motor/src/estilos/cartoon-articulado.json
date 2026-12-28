@@ -1,0 +1,123 @@
+{
+  "id": "cartoon-articulado",
+  "nome": "Cartoon articulado",
+  "como": "Personagem elástico que anda, gesticula e fala",
+  "bom": "Humor, redes sociais, público jovem",
+  "grupo": "Personagens",
+  "pronto": false,
+  "desenhoPadrao": "cartoon",
+  "desenhosRecomendados": [
+    "cartoon",
+    "quadrinhos",
+    "rabisco",
+    "cor-chapada",
+    "massinha"
+  ],
+  "opcoes": [
+    {
+      "id": "exagero",
+      "rotulo": "Exagero",
+      "tipo": "escolha",
+      "valores": [
+        {
+          "id": "medio",
+          "nome": "Médio"
+        },
+        {
+          "id": "leve",
+          "nome": "Leve"
+        },
+        {
+          "id": "muito",
+          "nome": "Muito"
+        }
+      ],
+      "padrao": "medio",
+      "efeito": "imediato"
+    },
+    {
+      "id": "personagens",
+      "rotulo": "Personagens",
+      "tipo": "escolha",
+      "valores": [
+        {
+          "id": "1",
+          "nome": "1"
+        },
+        {
+          "id": "2",
+          "nome": "2"
+        },
+        {
+          "id": "3-ou-mais",
+          "nome": "3 ou mais"
+        }
+      ],
+      "padrao": "1",
+      "efeito": "imediato"
+    },
+    {
+      "id": "cenario",
+      "rotulo": "Cenário",
+      "tipo": "escolha",
+      "valores": [
+        {
+          "id": "simples",
+          "nome": "Simples"
+        },
+        {
+          "id": "completo",
+          "nome": "Completo"
+        },
+        {
+          "id": "cor-unica",
+          "nome": "Cor única"
+        }
+      ],
+      "padrao": "simples",
+      "efeito": "imediato"
+    },
+    {
+      "id": "expressoes",
+      "rotulo": "Expressões",
+      "tipo": "escolha",
+      "valores": [
+        {
+          "id": "caricatas",
+          "nome": "Caricatas"
+        },
+        {
+          "id": "discretas",
+          "nome": "Discretas"
+        }
+      ],
+      "padrao": "caricatas",
+      "efeito": "imediato"
+    },
+    {
+      "id": "efeitos",
+      "rotulo": "Efeitos",
+      "tipo": "escolha",
+      "valores": [
+        {
+          "id": "linhas-de-velocidade",
+          "nome": "Linhas de velocidade"
+        },
+        {
+          "id": "baloes",
+          "nome": "Balões"
+        },
+        {
+          "id": "estrelas",
+          "nome": "Estrelas"
+        },
+        {
+          "id": "onomatopeias",
+          "nome": "Onomatopeias"
+        }
+      ],
+      "padrao": "linhas-de-velocidade",
+      "efeito": "imediato"
+    }
+  ]
+}

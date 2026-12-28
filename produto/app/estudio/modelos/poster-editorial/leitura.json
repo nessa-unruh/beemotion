@@ -1,0 +1,70 @@
+{
+ "versao": 1,
+ "audioOuvido": false,
+ "resumo": "Cinco páginas de revista apresentam alguém: retrato, desafio, julgamento, detalhe e nome.",
+ "gancho": "O retrato sobe pela base e a palavra recebe uma caixa de seleção em 1,1 s.",
+ "imagem": "Foto em preto e branco de alto contraste, com uma cor só",
+ "profundidade": "Luz de janela, arco fino, figura e grão",
+ "luz": "Lateral e forte na pessoa. No fundo, sombra de folhas que se move",
+ "cor": "Cinza muito claro, preto e vinho",
+ "camera": "Zoom de 2% por segundo. Um empurrão forte na primeira cena",
+ "ritmo": "Cinco composições em 12 s, de 1,9 a 2,8 s",
+ "texto": "Serifa leve começa e sem serifa pesada termina. A emoção vai em itálico na cor",
+ "transicoes": [
+  "Uma página sai subindo e desfocada enquanto a outra entra",
+  "A câmera empurra de lado e o rosto vira metade"
+ ],
+ "cenas": [
+  {
+   "de": 0,
+   "ate": 3.17,
+   "acao": "Retrato sobe e depois ocupa metade da tela",
+   "camera": "Empurra 0,5 s",
+   "passagem": "Desfoque",
+   "movimento": "Caixa tracejada abre em volta da palavra"
+  },
+  {
+   "de": 3.05,
+   "ate": 5.02,
+   "acao": "O objeto que simboliza o desafio",
+   "camera": "Avança",
+   "passagem": "Desfoque",
+   "movimento": "Balança como se flutuasse"
+  },
+  {
+   "de": 4.9,
+   "ate": 7.42,
+   "acao": "Página de jornal: palavras riscadas até sobrar uma",
+   "camera": "Assenta inclinada",
+   "passagem": "Desfoque",
+   "movimento": "Um risco a cada 0,23 s e um círculo no fim"
+  },
+  {
+   "de": 7.3,
+   "ate": 9.18,
+   "acao": "Um detalhe em outro objeto",
+   "camera": "Avança",
+   "passagem": "Desfoque",
+   "movimento": "Reflexo de luz atravessa"
+  },
+  {
+   "de": 9.06,
+   "ate": 11.9,
+   "acao": "Corpo inteiro e o nome",
+   "camera": "Quase parada",
+   "passagem": "Fim",
+   "movimento": "Sobe 190 px e assenta"
+  }
+ ],
+ "aproveitar": [
+  "Uma cor só, presente em toda imagem: flor, tecido, lábio",
+  "A composição muda a cada página",
+  "Fundo quase vazio com sombra que respira",
+  "As imagens foram pedidas já com a mesma luz",
+  "A página mostra a ideia sem precisar da voz"
+ ],
+ "naoCopiar": [
+  "A personagem, a roupa e os objetos do exemplo",
+  "Frases e fatos do exemplo"
+ ]
+}

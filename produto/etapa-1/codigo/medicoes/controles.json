@@ -1,0 +1,642 @@
+{
+ "determinismo": 0,
+ "total": 78,
+ "controles": 38,
+ "falhas": [],
+ "msMax": 430,
+ "previaVsCheia_dB": [
+  32.2,
+  33.9,
+  30.8,
+  34.2,
+  28.2,
+  34.5,
+  30.1
+ ],
+ "lista": [
+  {
+   "controle": "contorno",
+   "valor": 24,
+   "imagem": 4.82,
+   "som": 0,
+   "ms": 430,
+   "ok": true
+  },
+  {
+   "controle": "duracao",
+   "valor": 1,
+   "imagem": 93.91,
+   "som": 0,
+   "ms": 352,
+   "ok": true
+  },
+  {
+   "controle": "ponto",
+   "valor": 6,
+   "imagem": 1.95,
+   "som": 0,
+   "ms": 250,
+   "ok": true
+  },
+  {
+   "controle": "fundoVerde",
+   "valor": 1,
+   "imagem": 1.47,
+   "som": 0,
+   "ms": 243,
+   "ok": true
+  },
+  {
+   "controle": "fundoVerde",
+   "valor": 0.2,
+   "imagem": 0.61,
+   "som": 0,
+   "ms": 240,
+   "ok": true
+  },
+  {
+   "controle": "ponto",
+   "valor": 26,
+   "imagem": 4.46,
+   "som": 0,
+   "ms": 226,
+   "ok": true
+  },
+  {
+   "controle": "fontes",
+   "valor": "league-gothic+literata",
+   "imagem": 7.46,
+   "som": 0,
+   "ms": 161,
+   "ok": true
+  },
+  {
+   "controle": "fontes",
+   "valor": "gloock+instrument-sans",
+   "imagem": 7.13,
+   "som": 0,
+   "ms": 160,
+   "ok": true
+  },
+  {
+   "controle": "tamanho",
+   "valor": 1.3,
+   "imagem": 12.62,
+   "som": 0,
+   "ms": 122,
+   "ok": true
+  },
+  {
+   "controle": "fantasma",
+   "valor": "Oi",
+   "imagem": 2.01,
+   "som": 0,
+   "ms": 70,
+   "ok": true
+  },
+  {
+   "controle": "tamanho",
+   "valor": 0.6,
+   "imagem": 9.33,
+   "som": 0,
+   "ms": 45,
+   "ok": true
+  },
+  {
+   "controle": "papel",
+   "valor": "#2266dd",
+   "imagem": 9.01,
+   "som": 0,
+   "ms": 31,
+   "ok": true
+  },
+  {
+   "controle": "tratamento",
+   "valor": "cor-chapada",
+   "imagem": 5.23,
+   "som": 0,
+   "ms": 30,
+   "ok": true
+  },
+  {
+   "controle": "tinta",
+   "valor": "#2266dd",
+   "imagem": 74.76,
+   "som": 0,
+   "ms": 27,
+   "ok": true
+  },
+  {
+   "controle": "corDestaque",
+   "valor": "#2266dd",
+   "imagem": 31.15,
+   "som": 0,
+   "ms": 26,
+   "ok": true
+  },
+  {
+   "controle": "tratamento",
+   "valor": "foto-grao",
+   "imagem": 5.05,
+   "som": 0,
+   "ms": 24,
+   "ok": true
+  },
+  {
+   "controle": "etiqueta",
+   "valor": "Oi",
+   "imagem": 0.28,
+   "som": 0,
+   "ms": 21,
+   "ok": true
+  },
+  {
+   "controle": "linha",
+   "valor": "Oi",
+   "imagem": 4.94,
+   "som": 0,
+   "ms": 18,
+   "ok": true
+  },
+  {
+   "controle": "forma",
+   "valor": "raios",
+   "imagem": 11.51,
+   "som": 0,
+   "ms": 17,
+   "ok": true
+  },
+  {
+   "controle": "destaque",
+   "valor": "Oi",
+   "imagem": 8.26,
+   "som": 0,
+   "ms": 16,
+   "ok": true
+  },
+  {
+   "controle": "formaCor",
+   "valor": "papel",
+   "imagem": 22.15,
+   "som": 0,
+   "ms": 15,
+   "ok": true
+  },
+  {
+   "controle": "particulas",
+   "valor": "vapor",
+   "imagem": 1.11,
+   "som": 0,
+   "ms": 12,
+   "ok": true
+  },
+  {
+   "controle": "trilha",
+   "valor": 0,
+   "imagem": 0,
+   "som": 0.749,
+   "ms": 11,
+   "ok": true
+  },
+  {
+   "controle": "fundo",
+   "valor": "tinta",
+   "imagem": 137.68,
+   "som": 0,
+   "ms": 11,
+   "ok": true
+  },
+  {
+   "controle": "fundo",
+   "valor": "destaque",
+   "imagem": 78.26,
+   "som": 0,
+   "ms": 11,
+   "ok": true
+  },
+  {
+   "controle": "forma",
+   "valor": "arco",
+   "imagem": 5.2,
+   "som": 0,
+   "ms": 11,
+   "ok": true
+  },
+  {
+   "controle": "efeitos",
+   "valor": 1.2,
+   "imagem": 0,
+   "som": 0.308,
+   "ms": 10,
+   "ok": true
+  },
+  {
+   "controle": "entrada",
+   "valor": "subir-desfoque",
+   "imagem": 30.74,
+   "som": 0,
+   "ms": 10,
+   "ok": true
+  },
+  {
+   "controle": "atraso",
+   "valor": 0,
+   "imagem": 9.3,
+   "som": 0,
+   "ms": 10,
+   "ok": true
+  },
+  {
+   "controle": "camera",
+   "valor": "nenhuma",
+   "imagem": 13.47,
+   "som": 0,
+   "ms": 10,
+   "ok": true
+  },
+  {
+   "controle": "transicao",
+   "valor": "varrer-cima",
+   "imagem": 77,
+   "som": 0,
+   "ms": 10,
+   "ok": true
+  },
+  {
+   "controle": "transicao",
+   "valor": "circulo",
+   "imagem": 54.08,
+   "som": 0,
+   "ms": 10,
+   "ok": true
+  },
+  {
+   "controle": "escala",
+   "valor": 1.6,
+   "imagem": 24.31,
+   "som": 0,
+   "ms": 10,
+   "ok": true
+  },
+  {
+   "controle": "rotacao",
+   "valor": -45,
+   "imagem": 23.85,
+   "som": 0,
+   "ms": 10,
+   "ok": true
+  },
+  {
+   "controle": "rotacao",
+   "valor": 45,
+   "imagem": 24.09,
+   "som": 0,
+   "ms": 10,
+   "ok": true
+  },
+  {
+   "controle": "forma",
+   "valor": "circulo",
+   "imagem": 5.39,
+   "som": 0,
+   "ms": 10,
+   "ok": true
+  },
+  {
+   "controle": "trilha",
+   "valor": 1.2,
+   "imagem": 0,
+   "som": 0.152,
+   "ms": 9,
+   "ok": true
+  },
+  {
+   "controle": "efeitos",
+   "valor": 0,
+   "imagem": 0,
+   "som": 0.549,
+   "ms": 9,
+   "ok": true
+  },
+  {
+   "controle": "bpm",
+   "valor": 150,
+   "imagem": 0,
+   "som": 1.208,
+   "ms": 9,
+   "ok": true
+  },
+  {
+   "controle": "textoY",
+   "valor": 300,
+   "imagem": 7,
+   "som": 0,
+   "ms": 9,
+   "ok": true
+  },
+  {
+   "controle": "camera",
+   "valor": "aproximar",
+   "imagem": 20.56,
+   "som": 0,
+   "ms": 9,
+   "ok": true
+  },
+  {
+   "controle": "forma",
+   "valor": "nenhuma",
+   "imagem": 22.15,
+   "som": 0,
+   "ms": 9,
+   "ok": true
+  },
+  {
+   "controle": "efeito",
+   "valor": "sino",
+   "imagem": 0,
+   "som": 0.157,
+   "ms": 9,
+   "ok": true
+  },
+  {
+   "controle": "grao",
+   "valor": 0,
+   "imagem": 4.97,
+   "som": 0,
+   "ms": 8,
+   "ok": true
+  },
+  {
+   "controle": "grao",
+   "valor": 1,
+   "imagem": 5.81,
+   "som": 0,
+   "ms": 8,
+   "ok": true
+  },
+  {
+   "controle": "bpm",
+   "valor": 90,
+   "imagem": 0,
+   "som": 1.189,
+   "ms": 8,
+   "ok": true
+  },
+  {
+   "controle": "entrada",
+   "valor": "impacto",
+   "imagem": 41.43,
+   "som": 0,
+   "ms": 8,
+   "ok": true
+  },
+  {
+   "controle": "curva",
+   "valor": "cubic.out",
+   "imagem": 29.68,
+   "som": 0,
+   "ms": 8,
+   "ok": true
+  },
+  {
+   "controle": "curva",
+   "valor": "linear",
+   "imagem": 42.9,
+   "som": 0,
+   "ms": 8,
+   "ok": true
+  },
+  {
+   "controle": "intensidade",
+   "valor": 0,
+   "imagem": 31.46,
+   "som": 0,
+   "ms": 8,
+   "ok": true
+  },
+  {
+   "controle": "intensidade",
+   "valor": 2,
+   "imagem": 24.5,
+   "som": 0,
+   "ms": 8,
+   "ok": true
+  },
+  {
+   "controle": "camera",
+   "valor": "afastar",
+   "imagem": 14.97,
+   "som": 0,
+   "ms": 8,
+   "ok": true
+  },
+  {
+   "controle": "camera",
+   "valor": "tremor",
+   "imagem": 14.33,
+   "som": 0,
+   "ms": 8,
+   "ok": true
+  },
+  {
+   "controle": "cameraInt",
+   "valor": 2,
+   "imagem": 12.44,
+   "som": 0,
+   "ms": 8,
+   "ok": true
+  },
+  {
+   "controle": "transicao",
+   "valor": "corte",
+   "imagem": 145.19,
+   "som": 0,
+   "ms": 8,
+   "ok": true
+  },
+  {
+   "controle": "transicao",
+   "valor": "zoom-desfoque",
+   "imagem": 58.56,
+   "som": 0,
+   "ms": 8,
+   "ok": true
+  },
+  {
+   "controle": "duracao",
+   "valor": 6,
+   "imagem": 17.8,
+   "som": 0,
+   "ms": 8,
+   "ok": true
+  },
+  {
+   "controle": "imgY",
+   "valor": 700,
+   "imagem": 49.67,
+   "som": 0,
+   "ms": 8,
+   "ok": true
+  },
+  {
+   "controle": "formaCor",
+   "valor": "tinta",
+   "imagem": 17.69,
+   "som": 0,
+   "ms": 8,
+   "ok": true
+  },
+  {
+   "controle": "formaTam",
+   "valor": 1300,
+   "imagem": 39.2,
+   "som": 0,
+   "ms": 8,
+   "ok": true
+  },
+  {
+   "controle": "textoY",
+   "valor": 1000,
+   "imagem": 17.37,
+   "som": 0,
+   "ms": 7,
+   "ok": true
+  },
+  {
+   "controle": "entrada",
+   "valor": "deslizar",
+   "imagem": 27.31,
+   "som": 0,
+   "ms": 7,
+   "ok": true
+  },
+  {
+   "controle": "curva",
+   "valor": "expo.out",
+   "imagem": 32.2,
+   "som": 0,
+   "ms": 7,
+   "ok": true
+  },
+  {
+   "controle": "curva",
+   "valor": "elastica",
+   "imagem": 28.42,
+   "som": 0,
+   "ms": 7,
+   "ok": true
+  },
+  {
+   "controle": "velocidade",
+   "valor": 0.5,
+   "imagem": 34.05,
+   "som": 0,
+   "ms": 7,
+   "ok": true
+  },
+  {
+   "controle": "velocidade",
+   "valor": 2,
+   "imagem": 33.05,
+   "som": 0,
+   "ms": 7,
+   "ok": true
+  },
+  {
+   "controle": "atraso",
+   "valor": 160,
+   "imagem": 3.71,
+   "som": 0,
+   "ms": 7,
+   "ok": true
+  },
+  {
+   "controle": "cameraInt",
+   "valor": 0,
+   "imagem": 13.47,
+   "som": 0,
+   "ms": 7,
+   "ok": true
+  },
+  {
+   "controle": "transicao",
+   "valor": "chicote",
+   "imagem": 90.34,
+   "som": 0,
+   "ms": 7,
+   "ok": true
+  },
+  {
+   "controle": "transicaoDur",
+   "valor": 0.15,
+   "imagem": 145.26,
+   "som": 0,
+   "ms": 7,
+   "ok": true
+  },
+  {
+   "controle": "transicaoDur",
+   "valor": 0.8,
+   "imagem": 86.84,
+   "som": 0,
+   "ms": 7,
+   "ok": true
+  },
+  {
+   "controle": "imgX",
+   "valor": 140,
+   "imagem": 46.1,
+   "som": 0,
+   "ms": 7,
+   "ok": true
+  },
+  {
+   "controle": "imgX",
+   "valor": 940,
+   "imagem": 30.5,
+   "som": 0,
+   "ms": 7,
+   "ok": true
+  },
+  {
+   "controle": "imgY",
+   "valor": 1700,
+   "imagem": 36.57,
+   "som": 0,
+   "ms": 7,
+   "ok": true
+  },
+  {
+   "controle": "escala",
+   "valor": 0.4,
+   "imagem": 17.07,
+   "som": 0,
+   "ms": 7,
+   "ok": true
+  },
+  {
+   "controle": "formaTam",
+   "valor": 300,
+   "imagem": 18.28,
+   "som": 0,
+   "ms": 7,
+   "ok": true
+  },
+  {
+   "controle": "particulas",
+   "valor": "nenhuma",
+   "imagem": 0.16,
+   "som": 0,
+   "ms": 7,
+   "ok": true
+  },
+  {
+   "controle": "particulas",
+   "valor": "brasas",
+   "imagem": 0.26,
+   "som": 0,
+   "ms": 7,
+   "ok": true
+  }
+ ]
+}

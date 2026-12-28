@@ -1,0 +1,82 @@
+{
+ "versao": 1,
+ "audioOuvido": false,
+ "resumo": "Do problema ao produto: poucas palavras em cima e uma tela que se preenche embaixo.",
+ "gancho": "Uma palavra grande brilha no escuro e outra, enorme e apagada, corre no fundo.",
+ "imagem": "Interface desenhada, com cantos redondos, ícones de linha e luz difusa",
+ "profundidade": "Brilhos ao fundo, palavra apagada, tela, etiquetas e pontos de luz na frente",
+ "luz": "Halos macios na cor de destaque",
+ "cor": "Quase preto, creme e uma cor forte, em três fundos que se alternam",
+ "camera": "Contínua e leve. A tela chega inclinada, assenta e segue girando pouco",
+ "ritmo": "17 cenas em 45 s. Ideia nova a cada 1,3 a 2,5 s",
+ "texto": "De 3 a 7 palavras. A principal maior e na cor de destaque. Entram desfocadas, no tempo da voz",
+ "transicoes": [
+  "Fundo troca de escuro para claro na palavra",
+  "O símbolo cresce desfocado e vira a próxima cena",
+  "A tela nova empurra a anterior"
+ ],
+ "cenas": [
+  {
+   "de": 0,
+   "ate": 7,
+   "acao": "Promessa e valor de quem assiste",
+   "camera": "Parada",
+   "passagem": "Escuro para claro",
+   "movimento": "Ícones entram com mola e etiquetas os acompanham"
+  },
+  {
+   "de": 7,
+   "ate": 11,
+   "acao": "Uma agenda se enche até o limite",
+   "camera": "Tela inclinada, de baixo",
+   "passagem": "Cor cheia",
+   "movimento": "Blocos entram um a um e o número sobe junto"
+  },
+  {
+   "de": 11,
+   "ate": 14,
+   "acao": "A pergunta que vira o vídeo",
+   "camera": "Parada",
+   "passagem": "Símbolo nasce do desfoque",
+   "movimento": "Brilho respira"
+  },
+  {
+   "de": 14,
+   "ate": 21,
+   "acao": "Três telas: painel, conversa e compra",
+   "camera": "Tela gira pouco e assenta",
+   "passagem": "Troca de fundo",
+   "movimento": "Contador, gráfico que se desenha, digitação, cursor e confirmação"
+  },
+  {
+   "de": 21,
+   "ate": 31.5,
+   "acao": "O que cada lado traz",
+   "camera": "Parada",
+   "passagem": "Etiquetas se juntam",
+   "movimento": "Etiquetas saem do símbolo em leque"
+  },
+  {
+   "de": 31.5,
+   "ate": 39.8,
+   "acao": "Caminho em três pontos e a virada",
+   "camera": "Parada",
+   "passagem": "Cor cheia",
+   "movimento": "Linha se desenha e vira curva que sobe"
+  }
+ ],
+ "aproveitar": [
+  "Uma ação por tela, com começo e resultado",
+  "Número e gráfico se movem juntos e param no mesmo instante",
+  "O cursor chega, espera 0,15 s e clica. O botão afunda",
+  "A palavra apagada do fundo corre ao contrário da tela",
+  "Três fundos alternados, nunca dois iguais seguidos",
+  "Texto entra com desfoque de 12 px em 0,3 s"
+ ],
+ "naoCopiar": [
+  "Marca, logo e nome de produto",
+  "Personagem, lugar e história",
+  "Frases e piadas",
+  "Números, depoimentos e preços inventados"
+ ]
+}

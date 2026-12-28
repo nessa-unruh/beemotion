@@ -1,0 +1,59 @@
+{
+ "versao": 1,
+ "audioOuvido": false,
+ "resumo": "Desenhos simples de caneta explicam uma ideia invertendo a expectativa: o café não dá energia, só tranca a porta para o sono.",
+ "gancho": "A pessoa bebe e a bateria enche. Em um segundo a frase diz que não é bem assim.",
+ "imagem": "Bonequinho de cabeça grande, olho de ponto e braço de linha. Traço de caneta que treme e cor levemente fora do contorno.",
+ "profundidade": "Quase nenhuma: papel, chão de uma linha só e sombra curta.",
+ "luz": "Clara e uniforme, de papel.",
+ "cor": "Papel creme, vermelho, amarelo e azul. Cada cor tem uma função.",
+ "camera": "Parada para ler. Mergulha no rosto para entrar na metáfora.",
+ "ritmo": "Uma ideia por cena de 2 s. O traço muda cerca de 8 vezes por segundo.",
+ "texto": "Letra de mão no terço de cima, junto da fala. A palavra-chave fica em uma etiqueta vermelha.",
+ "transicoes": [
+  "A câmera entra na cabeça e a cena seguinte acontece lá dentro"
+ ],
+ "cenas": [
+  {
+   "de": 0,
+   "ate": 1.85,
+   "comeca": "Ela bebe e a bateria enche",
+   "termina": "A bateria é riscada",
+   "acao": "A crença aparece e é negada",
+   "planos": [
+    "papel",
+    "assunto: pessoa e bateria"
+   ],
+   "camera": "Parada e depois mergulho na testa",
+   "passagem": "Entra na cabeça",
+   "texto": "O café não te dá energia",
+   "movimento": "Bebe, espera, se decepciona. O risco vermelho é desenhado na hora"
+  },
+  {
+   "de": 1.85,
+   "ate": 4,
+   "comeca": "O sono chega perto da porta aberta",
+   "termina": "O grão guarda a porta trancada",
+   "acao": "O grão cai, fecha a porta e cruza os braços",
+   "planos": [
+    "parede",
+    "assunto: porta, grão e sono"
+   ],
+   "camera": "Parada",
+   "passagem": "Fim",
+   "texto": "Ele só tranca a porta pro sono",
+   "movimento": "Queda com achatamento, porta que bate, cadeado que balança e sono que abre os olhos"
+  }
+ ],
+ "aproveitar": [
+  "Ideia abstrata vira personagem com atitude",
+  "Dizer o que não é e mostrar o que é",
+  "Pouco elemento, muito espaço livre",
+  "Traço vivo mesmo com a figura parada",
+  "Uma cor de alerta só para a palavra que importa"
+ ],
+ "naoCopiar": [
+  "A moça, o grão de óculos, o sono de gorro",
+  "A explicação do café"
+ ]
+}

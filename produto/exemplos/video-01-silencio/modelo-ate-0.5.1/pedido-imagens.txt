@@ -1,0 +1,116 @@
+Você vai produzir o pacote completo de imagens de um curta de animação vertical de 30 segundos. São 34 imagens. No fim, entregue tudo em um único arquivo silencio.zip.
+
+COMO TRABALHAR
+- Gere uma imagem por vez, na ordem da lista, sem parar para pedir opinião. Se você precisar parar por limite, eu escrevo "continuar" e você segue do ponto em que parou.
+- Nunca junte várias imagens em uma folha só. Cada arquivo é uma imagem separada.
+- Antes de cada imagem do personagem, use heroi_01_dormindo como referência e EDITE essa imagem. Mude só o que eu descrever.
+- Confira cada imagem antes de seguir: mesmo rosto, mesma roupa, mesma poltrona, cinco dedos em cada mão, nada cortado. Refaça a que falhar.
+
+VISUAL (vale para todas)
+- Animação 3D de cinema, com personagens caricatos, formas exageradas, tecido, pele e pelos com textura realista. Personagens originais. Não imite personagem, filme ou estúdio existente.
+- Luz de fim de tarde: luz dourada quente vindo da esquerda, sombra azulada suave à direita, contraluz fina nas bordas. A mesma luz em todas.
+- Paleta: parede azul-petróleo, poltrona vermelho-tomate, madeira cor de mel, detalhes em creme. O fone é amarelo-mostarda com creme.
+- Sem texto, letras, números, logotipo ou marca-d'água.
+
+FUNDO E TAMANHO
+- As três imagens de CENÁRIO ocupam o quadro todo, exceto a que eu marcar.
+- Todas as outras saem em PNG com fundo transparente de verdade, recortadas no contorno, sem sombra no fundo, sem chão e sem halo. Fundo quadriculado desenhado não serve.
+- Vertical 2:3 para cenário e personagens. Quadrado 1:1 para as partes do produto e os objetos. Use a maior resolução que você tiver.
+- Deixe uma folga de pelo menos 5% entre o desenho e as bordas, exceto onde eu pedir close.
+
+PERSONAGENS
+- HERÓI: senhor de uns 75 anos, magro, cabeça grande, careca no topo com tufos brancos dos lados, sobrancelhas brancas enormes, bigode branco farto que deixa a boca visível, nariz comprido e redondo na ponta, óculos redondos de aro fino. Pijama listrado de azul-claro e creme, meias cor de vinho. Bem expressivo.
+- POLTRONA: grande, antiga, de veludo vermelho-tomate, com botões no encosto e braços largos e redondos.
+- VIZINHA DA FURADEIRA: mulher de uns 50 anos, forte e baixinha, cabelo cacheado preso com lenço laranja, macacão jeans, óculos de proteção na testa.
+- VIZINHO DO TROMBONE: homem alto e muito magro, uns 30 anos, cabelo ruivo espetado, suéter roxo, trombone dourado.
+- CACHORRO: vira-lata pequeno, pelo bege arrepiado, orelhas enormes, coleira vermelha.
+
+PRODUTO
+- FONE DE OUVIDO grande, de arco, que cobre a orelha. Conchas redondas em amarelo-mostarda fosco, almofadas grossas cor creme, arco acolchoado creme, hastes de metal escovado. Deve ser idêntico em todas as imagens.
+
+
+PASTA 1: cenario
+1. sala.png
+Sala de um apartamento antigo, vista de frente, na altura dos olhos de quem está sentado. Parede azul-petróleo ocupando o fundo, lisa e livre no terço de cima. Janela com cortina à esquerda, porta de madeira à direita, um quadro de paisagem pendurado no meio da parede, chão de madeira cor de mel e um tapete redondo no centro. Sem poltrona e sem pessoas: o centro fica vazio, porque o personagem entra ali.
+2. sala_buraco.png
+Edite sala.png. Exatamente a mesma sala, câmera e luz, mas a parede do fundo tem um buraco enorme e irregular no centro, com tijolos quebrados na borda e entulho no chão junto da parede. Pelo buraco se vê o apartamento vizinho, claro e com poeira no ar. O quadro sumiu. Sem pessoas.
+3. frente.png (fundo transparente)
+Objetos que ficam bem na frente da câmera, na base do quadro: à esquerda, uma mesinha lateral de madeira com xícara e pires e uma pilha de livros sem título; à direita, um abajur baixo de cúpula creme. O centro fica vazio e transparente. Tudo só no terço de baixo.
+
+PASTA 2: heroi
+Em todas, menos nos closes e na poltrona vazia, o herói está sentado na poltrona, de frente para a câmera e com o corpo inteiro visível, dos tufos de cabelo às meias. A poltrona fica no mesmo lugar, tamanho e ângulo em todas, porque as imagens vão ser trocadas uma pela outra no mesmo ponto da tela. Fundo transparente.
+4. heroi_01_dormindo.png
+Afundado na poltrona, cabeça tombada de lado, olhos fechados, boca fechada, mãos cruzadas na barriga.
+5. heroi_02_ronco.png
+A mesma pose, com a boca bem aberta roncando e o bigode levantado.
+6. heroi_03_susto.png
+Pulo de susto: corpo erguido e esticado, mãos agarradas nos braços da poltrona, pés no ar, olhos arregalados, óculos tortos, boca aberta, tufos de cabelo em pé.
+7. heroi_04_travesseiro.png
+Furioso, apertando um travesseiro creme dobrado contra as duas orelhas, olhos espremidos, dentes cerrados.
+8. heroi_05_grito.png
+A mesma pose do travesseiro, agora gritando, boca muito aberta e rosto vermelho.
+9. heroi_06_caixa.png
+Segura no colo, com as duas mãos, uma caixa quadrada de papelão creme, fechada, com fita mostarda. Olha para a caixa, desconfiado, uma sobrancelha levantada.
+10. heroi_07_caixa_aberta.png
+A mesma caixa, aberta. Uma luz dourada sai de dentro e ilumina o rosto dele de baixo para cima. Olhos brilhando, boca aberta de encanto.
+11. heroi_08_maos.png
+Sem caixa. As duas mãos na frente do peito, palmas para cima e abertas, separadas, prontas para receber um objeto que vai flutuar acima delas. Olha para o espaço vazio acima das mãos, maravilhado.
+12. heroi_09_colocando.png
+Colocando o fone na cabeça, com as duas mãos segurando as conchas perto das orelhas. Olhos para cima, sorriso de expectativa.
+13. heroi_10_paz.png
+Com o fone na cabeça. Afundado na poltrona, olhos fechados, sorriso enorme e bobo de felicidade, braços largados sobre os braços da poltrona, pés cruzados.
+14. heroi_11_espia.png
+A mesma pose da paz, com um olho só aberto, olhando para a direita da imagem, sobrancelha levantada.
+15. heroi_12_levanta.png
+Com o fone na cabeça, afasta uma das conchas da orelha com uma mão. Rosto de quem ouviu um barulho horrível: careta, dentes à mostra, um olho fechado.
+16. heroi_13_close.png
+Close extremo do rosto, sem poltrona e sem fone: a cabeça ocupa o quadro quase todo, vista com lente grande-angular. Olhos arregalados, óculos tortos, boca aberta gritando, pó de gesso no cabelo e no bigode.
+17. heroi_14_close_paz.png
+Close do rosto com o fone, olhos fechados, sorriso enorme. Mesmo enquadramento do close anterior.
+18. heroi_15_close_espia.png
+O close da paz, com um olho só aberto, olhando para a direita.
+19. poltrona_vazia.png
+A mesma poltrona, no mesmo lugar, tamanho e ângulo das imagens do herói, sem ninguém.
+
+PASTA 3: vizinhos
+Corpo inteiro, em pé, fundo transparente.
+20. vizinha_furadeira.png
+Segura com as duas mãos uma furadeira laranja enorme, apontada para a frente e um pouco para a direita. Óculos de proteção nos olhos, sorriso determinado, coberta de pó.
+21. vizinha_vergonha.png
+A mesma vizinha, congelada, furadeira abaixada em uma mão, a outra na boca, olhos arregalados de vergonha, coberta de pó.
+22. vizinho_trombone.png
+Tocando o trombone com toda a força, bochechas muito cheias, corpo inclinado para trás, olhos fechados.
+23. vizinho_vergonha.png
+O mesmo vizinho, congelado, trombone abaixado, sorriso amarelo e ombros encolhidos.
+24. cachorro_latindo.png
+O cachorro latindo, boca bem aberta, patas da frente no ar, orelhas voando.
+25. cachorro_sentado.png
+O mesmo cachorro sentado, boca fechada, cabeça inclinada, cara de curioso.
+26. turma_dormindo.png (horizontal 3:2)
+A vizinha, o vizinho e o cachorro sentados no chão, encostados um no outro e dormindo felizes. Cada um usa o mesmo fone mostarda, e o cachorro usa um pequeno. A furadeira e o trombone estão largados ao lado.
+
+PASTA 4: produto
+O fone nas mesmas cores e na mesma luz. As partes são vistas em três quartos, viradas um pouco para a direita, todas no MESMO ângulo e na mesma escala, porque vão ficar enfileiradas no ar como uma vista explodida.
+27. fone_inteiro.png
+O fone inteiro, visto de frente e levemente de três quartos, com as duas conchas e o arco aparecendo.
+28. parte_almofada.png
+Só a almofada: um anel grosso cor creme, macio, com costura visível e o centro vazio e transparente.
+29. parte_alto_falante.png
+Só o alto-falante redondo e fino: cone escuro, borda de metal e bobina cor de cobre.
+30. parte_placa.png
+Só uma placa eletrônica redonda, azul-marinho, com componentes pequenos e um microfone minúsculo dourado em destaque na borda.
+31. parte_concha.png
+Só a concha externa redonda, amarelo-mostarda fosca, com o encaixe da haste em cima.
+
+PASTA 5: objetos
+32. broca.png
+Só a ponta de uma broca de metal enorme e em espiral, na horizontal, apontada para a direita, com um anel de reboco rachado e pedaços de tijolo em volta da base, como se tivesse acabado de atravessar uma parede.
+33. tijolos.png
+Oito pedaços de tijolo e reboco, de tamanhos e formatos diferentes, soltos no ar e bem separados uns dos outros, sem encostar.
+34. poeira.png (fundo PRETO puro, não transparente)
+Uma nuvem densa de poeira clara de obra se expandindo do centro.
+
+ENTREGA
+Quando as 34 estiverem prontas, monte com Python o arquivo silencio.zip, com as pastas cenario, heroi, vizinhos, produto e objetos, os nomes exatamente como acima e os arquivos na resolução original, sem reduzir. Confira a contagem: 3, 16, 7, 5 e 3, total 34. Me dê o link do zip.
+
+Comece agora pela imagem 1.

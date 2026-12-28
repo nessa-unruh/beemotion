@@ -1,0 +1,154 @@
+{
+  "id": "produto-camadas",
+  "nome": "Produto em camadas",
+  "como": "O produto se desmonta e remonta, com etiqueta em cada parte",
+  "bom": "Comida, cosméticos, eletrônicos, roupas",
+  "grupo": "Vender",
+  "pronto": false,
+  "desenhoPadrao": "foto-realista",
+  "desenhosRecomendados": [
+    "foto-realista",
+    "3d-fofo",
+    "massinha",
+    "cor-chapada"
+  ],
+  "opcoes": [
+    {
+      "id": "movimento",
+      "rotulo": "Movimento",
+      "tipo": "escolha",
+      "valores": [
+        {
+          "id": "desmontar",
+          "nome": "Desmontar"
+        },
+        {
+          "id": "montar",
+          "nome": "Montar"
+        },
+        {
+          "id": "cair-em-camadas",
+          "nome": "Cair em camadas"
+        },
+        {
+          "id": "girar",
+          "nome": "Girar"
+        }
+      ],
+      "padrao": "desmontar",
+      "efeito": "imediato"
+    },
+    {
+      "id": "quantidade-de-camadas",
+      "rotulo": "Quantidade de camadas",
+      "tipo": "escolha",
+      "valores": [
+        {
+          "id": "6",
+          "nome": "6"
+        },
+        {
+          "id": "3",
+          "nome": "3"
+        },
+        {
+          "id": "4",
+          "nome": "4"
+        },
+        {
+          "id": "5",
+          "nome": "5"
+        },
+        {
+          "id": "7",
+          "nome": "7"
+        },
+        {
+          "id": "8",
+          "nome": "8"
+        }
+      ],
+      "padrao": "6",
+      "efeito": "imediato"
+    },
+    {
+      "id": "etiquetas",
+      "rotulo": "Etiquetas",
+      "tipo": "escolha",
+      "valores": [
+        {
+          "id": "nome",
+          "nome": "Nome"
+        },
+        {
+          "id": "beneficio",
+          "nome": "Benefício"
+        },
+        {
+          "id": "numero",
+          "nome": "Número"
+        },
+        {
+          "id": "preco",
+          "nome": "Preço"
+        },
+        {
+          "id": "sem-etiqueta",
+          "nome": "Sem etiqueta"
+        }
+      ],
+      "padrao": "nome",
+      "efeito": "imediato"
+    },
+    {
+      "id": "fundo",
+      "rotulo": "Fundo",
+      "tipo": "escolha",
+      "valores": [
+        {
+          "id": "circulo-atras",
+          "nome": "Círculo atrás"
+        },
+        {
+          "id": "cor-unica",
+          "nome": "Cor única"
+        },
+        {
+          "id": "duas-cores",
+          "nome": "Duas cores"
+        },
+        {
+          "id": "raios",
+          "nome": "Raios"
+        }
+      ],
+      "padrao": "circulo-atras",
+      "efeito": "imediato"
+    },
+    {
+      "id": "detalhes",
+      "rotulo": "Detalhes",
+      "tipo": "escolha",
+      "valores": [
+        {
+          "id": "ingredientes-voando",
+          "nome": "Ingredientes voando"
+        },
+        {
+          "id": "respingos",
+          "nome": "Respingos"
+        },
+        {
+          "id": "fumaca",
+          "nome": "Fumaça"
+        },
+        {
+          "id": "brilho",
+          "nome": "Brilho"
+        }
+      ],
+      "padrao": "ingredientes-voando",
+      "efeito": "imediato"
+    }
+  ]
+}

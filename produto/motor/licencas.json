@@ -1,0 +1,395 @@
+[
+  {
+    "item": "pixi.js",
+    "versao": "8.24.0",
+    "uso": "desenho",
+    "licenca": "MIT",
+    "autor": "PixiJS Team",
+    "endereco": "https://www.npmjs.com/package/pixi.js",
+    "data": "2026-12-26"
+  },
+  {
+    "item": "mediabunny",
+    "versao": "1.66.8",
+    "uso": "MP4",
+    "licenca": "MPL-2.0",
+    "autor": "Vanilagy",
+    "endereco": "https://www.npmjs.com/package/mediabunny",
+    "data": "2026-12-26",
+    "observacao": "Alterações nos arquivos da biblioteca precisam ser publicadas."
+  },
+  {
+    "item": "@mediabunny/aac-encoder",
+    "versao": "1.66.8",
+    "uso": "AAC de reserva",
+    "licenca": "MPL-2.0",
+    "autor": "Vanilagy",
+    "endereco": "https://www.npmjs.com/package/@mediabunny/aac-encoder",
+    "data": "2026-12-26",
+    "observacao": "Contém FFmpeg sob LGPL 2.1+. Revisão jurídica pendente."
+  },
+  {
+    "item": "zod",
+    "versao": "4.6.7",
+    "uso": "validação da receita",
+    "licenca": "MIT",
+    "autor": "Colin McDonnell <zod@colinhacks.com>",
+    "endereco": "https://www.npmjs.com/package/zod",
+    "data": "2026-12-26"
+  },
+  {
+    "item": "imagens/relogio.png",
+    "uso": "imagem de teste",
+    "licenca": "própria",
+    "autor": "gerada por código neste projeto (ferramentas/imagens.glsl)",
+    "data": "2026-12-26"
+  },
+  {
+    "item": "imagens/rolo.png",
+    "uso": "imagem de teste",
+    "licenca": "própria",
+    "autor": "gerada por código neste projeto (ferramentas/imagens.glsl)",
+    "data": "2026-12-26"
+  },
+  {
+    "item": "imagens/trigo.png",
+    "uso": "imagem de teste",
+    "licenca": "própria",
+    "autor": "gerada por código neste projeto (ferramentas/imagens.glsl)",
+    "data": "2026-12-26"
+  },
+  {
+    "item": "imagens/forno.png",
+    "uso": "imagem de teste",
+    "licenca": "própria",
+    "autor": "gerada por código neste projeto (ferramentas/imagens.glsl)",
+    "data": "2026-12-26"
+  },
+  {
+    "item": "imagens/pao.png",
+    "uso": "imagem de teste",
+    "licenca": "própria",
+    "autor": "gerada por código neste projeto (ferramentas/imagens.glsl)",
+    "data": "2026-12-26"
+  },
+  {
+    "item": "imagens/croissant.png",
+    "uso": "imagem de teste",
+    "licenca": "própria",
+    "autor": "gerada por código neste projeto (ferramentas/imagens.glsl)",
+    "data": "2026-12-26"
+  },
+  {
+    "item": "trilha e efeitos",
+    "uso": "som",
+    "licenca": "próprio",
+    "autor": "sintetizados por código neste projeto (src/motor/som.ts)",
+    "data": "2026-12-26"
+  },
+  {
+    "item": "@fontsource/big-shoulders-display",
+    "versao": "6.0.0",
+    "uso": "fonte",
+    "licenca": "OFL-1.1",
+    "autor": "Copyright 2019 The Big Shoulders Project Authors (https://github.com/xotypeco/big_shoulders)",
+    "endereco": "https://www.npmjs.com/package/@fontsource/big-shoulders-display",
+    "data": "2026-12-26"
+  },
+  {
+    "item": "@fontsource/newsreader",
+    "versao": "6.0.0",
+    "uso": "fonte",
+    "licenca": "OFL-1.1",
+    "autor": "Copyright 2020 The Newsreader Project Authors (http://github.com/productiontype/Newsreader)",
+    "endereco": "https://www.npmjs.com/package/@fontsource/newsreader",
+    "data": "2026-12-26"
+  },
+  {
+    "item": "@fontsource/league-gothic",
+    "versao": "6.0.0",
+    "uso": "fonte",
+    "licenca": "OFL-1.1",
+    "autor": "Copyright 2010 The League Gothic Project Authors (https://github.com/theleagueof/league-gothic)",
+    "endereco": "https://www.npmjs.com/package/@fontsource/league-gothic",
+    "data": "2026-12-26"
+  },
+  {
+    "item": "@fontsource/literata",
+    "versao": "6.0.0",
+    "uso": "fonte",
+    "licenca": "OFL-1.1",
+    "autor": "Copyright 2017 The Literata Project Authors (https://github.com/googlefonts/literata)",
+    "endereco": "https://www.npmjs.com/package/@fontsource/literata",
+    "data": "2026-12-26"
+  },
+  {
+    "item": "@fontsource/gloock",
+    "versao": "6.0.0",
+    "uso": "fonte",
+    "licenca": "OFL-1.1",
+    "autor": "Copyright 2022 The Gloock Project Authors (https://github.com/duartp/gloock)",
+    "endereco": "https://www.npmjs.com/package/@fontsource/gloock",
+    "data": "2026-12-26"
+  },
+  {
+    "item": "@fontsource/instrument-sans",
+    "versao": "6.0.0",
+    "uso": "fonte",
+    "licenca": "OFL-1.1",
+    "autor": "Copyright 2022 The Instrument Sans Project Authors (https://github.com/Instrument/instrument-sans)",
+    "endereco": "https://www.npmjs.com/package/@fontsource/instrument-sans",
+    "data": "2026-12-26"
+  },
+  {
+    "item": "@fontsource/young-serif",
+    "versao": "6.0.0",
+    "uso": "fonte",
+    "licenca": "OFL-1.1",
+    "autor": "Copyright 2023 The Young Serif Project Authors (https://github.com/noirblancrouge/YoungSerif)",
+    "endereco": "https://www.npmjs.com/package/@fontsource/young-serif",
+    "data": "2026-12-26"
+  },
+  {
+    "item": "@fontsource/sometype-mono",
+    "versao": "6.0.0",
+    "uso": "fonte",
+    "licenca": "OFL-1.1",
+    "autor": "Copyright 2018 The Sometype Mono Project Authors (https://github.com/googlefonts/sometype-mono)",
+    "endereco": "https://www.npmjs.com/package/@fontsource/sometype-mono",
+    "data": "2026-12-26"
+  },
+  {
+    "item": "@fontsource/bagel-fat-one",
+    "versao": "6.0.0",
+    "uso": "fonte",
+    "licenca": "OFL-1.1",
+    "autor": "Copyright 2022 The Bagel Fat Project Authors (https://github.com/JAMO-TYPEFACE/BagelFat)",
+    "endereco": "https://www.npmjs.com/package/@fontsource/bagel-fat-one",
+    "data": "2026-12-26"
+  },
+  {
+    "item": "@fontsource/familjen-grotesk",
+    "versao": "6.0.0",
+    "uso": "fonte",
+    "licenca": "OFL-1.1",
+    "autor": "Copyright 2021 The Familjen Grotesk Project Authors (https://github.com/Familjen-Sthlm/Familjen-Grotesk)",
+    "endereco": "https://www.npmjs.com/package/@fontsource/familjen-grotesk",
+    "data": "2026-12-26"
+  },
+  {
+    "item": "@fontsource/anybody",
+    "versao": "6.0.0",
+    "uso": "fonte",
+    "licenca": "OFL-1.1",
+    "autor": "Copyright 2020 The Anybody Project Authors (https://github.com/Etcetera-Type-Co/Anybody)",
+    "endereco": "https://www.npmjs.com/package/@fontsource/anybody",
+    "data": "2026-12-26"
+  },
+  {
+    "item": "@fontsource/rethink-sans",
+    "versao": "6.0.0",
+    "uso": "fonte",
+    "licenca": "OFL-1.1",
+    "autor": "Copyright 2022 The Rethink Sans Project Authors (https://github.com/hans-thiessen/Rethink-Sans)",
+    "endereco": "https://www.npmjs.com/package/@fontsource/rethink-sans",
+    "data": "2026-12-26"
+  },
+  {
+    "item": "@fontsource/bricolage-grotesque",
+    "versao": "6.0.0",
+    "uso": "fonte",
+    "licenca": "OFL-1.1",
+    "autor": "Copyright 2022 The Bricolage Grotesque Project Authors (https://github.com/ateliertriay/bricolage)",
+    "endereco": "https://www.npmjs.com/package/@fontsource/bricolage-grotesque",
+    "data": "2026-12-26"
+  },
+  {
+    "item": "@fontsource/dm-mono",
+    "versao": "6.0.0",
+    "uso": "fonte",
+    "licenca": "OFL-1.1",
+    "autor": "Copyright 2020 The DM Mono Project Authors (https://www.github.com/googlefonts/dm-mono)",
+    "endereco": "https://www.npmjs.com/package/@fontsource/dm-mono",
+    "data": "2026-12-26"
+  },
+  {
+    "item": "@fontsource/titan-one",
+    "versao": "6.0.0",
+    "uso": "fonte",
+    "licenca": "OFL-1.1",
+    "autor": "Copyright (c) 2011, Rodrigo Fuenzalida (www.rfuenzalida.com|hello@rfuenzalida.com),",
+    "endereco": "https://www.npmjs.com/package/@fontsource/titan-one",
+    "data": "2026-12-28"
+  },
+  {
+    "item": "@fontsource/chango",
+    "versao": "6.0.0",
+    "uso": "fonte",
+    "licenca": "OFL-1.1",
+    "autor": "Copyright (c) 2011 Fontstage (info@fontstage.com), with Reserved Font Names, 'Chango'",
+    "endereco": "https://www.npmjs.com/package/@fontsource/chango",
+    "data": "2026-12-28"
+  },
+  {
+    "item": "@fontsource/gorditas",
+    "versao": "6.0.0",
+    "uso": "fonte",
+    "licenca": "OFL-1.1",
+    "autor": "Copyright (c) 2011 by Gustavo Dipre (gbrenda1987@gmail.com), with Reserved Font Name \"Gorditas\".",
+    "endereco": "https://www.npmjs.com/package/@fontsource/gorditas",
+    "data": "2026-12-28"
+  },
+  {
+    "item": "@fontsource/oleo-script",
+    "versao": "6.0.0",
+    "uso": "fonte",
+    "licenca": "OFL-1.1",
+    "autor": "Copyright (c) 2012, Soytutype (contact@soytutype.com.ar|soytutype@gmail.com), with Reserved Font Name \"Oleo Script\"",
+    "endereco": "https://www.npmjs.com/package/@fontsource/oleo-script",
+    "data": "2026-12-28"
+  },
+  {
+    "item": "@fontsource/limelight",
+    "versao": "6.0.0",
+    "uso": "fonte",
+    "licenca": "OFL-1.1",
+    "autor": "Copyright (c) 2011 by Sorkin Type Co (www.sorkintype.com),",
+    "endereco": "https://www.npmjs.com/package/@fontsource/limelight",
+    "data": "2026-12-28"
+  },
+  {
+    "item": "@fontsource/gochi-hand",
+    "versao": "6.0.0",
+    "uso": "fonte",
+    "licenca": "OFL-1.1",
+    "autor": "Copyright (c) 2011, Juan Pablo del Peral (juandelperal@htfonts.com), ",
+    "endereco": "https://www.npmjs.com/package/@fontsource/gochi-hand",
+    "data": "2026-12-28"
+  },
+  {
+    "item": "@fontsource/unbounded",
+    "versao": "6.0.1",
+    "uso": "fonte",
+    "licenca": "OFL-1.1",
+    "autor": "Copyright 2022 The Unbounded Project Authors (https://github.com/googlefonts/unbounded)",
+    "endereco": "https://www.npmjs.com/package/@fontsource/unbounded",
+    "data": "2026-12-28"
+  },
+  {
+    "item": "@fontsource/fredoka",
+    "versao": "6.0.0",
+    "uso": "fonte",
+    "licenca": "OFL-1.1",
+    "autor": "Copyright 2016 The Fredoka Project Authors (https://github.com/hafontia/Fredoka-One)",
+    "endereco": "https://www.npmjs.com/package/@fontsource/fredoka",
+    "data": "2026-12-28"
+  },
+  {
+    "item": "@fontsource/nunito",
+    "versao": "6.0.1",
+    "uso": "fonte",
+    "licenca": "OFL-1.1",
+    "autor": "Copyright 2014 The Nunito Project Authors (https://github.com/googlefonts/nunito)",
+    "endereco": "https://www.npmjs.com/package/@fontsource/nunito",
+    "data": "2026-12-28"
+  },
+  {
+    "item": "@fontsource/bangers",
+    "versao": "6.0.1",
+    "uso": "fonte",
+    "licenca": "OFL-1.1",
+    "autor": "Copyright 2010 The Bangers Project Authors (https://github.com/googlefonts/bangers)",
+    "endereco": "https://www.npmjs.com/package/@fontsource/bangers",
+    "data": "2026-12-28"
+  },
+  {
+    "item": "@fontsource/bebas-neue",
+    "versao": "6.0.0",
+    "uso": "fonte",
+    "licenca": "OFL-1.1",
+    "autor": "Copyright © 2010 by Dharma Type.",
+    "endereco": "https://www.npmjs.com/package/@fontsource/bebas-neue",
+    "data": "2026-12-28"
+  },
+  {
+    "item": "@fontsource/manrope",
+    "versao": "6.0.0",
+    "uso": "fonte",
+    "licenca": "OFL-1.1",
+    "autor": "Copyright 2018 The Manrope Project Authors (https://github.com/googlefonts/manrope)",
+    "endereco": "https://www.npmjs.com/package/@fontsource/manrope",
+    "data": "2026-12-28"
+  },
+  {
+    "item": "@fontsource/archivo-black",
+    "versao": "6.0.0",
+    "uso": "fonte",
+    "licenca": "OFL-1.1",
+    "autor": "Copyright 2017 The Archivo Black Project Authors (https://github.com/Omnibus-Type/ArchivoBlack)",
+    "endereco": "https://www.npmjs.com/package/@fontsource/archivo-black",
+    "data": "2026-12-28"
+  },
+  {
+    "item": "@fontsource/archivo",
+    "versao": "6.0.1",
+    "uso": "fonte",
+    "licenca": "OFL-1.1",
+    "autor": "Copyright 2020 The Archivo Project Authors (https://github.com/Omnibus-Type/Archivo)",
+    "endereco": "https://www.npmjs.com/package/@fontsource/archivo",
+    "data": "2026-12-28"
+  },
+  {
+    "item": "@fontsource/space-grotesk",
+    "versao": "6.0.1",
+    "uso": "fonte",
+    "licenca": "OFL-1.1",
+    "autor": "Copyright 2020 The Space Grotesk Project Authors (https://github.com/floriankarsten/space-grotesk)",
+    "endereco": "https://www.npmjs.com/package/@fontsource/space-grotesk",
+    "data": "2026-12-28"
+  },
+  {
+    "item": "@fontsource/space-mono",
+    "versao": "6.0.1",
+    "uso": "fonte",
+    "licenca": "OFL-1.1",
+    "autor": "Copyright 2016 The Space Mono Project Authors (https://github.com/googlefonts/spacemono)",
+    "endereco": "https://www.npmjs.com/package/@fontsource/space-mono",
+    "data": "2026-12-28"
+  },
+  {
+    "item": "@fontsource/caveat-brush",
+    "versao": "6.0.0",
+    "uso": "fonte",
+    "licenca": "OFL-1.1",
+    "autor": "Copyright 2015 Google Inc. All Rights Reserved.",
+    "endereco": "https://www.npmjs.com/package/@fontsource/caveat-brush",
+    "data": "2026-12-28"
+  },
+  {
+    "item": "@fontsource/pacifico",
+    "versao": "6.0.1",
+    "uso": "fonte",
+    "licenca": "OFL-1.1",
+    "autor": "Copyright 2018 The Pacifico Project Authors (https://github.com/googlefonts/Pacifico)",
+    "endereco": "https://www.npmjs.com/package/@fontsource/pacifico",
+    "data": "2026-12-28"
+  },
+  {
+    "item": "@fontsource/playfair-display",
+    "versao": "6.0.1",
+    "uso": "fonte",
+    "licenca": "OFL-1.1",
+    "autor": "Copyright 2017 The Playfair Display Project Authors (https://github.com/clauseggers/Playfair-Display), with Reserved Font Name \"Playfair Display\"",
+    "endereco": "https://www.npmjs.com/package/@fontsource/playfair-display",
+    "data": "2026-12-28"
+  },
+  {
+    "item": "@fontsource/bodoni-moda",
+    "versao": "6.0.0",
+    "uso": "fonte",
+    "licenca": "OFL-1.1",
+    "autor": "Copyright 2020 The Bodoni Moda Project Authors (https://github.com/indestructible-type/Bodoni)",
+    "endereco": "https://www.npmjs.com/package/@fontsource/bodoni-moda",
+    "data": "2026-12-28"
+  }
+]

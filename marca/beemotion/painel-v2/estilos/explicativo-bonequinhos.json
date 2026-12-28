@@ -1,0 +1,78 @@
+{
+  "id": "explicativo-bonequinhos",
+  "nome": "Explicativo com bonequinhos",
+  "como": "Bonecos simples encenam o que o narrador explica",
+  "bom": "Ensinar, saúde, direitos, treinamento",
+  "desenhoPadrao": "traco-simples",
+  "desenhosRecomendados": [
+    "traco-simples",
+    "cor-chapada",
+    "massinha",
+    "guache",
+    "lapis-de-cor",
+    "giz-de-cera"
+  ],
+  "opcoes": [
+    {
+      "id": "boneco",
+      "rotulo": "Boneco",
+      "efeito": "imediato",
+      "valores": [
+        "Palito",
+        "Cabeça grande",
+        "Silhueta",
+        "Detalhado"
+      ],
+      "padrao": "Palito",
+      "varios": false
+    },
+    {
+      "id": "cenario",
+      "rotulo": "Cenário",
+      "efeito": "imediato",
+      "valores": [
+        "Simples",
+        "Branco",
+        "Completo"
+      ],
+      "padrao": "Simples",
+      "varios": false
+    },
+    {
+      "id": "o-desenho-aparece",
+      "rotulo": "O desenho aparece",
+      "efeito": "imediato",
+      "valores": [
+        "Sendo traçado",
+        "Pronto",
+        "Peça por peça"
+      ],
+      "padrao": "Sendo traçado",
+      "varios": false
+    },
+    {
+      "id": "apoios",
+      "rotulo": "Apoios",
+      "efeito": "imediato",
+      "valores": [
+        "Palavras-chave",
+        "Ícones",
+        "Setas",
+        "Números"
+      ],
+      "padrao": "Palavras-chave",
+      "varios": false
+    },
+    {
+      "id": "quem-fala",
+      "rotulo": "Quem fala",
+      "efeito": "novo-roteiro",
+      "valores": [
+        "Só narrador",
+        "Narrador e personagens"
+      ],
+      "padrao": "Só narrador",
+      "varios": false
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "id": "explicativo-editorial",
+  "nome": "Explicativo editorial",
+  "como": "Recortes de foto, setas e marca-texto ilustram cada frase",
+  "bom": "Temas, notícias, curiosidades, finanças",
+  "desenhoPadrao": "recorte-editorial",
+  "desenhosRecomendados": [
+    "recorte-editorial",
+    "colagem-recortada",
+    "halftone",
+    "gravura-antiga"
+  ],
+  "opcoes": [
+    {
+      "id": "fundo",
+      "rotulo": "Fundo",
+      "efeito": "imediato",
+      "valores": [
+        "Papel claro",
+        "Papel pardo",
+        "Jornal",
+        "Cor chapada",
+        "Quadriculado"
+      ],
+      "padrao": "Papel claro",
+      "varios": false
+    },
+    {
+      "id": "destaques",
+      "rotulo": "Destaques",
+      "efeito": "imediato",
+      "valores": [
+        "Marca-texto",
+        "Círculo à mão",
+        "Setas",
+        "Sublinhado"
+      ],
+      "padrao": "Marca-texto",
+      "varios": false
+    },
+    {
+      "id": "cor-de-destaque",
+      "rotulo": "Cor de destaque",
+      "efeito": "imediato",
+      "valores": [
+        "cor"
+      ],
+      "padrao": "cor",
+      "varios": false
+    },
+    {
+      "id": "elementos-extras",
+      "rotulo": "Elementos extras",
+      "efeito": "novo-roteiro",
+      "valores": [
+        "Mapa",
+        "Gráfico",
+        "Documento",
+        "Linha do tempo"
+      ],
+      "padrao": "Mapa",
+      "varios": false
+    },
+    {
+      "id": "textura",
+      "rotulo": "Textura",
+      "efeito": "imediato",
+      "valores": [
+        "Impressa",
+        "Limpa",
+        "Tela antiga"
+      ],
+      "padrao": "Impressa",
+      "varios": false
+    }
+  ]
+}

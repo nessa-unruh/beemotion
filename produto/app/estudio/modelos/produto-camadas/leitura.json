@@ -1,0 +1,79 @@
+{
+ "versao": 1,
+ "audioOuvido": false,
+ "resumo": "Cada produto se abre no ar, a câmera visita as partes e ele se fecha com impacto.",
+ "gancho": "O produto já está aberto no primeiro quadro e se fecha em meio segundo.",
+ "imagem": "Foto real sobre fundo de uma cor",
+ "profundidade": "Fundo, disco, produto e migalhas na frente",
+ "luz": "Estúdio, com brilho na matéria",
+ "cor": "Um fundo por produto, alternando claro e escuro",
+ "camera": "Aproxima até 1,5 e visita uma parte por vez",
+ "ritmo": "De 4 a 5 s por produto",
+ "texto": "Nome em cima e uma placa curta por parte",
+ "transicoes": [
+  "Impacto e troca de fundo",
+  "O próximo produto cai no lugar"
+ ],
+ "cenas": [
+  {
+   "de": 0,
+   "ate": 2.5,
+   "acao": "Fecha e a pergunta entra",
+   "camera": "Aberta",
+   "passagem": "Corte",
+   "movimento": "Migalhas voam"
+  },
+  {
+   "de": 2.5,
+   "ate": 6.5,
+   "acao": "Primeiro produto, com três partes",
+   "camera": "Aproxima e desce",
+   "passagem": "Fecha com impacto",
+   "movimento": "Abre em 0,8 s e fecha em 0,26 s"
+  },
+  {
+   "de": 6.5,
+   "ate": 11,
+   "acao": "Segundo, com chama sobre uma parte",
+   "camera": "Fechada",
+   "passagem": "Impacto",
+   "movimento": "A chama passa da esquerda para a direita"
+  },
+  {
+   "de": 11,
+   "ate": 16,
+   "acao": "Terceiro, montado de baixo para cima",
+   "camera": "Aberta",
+   "passagem": "Corte",
+   "movimento": "Peso sobe junto com cada parte"
+  },
+  {
+   "de": 16,
+   "ate": 20,
+   "acao": "Quarto, com outra parte em destaque",
+   "camera": "Aproxima",
+   "passagem": "Impacto",
+   "movimento": "Vizinhas desfocam até 9 px"
+  },
+  {
+   "de": 20,
+   "ate": 21.4,
+   "acao": "Todos juntos",
+   "camera": "Aberta",
+   "passagem": "Fim",
+   "movimento": "Chegam em sequência"
+  }
+ ],
+ "aproveitar": [
+  "Nítida só a parte da vez",
+  "Uma surpresa diferente por produto",
+  "Fechar é mais rápido que abrir",
+  "Placa sempre no mesmo lugar",
+  "O inteiro aparece antes e depois de abrir"
+ ],
+ "naoCopiar": [
+  "Marca, logo e nome de produto",
+  "Personagem, lugar e história",
+  "Frases e piadas"
+ ]
+}

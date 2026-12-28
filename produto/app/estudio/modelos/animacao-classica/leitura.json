@@ -1,0 +1,72 @@
+{
+ "versao": 1,
+ "audioOuvido": false,
+ "resumo": "Uma pessoa carrega o mesmo problema por vários lugares até encarar.",
+ "gancho": "Ela atravessa a rua com uma caixa e uma janela escura a acompanha.",
+ "imagem": "Traço de contorno, cor chapada com luz pintada e borda de pincel",
+ "profundidade": "Planta desfocada na frente, pessoa, casas, céu",
+ "luz": "Poste, abajur e lua. A luz conta a emoção",
+ "cor": "Uma família de roxos com amarelo nas janelas",
+ "camera": "Acompanha o passo de lado",
+ "ritmo": "De 2 a 5 s por lugar",
+ "texto": "Poucas palavras em cima, só na ideia principal",
+ "transicoes": [
+  "Pinceladas grossas cobrem e abrem",
+  "A porta se abre e a luz cobre",
+  "A luz apaga e acende em outro lugar"
+ ],
+ "cenas": [
+  {
+   "de": 0,
+   "ate": 8.5,
+   "acao": "Anda por três lugares sem parar",
+   "camera": "Lateral",
+   "passagem": "Pinceladas",
+   "movimento": "O passo continua no mesmo ponto do ciclo"
+  },
+  {
+   "de": 8.5,
+   "ate": 18,
+   "acao": "Fecha, pinta e disfarça a porta",
+   "camera": "Parada",
+   "passagem": "Luz por baixo da porta",
+   "movimento": "Uma ação por segundo"
+  },
+  {
+   "de": 18,
+   "ate": 24.5,
+   "acao": "Entra, tem medo e vê o mapa",
+   "camera": "Média",
+   "passagem": "Zoom na luz",
+   "movimento": "Encolhe antes de se levantar"
+  },
+  {
+   "de": 24.5,
+   "ate": 31.5,
+   "acao": "Cômodos acendem e apagam",
+   "camera": "Aberta",
+   "passagem": "Escurece",
+   "movimento": "Uma luz por palavra"
+  },
+  {
+   "de": 31.5,
+   "ate": 45,
+   "acao": "Símbolos, puxão coletivo e a mala fechada",
+   "camera": "Média",
+   "passagem": "Escuro",
+   "movimento": "Todos puxam com atraso entre si"
+  }
+ ],
+ "aproveitar": [
+  "O passo atravessa o corte",
+  "Um objeto acompanha a pessoa em todas as cenas",
+  "Borda de pincel em volta do quadro",
+  "Algo em primeiro plano passa na frente a cada cena longa",
+  "Luz acende no tempo da palavra"
+ ],
+ "naoCopiar": [
+  "Marca, logo e nome de produto",
+  "Personagem, lugar e história",
+  "Frases e piadas"
+ ]
+}

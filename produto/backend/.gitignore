@@ -1,0 +1,4 @@
+node_modules/
+.local/
+segredos-servidor.env
+chave-publicacao.json

@@ -1,0 +1,72 @@
+{
+ "versao": 1,
+ "audioOuvido": false,
+ "resumo": "Símbolos em preto e branco se montam e se quebram enquanto a frase muda de sentido.",
+ "gancho": "Rosto de frente e uma palavra enorme. A sombra sai de trás dela aos 0,8 s.",
+ "imagem": "Fotos recortadas em preto e branco, com filete claro",
+ "profundidade": "Fundo, objetos em órbita, assunto e faixa com texto",
+ "luz": "Uma luz macia por trás do assunto",
+ "cor": "Creme e quase preto, com dourado e roxo discretos",
+ "camera": "Avança pouco e sacode na palavra",
+ "ritmo": "Cortes de 1 a 2,5 s, claro e escuro alternados",
+ "texto": "Serifa enorme para a ideia, itálica dourada para a emoção",
+ "transicoes": [
+  "O fundo inverte na palavra",
+  "Faixas ao contrário",
+  "Grade que cai na frente"
+ ],
+ "cenas": [
+  {
+   "de": 0,
+   "ate": 3.2,
+   "acao": "A sombra se separa da pessoa e uma palavra é riscada",
+   "camera": "Parada",
+   "passagem": "Corte",
+   "movimento": "Sombra cresce em 0,6 s"
+  },
+  {
+   "de": 3.2,
+   "ate": 8,
+   "acao": "Objetos giram e travam",
+   "camera": "Avança",
+   "passagem": "Faixa fecha",
+   "movimento": "Tudo para no mesmo quadro"
+  },
+  {
+   "de": 8,
+   "ate": 16.5,
+   "acao": "Três ideias se montam e viram prisão",
+   "camera": "Média",
+   "passagem": "Fundo inverte",
+   "movimento": "Blocos encaixam um a um"
+  },
+  {
+   "de": 16.5,
+   "ate": 20,
+   "acao": "A máquina despeja tiras de papel e o tempo volta",
+   "camera": "Média",
+   "passagem": "Faixas deslocadas",
+   "movimento": "Tiras sobem em leque"
+  },
+  {
+   "de": 20,
+   "ate": 27.3,
+   "acao": "Cartas giram e a pessoa se abre",
+   "camera": "Afasta",
+   "passagem": "Fim",
+   "movimento": "Flores crescem de trás dela"
+  }
+ ],
+ "aproveitar": [
+  "Recorte a 12 desenhos por segundo e câmera lisa",
+  "O fundo troca entre claro e escuro junto com o sentido",
+  "Uma palavra enorme por ideia",
+  "O objeto se transforma, não é trocado",
+  "Contorno formado por objetos repetidos"
+ ],
+ "naoCopiar": [
+  "Marca, logo e nome de produto",
+  "Personagem, lugar e história",
+  "Frases e piadas"
+ ]
+}

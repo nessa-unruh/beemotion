@@ -1,0 +1,105 @@
+{
+  "id": "cena-3d",
+  "nome": "Cena 3D",
+  "como": "Um mundo em 3D com a câmera andando por dentro",
+  "bom": "Imóveis, lojas, produtos, maquetes, segurança",
+  "grupo": "Vender",
+  "pronto": false,
+  "desenhoPadrao": "3d-fofo",
+  "desenhosRecomendados": [
+    "3d-fofo",
+    "3d-cinema",
+    "cor-chapada"
+  ],
+  "opcoes": [
+    {
+      "id": "lugar",
+      "rotulo": "Lugar",
+      "tipo": "escolha",
+      "valores": [
+        {
+          "id": "maquete",
+          "nome": "Maquete"
+        },
+        {
+          "id": "loja",
+          "nome": "Loja"
+        },
+        {
+          "id": "casa",
+          "nome": "Casa"
+        },
+        {
+          "id": "estudio",
+          "nome": "Estúdio"
+        }
+      ],
+      "padrao": "maquete",
+      "efeito": "claude"
+    },
+    {
+      "id": "camera",
+      "rotulo": "Câmera",
+      "tipo": "escolha",
+      "valores": [
+        {
+          "id": "passeio",
+          "nome": "Passeio"
+        },
+        {
+          "id": "giro",
+          "nome": "Giro em volta"
+        },
+        {
+          "id": "sobrevoo",
+          "nome": "Sobrevoo"
+        }
+      ],
+      "padrao": "passeio",
+      "efeito": "claude",
+      "noEditor": true
+    },
+    {
+      "id": "luz",
+      "rotulo": "Luz",
+      "tipo": "escolha",
+      "valores": [
+        {
+          "id": "dia",
+          "nome": "Dia"
+        },
+        {
+          "id": "fim-de-tarde",
+          "nome": "Fim de tarde"
+        },
+        {
+          "id": "noite",
+          "nome": "Noite"
+        }
+      ],
+      "padrao": "dia",
+      "efeito": "claude"
+    },
+    {
+      "id": "material",
+      "rotulo": "Material",
+      "tipo": "escolha",
+      "valores": [
+        {
+          "id": "fosco",
+          "nome": "Fosco"
+        },
+        {
+          "id": "realista",
+          "nome": "Realista"
+        },
+        {
+          "id": "papel",
+          "nome": "Papel"
+        }
+      ],
+      "padrao": "fosco",
+      "efeito": "claude"
+    }
+  ]
+}

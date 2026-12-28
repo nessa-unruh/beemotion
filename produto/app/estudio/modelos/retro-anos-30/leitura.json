@@ -1,0 +1,61 @@
+{
+ "versao": 1,
+ "audioOuvido": false,
+ "resumo": "Um despertador com braços de borracha marcha pela rua e acorda a cidade inteira. Tudo tem vida: casas, sol e nuvens dormem e acordam junto.",
+ "gancho": "A imagem abre em íris, com o personagem já marchando no ritmo da música.",
+ "imagem": "Preto, branco e sépia. Braços e pernas são tubos sem cotovelo, com luvas brancas e sapatos grandes. Olhos com pupila cortada em fatia.",
+ "profundidade": "Céu com nuvens, morros, casas e calçada passam em velocidades diferentes atrás dele.",
+ "luz": "Claro no centro e escuro nas bordas, como projeção antiga.",
+ "cor": "Só tons de cinza quente. Nada de cor.",
+ "camera": "Parada. Quem anda é o cenário, em laço, com leve tremor de película.",
+ "ritmo": "Um passo a cada meio segundo, tudo no compasso. Agacha em 2,3 s e explode em 2,5 s.",
+ "texto": "Letra de cartaz antigo, em arco, com contorno. Uma frase e uma onomatopeia.",
+ "transicoes": [
+  "Íris que abre e fecha no personagem"
+ ],
+ "cenas": [
+  {
+   "de": 0,
+   "ate": 2.3,
+   "comeca": "Íris abre com ele marchando",
+   "termina": "Agacha, achatado",
+   "acao": "Marcha acenando enquanto a rua dorme",
+   "planos": [
+    "fundo: céu e sol dormindo",
+    "meio: casas com rosto",
+    "assunto: personagem",
+    "frente: riscos e poeira da película"
+   ],
+   "camera": "Parada",
+   "passagem": "Continua no salto",
+   "texto": "Hora de acordar!",
+   "movimento": "O corpo sobe e desce a cada passo e os braços seguem com atraso, em curva"
+  },
+  {
+   "de": 2.3,
+   "ate": 4,
+   "comeca": "Salta esticado, tocando",
+   "termina": "Pisca e a íris fecha no rosto",
+   "acao": "Toca, acorda a rua e pisca",
+   "planos": [
+    "fundo: sol e casas assustados",
+    "assunto: personagem no ar"
+   ],
+   "camera": "Parada, com tremor no toque",
+   "passagem": "Íris",
+   "texto": "TRRRIM!",
+   "movimento": "Achata antes, estica no ar, achata ao pousar e assenta"
+  }
+ ],
+ "aproveitar": [
+  "Braço e perna que se curvam como borracha, sem junta",
+  "Todo movimento no tempo da música",
+  "Cenário com rosto que participa da história",
+  "Riscos, poeira, tremor e borda arredondada por cima de tudo",
+  "Íris no começo e no fim"
+ ],
+ "naoCopiar": [
+  "O despertador, a rua e o sol",
+  "As frases"
+ ]
+}

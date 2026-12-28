@@ -1,0 +1,76 @@
+{
+  "id": "cartoon-articulado",
+  "nome": "Cartoon articulado",
+  "como": "Personagem elástico que anda, gesticula e fala",
+  "bom": "Humor, redes sociais, público jovem",
+  "desenhoPadrao": "cartoon",
+  "desenhosRecomendados": [
+    "cartoon",
+    "quadrinhos",
+    "rabisco",
+    "cor-chapada",
+    "massinha"
+  ],
+  "opcoes": [
+    {
+      "id": "exagero",
+      "rotulo": "Exagero",
+      "efeito": "imediato",
+      "valores": [
+        "Médio",
+        "Leve",
+        "Muito"
+      ],
+      "padrao": "Médio",
+      "varios": false
+    },
+    {
+      "id": "personagens",
+      "rotulo": "Personagens",
+      "efeito": "imediato",
+      "valores": [
+        "1",
+        "2",
+        "3 ou mais"
+      ],
+      "padrao": "1",
+      "varios": false
+    },
+    {
+      "id": "cenario",
+      "rotulo": "Cenário",
+      "efeito": "imediato",
+      "valores": [
+        "Simples",
+        "Completo",
+        "Cor única"
+      ],
+      "padrao": "Simples",
+      "varios": false
+    },
+    {
+      "id": "expressoes",
+      "rotulo": "Expressões",
+      "efeito": "imediato",
+      "valores": [
+        "Caricatas",
+        "Discretas"
+      ],
+      "padrao": "Caricatas",
+      "varios": false
+    },
+    {
+      "id": "efeitos",
+      "rotulo": "Efeitos",
+      "efeito": "imediato",
+      "valores": [
+        "Linhas de velocidade",
+        "Balões",
+        "Estrelas",
+        "Onomatopeias"
+      ],
+      "padrao": "Linhas de velocidade",
+      "varios": false
+    }
+  ]
+}

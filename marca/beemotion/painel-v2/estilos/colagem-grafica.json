@@ -1,0 +1,77 @@
+{
+  "id": "colagem-grafica",
+  "nome": "Colagem gráfica",
+  "como": "Tipografia forte e peças que giram, orbitam e se sobrepõem",
+  "bom": "Moda, beleza, cultura, marcas com atitude",
+  "desenhoPadrao": "halftone",
+  "desenhosRecomendados": [
+    "halftone",
+    "colagem-recortada",
+    "risografia",
+    "papel-camadas",
+    "gravura-antiga"
+  ],
+  "opcoes": [
+    {
+      "id": "visual",
+      "rotulo": "Visual",
+      "efeito": "imediato",
+      "valores": [
+        "Colorido pop",
+        "Escuro com brilho",
+        "Claro em papel"
+      ],
+      "padrao": "Colorido pop",
+      "varios": false
+    },
+    {
+      "id": "composicao",
+      "rotulo": "Composição",
+      "efeito": "imediato",
+      "valores": [
+        "Em órbita",
+        "Central",
+        "Espalhada",
+        "Em grade"
+      ],
+      "padrao": "Em órbita",
+      "varios": false
+    },
+    {
+      "id": "bordas",
+      "rotulo": "Bordas",
+      "efeito": "imediato",
+      "valores": [
+        "Tesoura",
+        "Corte limpo",
+        "Papel rasgado"
+      ],
+      "padrao": "Tesoura",
+      "varios": false
+    },
+    {
+      "id": "rabiscos-por-cima",
+      "rotulo": "Rabiscos por cima",
+      "efeito": "imediato",
+      "valores": [
+        "Poucos",
+        "Sem",
+        "Muitos"
+      ],
+      "padrao": "Poucos",
+      "varios": false
+    },
+    {
+      "id": "sombra",
+      "rotulo": "Sombra",
+      "efeito": "imediato",
+      "valores": [
+        "Leve",
+        "Sem",
+        "Papel levantado"
+      ],
+      "padrao": "Leve",
+      "varios": false
+    }
+  ]
+}

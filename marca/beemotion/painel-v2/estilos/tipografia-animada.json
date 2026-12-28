@@ -1,0 +1,79 @@
+{
+  "id": "tipografia-animada",
+  "nome": "Tipografia animada",
+  "como": "A palavra é o elemento principal",
+  "bom": "Frases, ganchos, anúncios, vagas, eventos",
+  "desenhoPadrao": "texto-formas",
+  "desenhosRecomendados": [
+    "texto-formas",
+    "foto-pb-grao",
+    "duotone",
+    "rabisco"
+  ],
+  "opcoes": [
+    {
+      "id": "entrada",
+      "rotulo": "Entrada",
+      "efeito": "imediato",
+      "valores": [
+        "Palavra por palavra",
+        "Letra por letra",
+        "Bloco",
+        "Máquina de escrever"
+      ],
+      "padrao": "Palavra por palavra",
+      "varios": false
+    },
+    {
+      "id": "movimento",
+      "rotulo": "Movimento",
+      "efeito": "imediato",
+      "valores": [
+        "Elástico",
+        "Suave",
+        "Batida",
+        "Corte seco"
+      ],
+      "padrao": "Elástico",
+      "varios": false
+    },
+    {
+      "id": "tamanho",
+      "rotulo": "Tamanho",
+      "efeito": "imediato",
+      "valores": [
+        "Grande",
+        "Discreto",
+        "Tela cheia"
+      ],
+      "padrao": "Grande",
+      "varios": false
+    },
+    {
+      "id": "destaque",
+      "rotulo": "Destaque",
+      "efeito": "imediato",
+      "valores": [
+        "Cor",
+        "Tamanho",
+        "Caixa",
+        "Sublinhado"
+      ],
+      "padrao": "Cor",
+      "varios": false
+    },
+    {
+      "id": "fundo",
+      "rotulo": "Fundo",
+      "efeito": "imediato",
+      "valores": [
+        "Troca por frase",
+        "Cor única",
+        "Textura",
+        "Foto"
+      ],
+      "padrao": "Troca por frase",
+      "varios": false
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{ "versao": 1, "motor": "cenas", "revisao": 1, "titulo": "Só chove em mim", "virada": "c8",
+  "cenas": [
+    { "id": "c1", "fala": "", "quem": "narrador", "linha": "Dia lindo.", "destaque": "Saí sem guarda-chuva.", "movimento": "Téo desfila na calçada, todo confiante. Atrás dele, uma nuvenzinha sobe de trás de um prédio, arregala os olhos e sorri", "duracaoPrevista": 3 },
+    { "id": "c2", "fala": "", "quem": "narrador", "linha": "", "destaque": "Ela viu.", "movimento": "Close na nuvem: ela confere se ele está mesmo sem nada, faz cara de má, puxa o ar e incha até encostar na lente", "duracaoPrevista": 1.9 },
+    { "id": "c3", "fala": "", "quem": "narrador", "linha": "", "destaque": "Só em mim!", "movimento": "Um pingo acerta o nariz dele. Ele olha para cima, a nuvem abre a torneira e a chuva cai só na cabeça dele. O topete desaba", "duracaoPrevista": 3.4 },
+    { "id": "c4", "fala": "", "quem": "narrador", "linha": "Eu corro.", "destaque": "Ela corre.", "movimento": "Téo dispara pela rua com as pernas virando roda, e a nuvem vem atrás dele sem errar um pingo", "duracaoPrevista": 2.8 },
+    { "id": "c5", "fala": "", "quem": "narrador", "linha": "", "destaque": "Comprei um.", "movimento": "A mão encharcada agarra o guarda-chuva na banca, puxa e ele abre na cara da câmera, cobrindo a tela", "duracaoPrevista": 1.7 },
+    { "id": "c6", "fala": "", "quem": "narrador", "linha": "", "destaque": "Aí parou.", "movimento": "O guarda-chuva sobe e mostra Téo vitorioso. A nuvem espreme, só sai um pingo, ela murcha e o sol estoura", "duracaoPrevista": 3.8 },
+    { "id": "c7", "fala": "", "quem": "narrador", "linha": "Sol de rachar.", "destaque": "E eu assim.", "movimento": "Silêncio. Téo parado debaixo do guarda-chuva no sol forte, suando. Só os olhos dele se mexem", "duracaoPrevista": 2.9 },
+    { "id": "c8", "fala": "", "quem": "narrador", "linha": "", "destaque": "Joguei fora.", "movimento": "Ele fecha o guarda-chuva, arremessa no lixo e sai assobiando. Por trás da lixeira, sobem dois olhos", "duracaoPrevista": 3.2 },
+    { "id": "c9", "fala": "", "quem": "narrador", "linha": "", "destaque": "", "movimento": "A sombra cobre Téo. Ele vira devagar: a nuvem, enorme e escura, toma o céu inteiro. Raio", "duracaoPrevista": 1.8 },
+    { "id": "c10", "fala": "", "quem": "narrador", "linha": "Marque quem", "destaque": "sempre esquece.", "movimento": "Temporal. Téo ensopado olha para a câmera, e a nuvem, sentada na cabeça dele, usa o guarda-chuva", "duracaoPrevista": 4 }
+  ] }

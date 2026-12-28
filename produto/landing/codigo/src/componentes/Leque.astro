@@ -1,0 +1,33 @@
+---
+// Leque de vídeos da abertura. A carta do centro toca; as vizinhas tocam também no computador.
+import { exemplos } from '../conteudo/exemplos'; import { comum } from '../conteudo/pt';
+const t = comum.video;
+---
+<div class="leque" role="group" aria-roledescription="carrossel" aria-label="Exemplos de vídeos">
+  <div class="cartas">{exemplos.map((e, i) => <button type="button" class="carta" data-i={i} aria-label={`${t.ver} ${e.nome}: ${e.descricao}`}><video src={`exemplos/${e.id}.mp4`} poster={i < 3 || i > exemplos.length - 3 ? `exemplos/${e.id}.webp` : undefined} data-capa={`exemplos/${e.id}.webp`} width="540" height="960" muted loop playsinline preload="none" tabindex="-1"></video></button>)}</div>
+  <div class="mesa">
+    <button type="button" class="redondo" data-ir="-1" aria-label={t.anterior}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+    <p class="nome">{exemplos.map((e, i) => <span data-n={i} hidden={i > 0}>{e.nome}</span>)}</p>
+    <button type="button" class="redondo" data-ir="1" aria-label={t.proximo}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+    <button type="button" class="redondo cheio" data-ouvir aria-label={t.ouvir} data-ligar={t.ouvir} data-desligar={t.silenciar}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5v5h3.5L12 18.500V5.500L7.500 9.500z"/><path class="ondas" d="M15.500 9a4.500 4.500 0 010 6M18 6.500a8 8 0 010 11"/><path class="corte" d="M15.500 9.500l5 5m0-5l-5 5"/></svg></button>
+    <button type="button" class="redondo pausa" data-pausar={t.pausar} data-tocar={t.tocar} aria-label={t.pausar}><svg viewBox="0 0 24 24" aria-hidden="true"><path class="p1" d="M8.500 6v12M15.500 6v12"/><path class="p2" d="M8 5.500v13l11-6.500z"/></svg></button>
+  </div>
+</div>
+<script>
+  import { tocar, som, comSom, aoMudar, naTela } from '../scripts/clipes';
+  const l = document.querySelector<HTMLElement>('.leque')!, cs = [...l.querySelectorAll<HTMLElement>('.carta')], ns = [...l.querySelectorAll<HTMLElement>('[data-n]')], n = cs.length, ouvir = l.querySelector<HTMLElement>('[data-ouvir]')!;
+  const vs = cs.map((c) => c.querySelector('video')!), largo = matchMedia('(min-width: 860px)'); let atual = 0, visivel = false, relogio = 0, mexeu = false;
+  const pintar = () => {
+    cs.forEach((c, i) => { let d = (((i - atual) % n) + n) % n; if (d > n / 2) d -= n; c.style.setProperty('--d', String(d)); c.style.setProperty('--a', String(Math.abs(d))); c.dataset.longe = String(Math.abs(d) > 3); c.toggleAttribute('data-centro', d === 0); if (Math.abs(d) < 5 && !vs[i].poster) vs[i].poster = vs[i].dataset.capa!; c.tabIndex = Math.abs(d) > (largo.matches ? 2 : 1) ? -1 : 0; tocar(vs[i], visivel && Math.abs(d) <= (largo.matches ? 2 : 0)); });
+    ns.forEach((x, i) => (x.hidden = i !== atual));
+  };
+  const agendar = () => { clearTimeout(relogio); if (visivel && !mexeu && !document.documentElement.hasAttribute('data-parado')) relogio = window.setTimeout(() => ir(1), 4200); };
+  const ir = (p: number) => { const s = comSom === vs[atual]; atual = (atual + p + n) % n; pintar(); if (s) som(vs[atual]); agendar(); };
+  cs.forEach((c, i) => (c.onclick = () => { mexeu = true; i === atual ? som(comSom === vs[i] ? null : vs[i]) : ir(i - atual); }));
+  l.querySelectorAll<HTMLElement>('[data-ir]').forEach((b) => (b.onclick = () => { mexeu = true; ir(+b.dataset.ir!); }));
+  ouvir.onclick = () => { mexeu = true; clearTimeout(relogio); som(comSom === vs[atual] ? null : vs[atual]); };
+  aoMudar(() => { const s = comSom === vs[atual]; ouvir.toggleAttribute('data-on', s); ouvir.setAttribute('aria-label', s ? ouvir.dataset.desligar! : ouvir.dataset.ligar!); agendar(); });
+  let x0 = 0; l.addEventListener('touchstart', (e) => (x0 = e.touches[0].clientX), { passive: true }); l.addEventListener('touchend', (e) => { const d = e.changedTouches[0].clientX - x0; if (Math.abs(d) > 40) { mexeu = true; ir(d < 0 ? 1 : -1); } }, { passive: true });
+  pintar(); l.setAttribute('data-pronto', ''); largo.onchange = pintar;
+  const ligar = () => naTela(l, (s) => { visivel = s; pintar(); agendar(); }, 0.15); document.readyState === 'complete' ? ligar() : addEventListener('load', ligar, { once: true }); // o texto vem antes dos vídeos
+</script>

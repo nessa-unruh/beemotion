@@ -1,0 +1,8 @@
+// Vídeo de 90 s: tempo para gerar o som e limite de cenas montadas. E imagens de origens variadas.
+import fs from 'fs'; import { abrir } from './navegador.mjs'; const base = JSON.parse(fs.readFileSync(new URL('./roteiro.json', import.meta.url))); const { pagina, fechar } = await abrir();
+console.log(JSON.stringify(await pagina.evaluate(async (base) => {
+  await M.carregarFontes(); const cenas = Array.from({ length: 30 }, (_, i) => ({ ...base.roteiro.cenas[i % 6], id: 'c' + i })), r = M.montarReceita({ pedido: { ...base.pedido, duracaoMedia: 90 }, roteiro: { cenas } }), a = performance.now(), s = M.gerarSom(r); const msSom = performance.now() - a;
+  const rec = { imagens: {}, vozes: {}, ausentes: [] }, m = await M.Motor.criar(document.createElement('canvas'), 0.25, rec); m.definirReceita(r); for (const c of cenas) { const t = document.createElement('canvas'); t.width = 600; t.height = 900; const g = t.getContext('2d'); if (+c.id.slice(1) % 3 === 0) { g.fillStyle = '#17b84a'; g.fillRect(0, 0, 600, 900); } if (+c.id.slice(1) % 3 === 1) { g.fillStyle = '#456'; g.fillRect(0, 0, 600, 900); } g.fillStyle = '#c86'; g.fillRect(200, 300, 200, 300); m.definirImagem(`imagens/${c.id}.png`, t); }
+  const chaves = ['c0', 'c1', 'c2'].map((k) => rec.imagens[`imagens/${k}.png`]).map((x) => [x.chave, Object.values(x.limites).map((v) => +v.toFixed(2))]); for (const { inicio } of m.tl.itens) m.desenhar(inicio + 1);
+  return { total: m.tl.total, msSom: Math.round(msSom), lufs: s.lufs, montadas: m.cenas.size, glifos: m.glifos.size, chaves, ausentes: rec.ausentes };
+}, base)), null, 1); await fechar();

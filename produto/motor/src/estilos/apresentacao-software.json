@@ -1,0 +1,134 @@
+{
+  "id": "apresentacao-software",
+  "nome": "Apresentação de software",
+  "como": "Telas, cursor, cliques e cartões em movimento limpo",
+  "bom": "Aplicativos, sites, cursos, serviços",
+  "grupo": "Vender",
+  "pronto": false,
+  "desenhoPadrao": "cor-chapada",
+  "desenhosRecomendados": [
+    "cor-chapada",
+    "3d-fofo",
+    "traco-simples"
+  ],
+  "opcoes": [
+    {
+      "id": "tela",
+      "rotulo": "Tela",
+      "tipo": "escolha",
+      "valores": [
+        {
+          "id": "celular",
+          "nome": "Celular"
+        },
+        {
+          "id": "computador",
+          "nome": "Computador"
+        },
+        {
+          "id": "as-duas",
+          "nome": "As duas"
+        },
+        {
+          "id": "so-cartoes",
+          "nome": "Só cartões"
+        }
+      ],
+      "padrao": "celular",
+      "efeito": "imediato"
+    },
+    {
+      "id": "origem",
+      "rotulo": "Origem",
+      "tipo": "escolha",
+      "valores": [
+        {
+          "id": "tela-ilustrativa",
+          "nome": "Tela ilustrativa"
+        },
+        {
+          "id": "imagem-enviada",
+          "nome": "Imagem enviada"
+        }
+      ],
+      "padrao": "tela-ilustrativa",
+      "efeito": "novas-imagens"
+    },
+    {
+      "id": "visual",
+      "rotulo": "Visual",
+      "tipo": "escolha",
+      "valores": [
+        {
+          "id": "claro",
+          "nome": "Claro"
+        },
+        {
+          "id": "escuro",
+          "nome": "Escuro"
+        },
+        {
+          "id": "vidro",
+          "nome": "Vidro"
+        },
+        {
+          "id": "blocos-arredondados",
+          "nome": "Blocos arredondados"
+        }
+      ],
+      "padrao": "claro",
+      "efeito": "imediato"
+    },
+    {
+      "id": "movimento",
+      "rotulo": "Movimento",
+      "tipo": "escolha",
+      "valores": [
+        {
+          "id": "cursor",
+          "nome": "Cursor"
+        },
+        {
+          "id": "zoom-no-detalhe",
+          "nome": "Zoom no detalhe"
+        },
+        {
+          "id": "telas-empilhadas",
+          "nome": "Telas empilhadas"
+        },
+        {
+          "id": "rolagem",
+          "nome": "Rolagem"
+        }
+      ],
+      "padrao": "cursor",
+      "efeito": "imediato",
+      "noEditor": true
+    },
+    {
+      "id": "elementos",
+      "rotulo": "Elementos",
+      "tipo": "escolha",
+      "valores": [
+        {
+          "id": "graficos",
+          "nome": "Gráficos"
+        },
+        {
+          "id": "notificacoes",
+          "nome": "Notificações"
+        },
+        {
+          "id": "avaliacoes",
+          "nome": "Avaliações"
+        },
+        {
+          "id": "botoes",
+          "nome": "Botões"
+        }
+      ],
+      "padrao": "graficos",
+      "efeito": "imediato"
+    }
+  ]
+}

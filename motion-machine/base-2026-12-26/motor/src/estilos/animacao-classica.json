@@ -1,0 +1,149 @@
+{
+  "id": "animacao-classica",
+  "nome": "Animação clássica de personagens",
+  "como": "Desenho animado com começo, meio e fim",
+  "bom": "Histórias, infantil, campanhas, séries",
+  "grupo": "Personagens",
+  "pronto": false,
+  "desenhoPadrao": "cartoon",
+  "desenhosRecomendados": [
+    "cartoon",
+    "guache",
+    "aquarela",
+    "lapis-de-cor",
+    "massinha",
+    "anime",
+    "infantil"
+  ],
+  "opcoes": [
+    {
+      "id": "genero",
+      "rotulo": "Gênero",
+      "tipo": "escolha",
+      "valores": [
+        {
+          "id": "aventura",
+          "nome": "Aventura"
+        },
+        {
+          "id": "comedia",
+          "nome": "Comédia"
+        },
+        {
+          "id": "romance",
+          "nome": "Romance"
+        },
+        {
+          "id": "fantasia",
+          "nome": "Fantasia"
+        },
+        {
+          "id": "dia-a-dia",
+          "nome": "Dia a dia"
+        }
+      ],
+      "padrao": "aventura",
+      "efeito": "novo-roteiro"
+    },
+    {
+      "id": "personagens",
+      "rotulo": "Personagens",
+      "tipo": "escolha",
+      "valores": [
+        {
+          "id": "2",
+          "nome": "2"
+        },
+        {
+          "id": "1",
+          "nome": "1"
+        },
+        {
+          "id": "3",
+          "nome": "3"
+        },
+        {
+          "id": "4-ou-mais",
+          "nome": "4 ou mais"
+        }
+      ],
+      "padrao": "2",
+      "efeito": "novo-roteiro"
+    },
+    {
+      "id": "cenario",
+      "rotulo": "Cenário",
+      "tipo": "escolha",
+      "valores": [
+        {
+          "id": "natureza",
+          "nome": "Natureza"
+        },
+        {
+          "id": "casa",
+          "nome": "Casa"
+        },
+        {
+          "id": "cidade",
+          "nome": "Cidade"
+        },
+        {
+          "id": "escola",
+          "nome": "Escola"
+        },
+        {
+          "id": "fantasia",
+          "nome": "Fantasia"
+        },
+        {
+          "id": "descrever",
+          "nome": "Descrever"
+        }
+      ],
+      "padrao": "natureza",
+      "efeito": "novas-imagens"
+    },
+    {
+      "id": "planos",
+      "rotulo": "Planos",
+      "tipo": "escolha",
+      "valores": [
+        {
+          "id": "variados",
+          "nome": "Variados"
+        },
+        {
+          "id": "abertos",
+          "nome": "Abertos"
+        },
+        {
+          "id": "proximos",
+          "nome": "Próximos"
+        }
+      ],
+      "padrao": "variados",
+      "efeito": "imediato"
+    },
+    {
+      "id": "epoca",
+      "rotulo": "Época",
+      "tipo": "escolha",
+      "valores": [
+        {
+          "id": "atual",
+          "nome": "Atual"
+        },
+        {
+          "id": "antiga",
+          "nome": "Antiga"
+        },
+        {
+          "id": "futurista",
+          "nome": "Futurista"
+        }
+      ],
+      "padrao": "atual",
+      "efeito": "novas-imagens"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+[
+ {
+  "item": "astro",
+  "versao": "7.5.3",
+  "licenca": "MIT",
+  "uso": "só na compilação",
+  "origem": "https://www.npmjs.com/package/astro",
+  "data": "2026-12-26"
+ },
+ {
+  "item": "axe-core",
+  "versao": "4.14.1",
+  "licenca": "MPL-2.0",
+  "uso": "só no desenvolvimento",
+  "origem": "https://www.npmjs.com/package/axe-core",
+  "data": "2026-12-26"
+ },
+ {
+  "item": "playwright",
+  "versao": "1.66.1",
+  "licenca": "Apache-2.0",
+  "uso": "só no desenvolvimento",
+  "origem": "https://www.npmjs.com/package/playwright",
+  "data": "2026-12-26"
+ },
+ {
+  "item": "Fonte da interface (Outfit)",
+  "licenca": "OFL-1.1",
+  "origem": "marca/beemotion/interface/fontes",
+  "data": "2026-12-26"
+ },
+ {
+  "item": "Caprasimo, letra do vídeo de exemplo",
+  "licenca": "OFL-1.1",
+  "uso": "na página",
+  "origem": "https://fonts.google.com/specimen/Caprasimo",
+  "data": "2026-12-28"
+ },
+ {
+  "item": "Vídeo Silêncio e recortes dos personagens",
+  "licenca": "Próprio. Imagens geradas no ChatGPT para o projeto",
+  "uso": "na página, sem áudio",
+  "origem": "produto/exemplos/video-01-silencio",
+  "data": "2026-12-28"
+ }
+]

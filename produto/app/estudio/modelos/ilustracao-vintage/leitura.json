@@ -1,0 +1,102 @@
+{
+ "versao": 1,
+ "audioOuvido": false,
+ "resumo": "Uma mulher conta para quem assiste que prometeu dividir o lanche, sente o cheiro, morde e desiste de dividir. Termina pedindo um comentário. É um anúncio com cara de conversa.",
+ "gancho": "Olho no olho, sorriso e uma confissão logo na primeira frase.",
+ "imagem": "Ilustração de anúncio antigo: traço fino marrom, duas sombras recortadas, fio de luz dourada no contorno, cabelo com volume e desenho.",
+ "profundidade": "Personagem nítida da cintura para cima e lanchonete desfocada atrás, com poeira de luz no ar.",
+ "luz": "Fim de tarde pela janela redonda. Contorno dourado em cabelo e ombros.",
+ "cor": "Laranja, dourado e marrom, com verde-azulado no fundo. Amarelo na roupa e vermelho no lenço.",
+ "camera": "Aproximação leve. O plano muda no corte: cintura, produto inteiro, rosto.",
+ "ritmo": "Cinco planos em 15 s, com 1,6 a 5,6 s cada. A boca troca cerca de oito vezes por segundo durante a fala.",
+ "texto": "Letra cursiva grossa, uma ou duas palavras por vez, creme, com a palavra forte em amarelo. Sempre no mesmo lugar, acima da cabeça.",
+ "transicoes": [
+  "Corte seco no fim da frase"
+ ],
+ "cenas": [
+  {
+   "de": 0,
+   "ate": 3.37,
+   "comeca": "Olha para quem assiste",
+   "termina": "Fecha os olhos, tentada",
+   "acao": "Conta a promessa",
+   "planos": [
+    "fundo desfocado",
+    "assunto: mulher com o lanche"
+   ],
+   "camera": "Aproxima devagar",
+   "passagem": "Corte",
+   "texto": "Eu prometi que ia dividir. Mas aí…",
+   "movimento": "Boca, pálpebra, sobrancelha e uma respiração do corpo. O cabelo segue com atraso"
+  },
+  {
+   "de": 3.37,
+   "ate": 4.97,
+   "comeca": "O produto enche a tela",
+   "termina": "Vapor subindo",
+   "acao": "O cheiro aparece",
+   "planos": [
+    "fundo escuro",
+    "produto",
+    "vapor na frente"
+   ],
+   "camera": "Aproxima",
+   "passagem": "Corte",
+   "texto": "veio esse cheiro…",
+   "movimento": "Vapor em curvas e brilho no queijo"
+  },
+  {
+   "de": 4.97,
+   "ate": 7.3,
+   "comeca": "Cheira de olhos fechados",
+   "termina": "Morde com as duas mãos",
+   "acao": "Não resiste",
+   "planos": [
+    "como na primeira"
+   ],
+   "camera": "Parada",
+   "passagem": "Corte",
+   "movimento": "Pose de braços erguidos, bochecha cheia"
+  },
+  {
+   "de": 7.3,
+   "ate": 9.43,
+   "comeca": "Rosto de perto, mastigando",
+   "termina": "Olha de lado",
+   "acao": "Muda de ideia",
+   "planos": [
+    "rosto"
+   ],
+   "camera": "Mais perto",
+   "passagem": "Corte",
+   "texto": "Hmm! Dividir o quê?",
+   "movimento": "Olho abre, sobrancelha sobe, sorriso"
+  },
+  {
+   "de": 9.43,
+   "ate": 15,
+   "comeca": "Volta à cintura, com o lanche mordido",
+   "termina": "Pisca e aponta para baixo",
+   "acao": "Fecha com a pergunta e o pedido",
+   "planos": [
+    "como na primeira"
+   ],
+   "camera": "Parada",
+   "passagem": "Fim",
+   "texto": "Esse aqui é só meu! Você também não divide? Comenta FOME!",
+   "movimento": "Aponta para os comentários e pisca"
+  }
+ ],
+ "aproveitar": [
+  "Falar direto com quem assiste",
+  "Boca com seis ou mais formas trocadas no ritmo da fala",
+  "Só o rosto muda; corpo e cabelo ficam alinhados entre as poses",
+  "Close no produto no meio da frase",
+  "O produto muda depois da mordida e continua assim",
+  "Pedido simples, com gesto que aponta o lugar"
+ ],
+ "naoCopiar": [
+  "A mulher de lenço vermelho e a lanchonete",
+  "A história de dividir e a palavra do comentário"
+ ]
+}

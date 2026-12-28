@@ -1,0 +1,79 @@
+{
+  "id": "narrativa-cinematografica",
+  "nome": "Narrativa cinematográfica",
+  "como": "História com clima, suspense e luz de cinema",
+  "bom": "Segurança, saúde, seguros, imóveis",
+  "desenhoPadrao": "foto-cinematografica",
+  "desenhosRecomendados": [
+    "foto-cinematografica",
+    "foto-realista",
+    "quadrinhos",
+    "tinta-oleo"
+  ],
+  "opcoes": [
+    {
+      "id": "genero",
+      "rotulo": "Gênero",
+      "efeito": "novo-roteiro",
+      "valores": [
+        "Suspense",
+        "Emoção",
+        "Superação",
+        "Humor"
+      ],
+      "padrao": "Suspense",
+      "varios": false
+    },
+    {
+      "id": "cores",
+      "rotulo": "Cores",
+      "efeito": "imediato",
+      "valores": [
+        "Laranja e azul",
+        "Frio",
+        "Quente",
+        "Preto e branco"
+      ],
+      "padrao": "Laranja e azul",
+      "varios": false
+    },
+    {
+      "id": "elementos",
+      "rotulo": "Elementos",
+      "efeito": "imediato",
+      "valores": [
+        "Chuva",
+        "Relógio",
+        "Câmera de segurança",
+        "Mensagem de celular"
+      ],
+      "padrao": "Chuva",
+      "varios": false
+    },
+    {
+      "id": "ritmo",
+      "rotulo": "Ritmo",
+      "efeito": "imediato",
+      "valores": [
+        "Crescente",
+        "Lento",
+        "Rápido"
+      ],
+      "padrao": "Crescente",
+      "varios": false
+    },
+    {
+      "id": "final",
+      "rotulo": "Final",
+      "efeito": "novo-roteiro",
+      "valores": [
+        "Revelação",
+        "Produto",
+        "Frase",
+        "Logo"
+      ],
+      "padrao": "Revelação",
+      "varios": false
+    }
+  ]
+}

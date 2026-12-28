@@ -1,0 +1,8 @@
+// Abre o motor compilado em uma página e devolve { pagina, fechar }.
+import { chromium } from 'playwright'; import http from 'http'; import fs from 'fs'; import path from 'path';
+const raiz = path.resolve(import.meta.dirname, '..'), tipos = { '.js': 'text/javascript', '.css': 'text/css', '.png': 'image/png', '.webp': 'image/webp', '.json': 'application/json', '.mp3': 'audio/mpeg', '.wav': 'audio/wav' };
+export async function abrir() {
+  const srv = http.createServer((q, r) => { const u = decodeURIComponent(q.url.split('?')[0]); if (u === '/') { r.setHeader('content-security-policy', "default-src 'self' blob: data:; script-src 'self' 'unsafe-inline' 'wasm-unsafe-eval' blob:; style-src 'self' 'unsafe-inline'"); r.setHeader('content-type', 'text/html'); return r.end('<!doctype html><meta charset=utf-8><link rel=stylesheet href=/dist/motor.css><script type=module>import * as M from "/dist/motor.js";window.M=M</script>'); } const f = path.join(raiz, u); if (!f.startsWith(raiz) || !fs.existsSync(f)) { r.statusCode = 404; return r.end(); } r.setHeader('content-type', tipos[path.extname(f)] ?? 'application/octet-stream'); fs.createReadStream(f).pipe(r); });
+  await new Promise((ok) => srv.listen(0, '127.0.0.1', ok)); const b = await chromium.launch({ args: ['--no-sandbox', '--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--autoplay-policy=no-user-gesture-required'] }), pagina = await b.newPage(); pagina.on('pageerror', (e) => console.log('[erro]', e.message)); pagina.on('console', (m) => m.type() === 'error' && console.log('[console]', m.text().slice(0, 500)));
+  await pagina.goto(`http://127.0.0.1:${srv.address().port}/`); await pagina.waitForFunction('window.M'); return { pagina, fechar: async () => { await b.close(); srv.close(); } };
+}

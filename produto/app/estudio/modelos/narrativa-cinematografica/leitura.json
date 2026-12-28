@@ -1,0 +1,90 @@
+{
+ "versao": 1,
+ "audioOuvido": false,
+ "resumo": "Um perigo se aproxima, a história volta no tempo e a mesma cena acontece com alguém atento.",
+ "gancho": "Hora enorme no primeiro quadro, com reflexo no chão, e uma silhueta que entra aos 2 s.",
+ "imagem": "Fotografia de cinema com grão",
+ "profundidade": "Névoa, pessoa e lugar em planos separados",
+ "luz": "Uma lâmpada quente e sombra azul. No fim, sol baixo",
+ "cor": "Azul-petróleo e laranja. Amarelo só na informação",
+ "camera": "Aproxima devagar, treme no golpe e assenta",
+ "ritmo": "Cenas de 1,5 a 6,5 s, mais curtas até a virada",
+ "texto": "Duas espessuras da mesma letra. Placa cheia só na palavra da virada",
+ "transicoes": [
+  "Rebobinar",
+  "Corte no golpe",
+  "Tela que vira monitor",
+  "A mesma cena muda de luz"
+ ],
+ "cenas": [
+  {
+   "de": 0,
+   "ate": 4.95,
+   "acao": "A silhueta passa e se afasta",
+   "camera": "Aproxima 13%",
+   "passagem": "Corte seco",
+   "movimento": "Reflexo do chão ondula"
+  },
+  {
+   "de": 4.95,
+   "ate": 9.55,
+   "acao": "Quem está em risco não percebe. Uma mão encosta",
+   "camera": "Fechada",
+   "passagem": "Tremor",
+   "movimento": "Luz atravessa a tela apagada"
+  },
+  {
+   "de": 9.55,
+   "ate": 11,
+   "acao": "O tempo volta",
+   "camera": "Parada",
+   "passagem": "Acende no escuro",
+   "movimento": "Faixas deslocadas e relógio ao contrário"
+  },
+  {
+   "de": 11,
+   "ate": 17.57,
+   "acao": "O aparelho acende e reconhece o movimento",
+   "camera": "Mergulha na lente",
+   "passagem": "Corte no golpe",
+   "movimento": "Cantos da moldura fecham em 0,42 s"
+  },
+  {
+   "de": 17.57,
+   "ate": 21.03,
+   "acao": "O esforço e o alarme",
+   "camera": "Treme e fecha",
+   "passagem": "Corte",
+   "movimento": "Dois trancos de 0,2 s"
+  },
+  {
+   "de": 21.03,
+   "ate": 24.23,
+   "acao": "A cena vira um monitor",
+   "camera": "Afasta em 1,55 s",
+   "passagem": "Corte",
+   "movimento": "Tela encolhe até caber na sala"
+  },
+  {
+   "de": 24.23,
+   "ate": 29.7,
+   "acao": "Fuga, amanhecer e calma",
+   "camera": "Parada e próxima",
+   "passagem": "Fusão de 0,4 s",
+   "movimento": "Luz entra de cima para baixo"
+  }
+ ],
+ "aproveitar": [
+  "O dado principal já está no quadro 0",
+  "A virada repete a primeira cena com uma diferença",
+  "Rosto só no alívio",
+  "O golpe muda a pose em 0,2 s e a câmera treme junto",
+  "Som e luz mudam no mesmo quadro"
+ ],
+ "naoCopiar": [
+  "Marca, logo e nome de produto",
+  "Personagem, lugar e história",
+  "Frases e piadas",
+  "Caminhada em 3D e mistura contínua entre fotos: este motor não faz"
+ ]
+}

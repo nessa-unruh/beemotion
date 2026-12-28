@@ -1,0 +1,95 @@
+{
+ "versao": 1,
+ "audioOuvido": false,
+ "resumo": "Uma história real e curta: ano, pessoa, acaso, reação e invenção. Cada frase tem um recorte e uma ação.",
+ "gancho": "O ano gira como contador e trava em 1,4 s, com um radar varrendo atrás.",
+ "imagem": "Foto recortada em preto e branco, com retícula de impressão",
+ "profundidade": "Papel, desenho técnico apagado, sombra, recorte e ondas na frente",
+ "luz": "Estúdio, de cima à esquerda. No fim, a luz sai do objeto",
+ "cor": "Cinza de papel, preto e âmbar. Só o assunto da história tem cor natural",
+ "camera": "Avança de 3% a 6% por cena, sem parar",
+ "ritmo": "Oito planos em 12 s, de 0,5 a 2,4 s",
+ "texto": "Serifa itálica fina. Uma palavra pequena e a principal com o dobro",
+ "transicoes": [
+  "Corte com desfoque de 15 px que some em 0,12 s",
+  "O escuro abre e fecha o vídeo"
+ ],
+ "cenas": [
+  {
+   "de": 0,
+   "ate": 1.94,
+   "acao": "Ano conta de 1939 a 1945 e o radar varre",
+   "camera": "Avança 4,5%",
+   "passagem": "Corte",
+   "movimento": "Os números rolam e param juntos"
+  },
+  {
+   "de": 1.94,
+   "ate": 2.94,
+   "acao": "A pessoa entra andando e para",
+   "camera": "Aberta",
+   "passagem": "Corte",
+   "movimento": "Passo a 12 desenhos por segundo, sombra junto"
+  },
+  {
+   "de": 2.94,
+   "ate": 4.13,
+   "acao": "Perto do aparelho, ondas saem dele",
+   "camera": "Fechada",
+   "passagem": "Corte",
+   "movimento": "Onda caminha em faixas grossas"
+  },
+  {
+   "de": 4.13,
+   "ate": 4.64,
+   "acao": "Só palavras no papel",
+   "camera": "Avança",
+   "passagem": "Corte",
+   "movimento": "Letra a letra"
+  },
+  {
+   "de": 4.64,
+   "ate": 7.29,
+   "acao": "O chocolate no bolso derrete",
+   "camera": "Muito próxima",
+   "passagem": "Corte",
+   "movimento": "A barra afunda e os fios descem de cima para baixo"
+  },
+  {
+   "de": 7.29,
+   "ate": 8.48,
+   "acao": "Rosto reage e a palavra é riscada",
+   "camera": "Média",
+   "passagem": "Corte",
+   "movimento": "Risco à mão em 0,2 s"
+  },
+  {
+   "de": 8.48,
+   "ate": 9.44,
+   "acao": "O desenho técnico aparece inteiro",
+   "camera": "Avança",
+   "passagem": "Escurece",
+   "movimento": "Revela de cima para baixo"
+  },
+  {
+   "de": 9.44,
+   "ate": 12,
+   "acao": "O aparelho acende e a pipoca salta",
+   "camera": "Aberta",
+   "passagem": "Fim",
+   "movimento": "Luz pisca duas vezes e firma"
+  }
+ ],
+ "aproveitar": [
+  "Uma transformação de matéria no meio do vídeo",
+  "A mesma foto em dois estados, no mesmo enquadramento",
+  "Cor só no que importa",
+  "O desenho técnico passa apagado por todas as cenas de papel",
+  "Recorte a 12 desenhos por segundo, câmera lisa",
+  "O texto diz \"dizem que\" quando não há prova"
+ ],
+ "naoCopiar": [
+  "A história, o ano e a pessoa do exemplo",
+  "Frases do exemplo"
+ ]
+}

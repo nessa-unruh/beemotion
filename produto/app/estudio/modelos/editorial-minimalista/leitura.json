@@ -1,0 +1,70 @@
+{
+ "versao": 1,
+ "audioOuvido": false,
+ "resumo": "Uma linha fina liga três momentos: o objeto, a lembrança e quem lembra.",
+ "gancho": "Objeto e palavra já na tela em 0,3 s, e a linha começa a sair dele.",
+ "imagem": "Recorte fotográfico tingido em uma família de cor",
+ "profundidade": "Parede com luz de janela, disco, recorte, linha e texto",
+ "luz": "Janela macia da esquerda, com sombra de folha",
+ "cor": "Terracota, do marfim ao marrom. A pessoa do presente em preto e branco",
+ "camera": "Um movimento contínuo: segue a linha e depois recua",
+ "ritmo": "7 s, três quadros e duas passagens de 1 s",
+ "texto": "Serifa de alto contraste. Palavra-chave em maiúsculas, 2,5 vezes maior",
+ "transicoes": [
+  "A câmera segue a linha até o próximo recorte",
+  "Recuo: a cena inteira vira um círculo dentro da seguinte"
+ ],
+ "cenas": [
+  {
+   "de": 0,
+   "ate": 0.89,
+   "acao": "Objeto sobre o disco e a linha nasce",
+   "camera": "Parada",
+   "passagem": "Segue a linha",
+   "movimento": "O disco cresce de 72% a 100%"
+  },
+  {
+   "de": 0.89,
+   "ate": 1.84,
+   "acao": "Viagem de um recorte ao outro",
+   "camera": "Diagonal",
+   "passagem": "Contínua",
+   "movimento": "Desfoque de movimento"
+  },
+  {
+   "de": 1.84,
+   "ate": 2.94,
+   "acao": "Pessoa de perfil e um número que volta",
+   "camera": "Quase parada",
+   "passagem": "Recuo",
+   "movimento": "Contagem em 0,36 s"
+  },
+  {
+   "de": 2.94,
+   "ate": 3.94,
+   "acao": "A cena encolhe para dentro da cabeça de outra pessoa",
+   "camera": "Recua mais de 6 vezes",
+   "passagem": "Círculo",
+   "movimento": "A borda clara aparece junto"
+  },
+  {
+   "de": 3.94,
+   "ate": 7,
+   "acao": "A linha entra e chega à lembrança",
+   "camera": "Avança 3,5%",
+   "passagem": "Fim",
+   "movimento": "Anéis se abrem na palavra"
+  }
+ ],
+ "aproveitar": [
+  "Um recorte por frase e muito vazio",
+  "A linha explica a ideia e conduz a câmera",
+  "Tudo é um mundo só, sem corte",
+  "Movimento lento até o último quadro",
+  "Preto e branco separa o presente da lembrança"
+ ],
+ "naoCopiar": [
+  "O objeto, as pessoas e a ideia do exemplo",
+  "Frases do exemplo"
+ ]
+}

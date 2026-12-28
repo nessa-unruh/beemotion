@@ -1,0 +1,75 @@
+{
+  "id": "mascote-apresentador",
+  "nome": "Mascote apresentador",
+  "como": "O mascote mostra o produto e conduz a fala",
+  "bom": "Comércio local, comida, marcas infantis",
+  "desenhoPadrao": "3d-fofo",
+  "desenhosRecomendados": [
+    "3d-fofo",
+    "cartoon",
+    "cartoon-retro",
+    "massinha"
+  ],
+  "opcoes": [
+    {
+      "id": "mascote",
+      "rotulo": "Mascote",
+      "efeito": "novas-imagens",
+      "valores": [
+        "Usar um salvo",
+        "Criar novo"
+      ],
+      "padrao": "Usar um salvo",
+      "varios": false
+    },
+    {
+      "id": "personalidade",
+      "rotulo": "Personalidade",
+      "efeito": "imediato",
+      "valores": [
+        "Engraçado",
+        "Simpático",
+        "Exagerado",
+        "Sério"
+      ],
+      "padrao": "Engraçado",
+      "varios": false
+    },
+    {
+      "id": "produto",
+      "rotulo": "Produto",
+      "efeito": "novas-imagens",
+      "valores": [
+        "Foto real",
+        "Mesmo desenho do mascote"
+      ],
+      "padrao": "Foto real",
+      "varios": false
+    },
+    {
+      "id": "fundo",
+      "rotulo": "Fundo",
+      "efeito": "imediato",
+      "valores": [
+        "Raios",
+        "Cor chapada",
+        "Cenário",
+        "Loja"
+      ],
+      "padrao": "Raios",
+      "varios": false
+    },
+    {
+      "id": "fala",
+      "rotulo": "Fala",
+      "efeito": "imediato",
+      "valores": [
+        "Balão de texto",
+        "Voz do mascote",
+        "Narração"
+      ],
+      "padrao": "Balão de texto",
+      "varios": false
+    }
+  ]
+}

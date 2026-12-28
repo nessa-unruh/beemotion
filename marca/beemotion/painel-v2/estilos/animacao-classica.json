@@ -1,0 +1,84 @@
+{
+  "id": "animacao-classica",
+  "nome": "Animação clássica de personagens",
+  "como": "Desenho animado com começo, meio e fim",
+  "bom": "Histórias, infantil, campanhas, séries",
+  "desenhoPadrao": "cartoon",
+  "desenhosRecomendados": [
+    "cartoon",
+    "guache",
+    "aquarela",
+    "lapis-de-cor",
+    "massinha",
+    "anime",
+    "infantil"
+  ],
+  "opcoes": [
+    {
+      "id": "genero",
+      "rotulo": "Gênero",
+      "efeito": "novo-roteiro",
+      "valores": [
+        "Aventura",
+        "Comédia",
+        "Romance",
+        "Fantasia",
+        "Dia a dia"
+      ],
+      "padrao": "Aventura",
+      "varios": false
+    },
+    {
+      "id": "personagens",
+      "rotulo": "Personagens",
+      "efeito": "novo-roteiro",
+      "valores": [
+        "2",
+        "1",
+        "3",
+        "4 ou mais"
+      ],
+      "padrao": "2",
+      "varios": false
+    },
+    {
+      "id": "cenario",
+      "rotulo": "Cenário",
+      "efeito": "novas-imagens",
+      "valores": [
+        "Natureza",
+        "Casa",
+        "Cidade",
+        "Escola",
+        "Fantasia",
+        "Descrever"
+      ],
+      "padrao": "Natureza",
+      "varios": false
+    },
+    {
+      "id": "planos",
+      "rotulo": "Planos",
+      "efeito": "imediato",
+      "valores": [
+        "Variados",
+        "Abertos",
+        "Próximos"
+      ],
+      "padrao": "Variados",
+      "varios": false
+    },
+    {
+      "id": "epoca",
+      "rotulo": "Época",
+      "efeito": "novas-imagens",
+      "valores": [
+        "Atual",
+        "Antiga",
+        "Futurista"
+      ],
+      "padrao": "Atual",
+      "varios": false
+    }
+  ]
+}

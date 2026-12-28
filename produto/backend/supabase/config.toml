@@ -1,0 +1,6 @@
+project_id = "beemotion"
+
+[functions.api]
+# A própria API confere o login. Precisa ficar aberta para o aviso de pagamento, a lista de espera e as rotas públicas.
+verify_jwt = false
+import_map = "./functions/api/deno.json"

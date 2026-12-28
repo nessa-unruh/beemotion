@@ -1,0 +1,73 @@
+{
+  "id": "retro-anos-30",
+  "nome": "Retrô anos 30",
+  "como": "Braços de borracha e corpo quicando no ritmo da música",
+  "bom": "Hamburguerias, cafés, barbearias",
+  "desenhoPadrao": "cartoon-retro",
+  "desenhosRecomendados": [
+    "cartoon-retro",
+    "gravura-antiga",
+    "traco-simples"
+  ],
+  "opcoes": [
+    {
+      "id": "cor",
+      "rotulo": "Cor",
+      "efeito": "imediato",
+      "valores": [
+        "Preto e branco",
+        "Sépia",
+        "Duas cores",
+        "Colorido"
+      ],
+      "padrao": "Preto e branco",
+      "varios": false
+    },
+    {
+      "id": "pelicula",
+      "rotulo": "Película",
+      "efeito": "imediato",
+      "valores": [
+        "Leve",
+        "Limpa",
+        "Muito gasta"
+      ],
+      "padrao": "Leve",
+      "varios": false
+    },
+    {
+      "id": "movimento",
+      "rotulo": "Movimento",
+      "efeito": "imediato",
+      "valores": [
+        "Quicar",
+        "Dançar",
+        "Caminhar no ritmo"
+      ],
+      "padrao": "Quicar",
+      "varios": false
+    },
+    {
+      "id": "mistura",
+      "rotulo": "Mistura",
+      "efeito": "novas-imagens",
+      "valores": [
+        "Tudo desenhado",
+        "Desenho com foto real"
+      ],
+      "padrao": "Tudo desenhado",
+      "varios": false
+    },
+    {
+      "id": "cartelas-de-texto",
+      "rotulo": "Cartelas de texto",
+      "efeito": "imediato",
+      "valores": [
+        "Com",
+        "Sem"
+      ],
+      "padrao": "Com",
+      "varios": false
+    }
+  ]
+}

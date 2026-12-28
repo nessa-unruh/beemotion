@@ -1,0 +1,8 @@
+{
+ "autoria": {"titulo":"Comece hoje","cenas":[["Você não precisa de","permissão.","mulher"],["Precisa de","tempo.","relogio"],["E de uma ideia","que fique.","estatua"],["Então comece","hoje.","mulher"]]},
+ "juros": {"titulo":"Dinheiro parado","cenas":[["Dinheiro parado","encolhe.","moeda"],["Todo mês,","um pouco.","relogio"],["E o banco","agradece.","banco"],["Faça render","agora.","moeda"]]},
+ "discos": {"titulo":"Feira de discos","cenas":[["Sábado tem","feira de discos.",null],["São mais de","mil vinis",null],["Com troca e","som ao vivo.",null],["Entrada","grátis.",null]]},
+ "vaga": {"titulo":"Vaga aberta","cenas":[["Estamos","contratando.","mulher"],["Vaga para","atendente","relogio"],["Mande o seu","currículo hoje.","banco"]]},
+ "primavera": {"titulo":"Coleção de primavera","cenas":[["Chegou a","primavera.","flor"],["Cores que","vestem bem.","mulher"],["Peças","únicas.","estatua"],["Só até","domingo.","relogio"]]},
+ "museu": {"titulo":"Noite no museu","cenas":[["Uma noite","no museu.","estatua"],["Arte de","dois mil anos.","moeda"],["Portas abertas","até meia-noite.","banco"],["Leve","alguém.","flor"]]}
+}

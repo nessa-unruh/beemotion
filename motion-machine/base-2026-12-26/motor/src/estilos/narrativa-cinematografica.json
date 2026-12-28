@@ -1,0 +1,138 @@
+{
+  "id": "narrativa-cinematografica",
+  "nome": "Narrativa cinematográfica",
+  "como": "História com clima, suspense e luz de cinema",
+  "bom": "Segurança, saúde, seguros, imóveis",
+  "grupo": "Contar",
+  "pronto": false,
+  "desenhoPadrao": "foto-cinematografica",
+  "desenhosRecomendados": [
+    "foto-cinematografica",
+    "foto-realista",
+    "quadrinhos",
+    "tinta-oleo"
+  ],
+  "opcoes": [
+    {
+      "id": "genero",
+      "rotulo": "Gênero",
+      "tipo": "escolha",
+      "valores": [
+        {
+          "id": "suspense",
+          "nome": "Suspense"
+        },
+        {
+          "id": "emocao",
+          "nome": "Emoção"
+        },
+        {
+          "id": "superacao",
+          "nome": "Superação"
+        },
+        {
+          "id": "humor",
+          "nome": "Humor"
+        }
+      ],
+      "padrao": "suspense",
+      "efeito": "novo-roteiro"
+    },
+    {
+      "id": "cores",
+      "rotulo": "Cores",
+      "tipo": "escolha",
+      "valores": [
+        {
+          "id": "laranja-e-azul",
+          "nome": "Laranja e azul"
+        },
+        {
+          "id": "frio",
+          "nome": "Frio"
+        },
+        {
+          "id": "quente",
+          "nome": "Quente"
+        },
+        {
+          "id": "preto-e-branco",
+          "nome": "Preto e branco"
+        }
+      ],
+      "padrao": "laranja-e-azul",
+      "efeito": "imediato"
+    },
+    {
+      "id": "elementos",
+      "rotulo": "Elementos",
+      "tipo": "escolha",
+      "valores": [
+        {
+          "id": "chuva",
+          "nome": "Chuva"
+        },
+        {
+          "id": "relogio",
+          "nome": "Relógio"
+        },
+        {
+          "id": "camera-de-seguranca",
+          "nome": "Câmera de segurança"
+        },
+        {
+          "id": "mensagem-de-celular",
+          "nome": "Mensagem de celular"
+        }
+      ],
+      "padrao": "chuva",
+      "efeito": "imediato"
+    },
+    {
+      "id": "ritmo",
+      "rotulo": "Ritmo",
+      "tipo": "escolha",
+      "valores": [
+        {
+          "id": "crescente",
+          "nome": "Crescente"
+        },
+        {
+          "id": "lento",
+          "nome": "Lento"
+        },
+        {
+          "id": "rapido",
+          "nome": "Rápido"
+        }
+      ],
+      "padrao": "crescente",
+      "efeito": "imediato"
+    },
+    {
+      "id": "final",
+      "rotulo": "Final",
+      "tipo": "escolha",
+      "valores": [
+        {
+          "id": "revelacao",
+          "nome": "Revelação"
+        },
+        {
+          "id": "produto",
+          "nome": "Produto"
+        },
+        {
+          "id": "frase",
+          "nome": "Frase"
+        },
+        {
+          "id": "logo",
+          "nome": "Logo"
+        }
+      ],
+      "padrao": "revelacao",
+      "efeito": "novo-roteiro"
+    }
+  ]
+}

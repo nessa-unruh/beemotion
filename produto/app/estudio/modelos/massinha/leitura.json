@@ -1,0 +1,85 @@
+{
+ "versao": 1,
+ "audioOuvido": false,
+ "resumo": "Um cozinheiro põe a última camada em uma torre de hambúrguer, se orgulha e ela desaba, com metade parando em cima do chapéu. Um plano só, sem corte: a graça é ver a torre crescer, tombar e a cara dele no fim.",
+ "gancho": "A torre já está alta demais no primeiro quadro, e ele segura mais uma parte no ar.",
+ "imagem": "Massa de modelar em três dimensões. Marcas de dedo e de espátula em tudo, bordas gordas e irregulares, brilho úmido em tomate e lâmpada, olhos de bolinha lisa.",
+ "profundidade": "Mesa xadrez na frente, com frasco e tomate cortados pela borda. Personagem e torre no meio. Prateleira, janela e panelas desfocadas no fundo.",
+ "luz": "Lâmpada visível em cima e janela clara à esquerda. Sombra macia embaixo de cada objeto.",
+ "cor": "Verde-água e vermelho-coral, com creme. A comida tem as cores mais fortes.",
+ "camera": "Parada, com aproximação quase invisível.",
+ "ritmo": "Movimento em 12 poses por segundo: cada pose dura dois ou três quadros. 2 s de tarefa, 0,7 s de orgulho, 0,7 s de susto, 0,9 s de queda e 0,9 s de cara parada.",
+ "texto": "Letra gorda e larga, creme, no alto, palavra por palavra. Some antes da ação.",
+ "transicoes": [
+  "Sem corte"
+ ],
+ "cenas": [
+  {
+   "de": 0,
+   "ate": 2.3,
+   "comeca": "Braço erguido com o pão no ar",
+   "termina": "O pão pousa na torre",
+   "acao": "Coloca a última parte com cuidado",
+   "planos": [
+    "frente: mesa, frasco e tomate",
+    "assunto: cozinheiro e torre",
+    "fundo: janela, prateleira e panelas"
+   ],
+   "camera": "Aproxima muito pouco",
+   "passagem": "Continua",
+   "texto": "Só mais uma camadinha…",
+   "movimento": "Corpo inclina na direção da torre, olho acompanha a mão"
+  },
+  {
+   "de": 2.3,
+   "ate": 3,
+   "comeca": "Mãos na cintura",
+   "termina": "Olhos fechados de orgulho",
+   "acao": "Se admira",
+   "planos": [
+    "os mesmos"
+   ],
+   "camera": "Parada",
+   "passagem": "Continua",
+   "movimento": "Quase parado, com a respiração do corpo"
+  },
+  {
+   "de": 3,
+   "ate": 3.8,
+   "comeca": "A torre inclina",
+   "termina": "Ele tenta segurar",
+   "acao": "Percebe e estica a mão",
+   "planos": [
+    "os mesmos"
+   ],
+   "camera": "Parada",
+   "passagem": "Continua",
+   "movimento": "A torre tomba para um lado e para o outro, cada camada com atraso"
+  },
+  {
+   "de": 3.8,
+   "ate": 5.6,
+   "comeca": "As partes voam",
+   "termina": "Pilha em cima do chapéu, cara de espanto",
+   "acao": "Metade cai e metade pousa na cabeça dele",
+   "planos": [
+    "os mesmos, com partes girando na frente"
+   ],
+   "camera": "Parada",
+   "passagem": "Fim",
+   "movimento": "Cada parte gira no próprio tempo e pousa achatando o chapéu"
+  }
+ ],
+ "aproveitar": [
+  "Um plano só, com uma ação que cresce",
+  "Doze poses por segundo, sem suavizar entre elas",
+  "Superfície que nunca é lisa",
+  "Luz visível e fundo desfocado, como foto de maquete",
+  "Pausa antes e depois do desastre",
+  "Objetos com peso: tombam por camadas e achatam ao pousar"
+ ],
+ "naoCopiar": [
+  "O cozinheiro de bigode, a cozinha e a torre",
+  "A piada da camadinha"
+ ]
+}

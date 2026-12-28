@@ -1,0 +1,42 @@
+# Dependências e resultados de compilação (gerados de novo pelos comandos de cada LEIA-ME)
+node_modules/
+.astro/
+.cache/
+dist/
+produto/landing/compilado/
+marca/beemotion/painel-v2/publicar/
+
+# Chaves e senhas: nunca subir
+.env
+.env.*
+*.env
+*.pem
+*.key
+chave-publicacao.json
+.local/
+
+# Instaladores e pacotes
+*.exe
+*.zip
+*.tar.gz
+*.parte[0-9]*
+produto/app/pacotes/
+
+# Arquivos enviados e material bruto de clientes
+uploads/
+
+# Vídeo e áudio pesados. Só entram as amostras curtas que o painel e a página usam
+*.mp4
+*.mov
+*.wav
+!marca/beemotion/painel-v2/src/a/*.mp4
+!motion-machine/base-2026-12-26/painel/src/estilo/amostras/*.mp4
+!produto/painel/src/estilo/amostras/*.mp4
+!produto/landing/codigo/public/exemplos/*.mp4
+
+# Páginas geradas com tudo embutido
+motion-machine/base-2026-12-26/link/
+produto/etapa-1/teste-do-motor.html
+
+# Ferramentas adaptadas de um kit de vídeo sem licença informada
+produto/exemplos/video-01-silencio/projeto/motor/

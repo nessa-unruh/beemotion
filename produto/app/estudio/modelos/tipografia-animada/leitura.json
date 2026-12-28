@@ -1,0 +1,88 @@
+{
+ "versao": 1,
+ "audioOuvido": false,
+ "resumo": "Cada palavra faz o que ela diz: pesa, gira, grita, corta, some e fica.",
+ "gancho": "Uma palavra enorme cai em 0,2 s e esmaga a outra, na primeira batida.",
+ "imagem": "Nenhuma. Só letra",
+ "profundidade": "Letra, eco em contorno e palavras correndo atrás",
+ "luz": "Nenhuma",
+ "cor": "Preto, branco e quatro cores cheias, uma por ideia",
+ "camera": "Treme no golpe, mergulha na haste da letra",
+ "ritmo": "Presa à batida: 120 por minuto, uma ação a cada 0,5 s",
+ "texto": "Condensada muito pesada para a ação, larga para apoio, serifa itálica para a calma",
+ "transicoes": [
+  "Zoom que entra na letra até a cor tomar a tela",
+  "O corte abre a tela em duas",
+  "Troca seca na batida"
+ ],
+ "cenas": [
+  {
+   "de": 0,
+   "ate": 1.03,
+   "acao": "Cai e esmaga",
+   "camera": "Sacode",
+   "passagem": "Sai por baixo",
+   "movimento": "A de baixo achata para 17% e alarga 13%"
+  },
+  {
+   "de": 1.03,
+   "ate": 2.07,
+   "acao": "As letras fecham em círculo e viram espiral",
+   "camera": "Gira",
+   "passagem": "Zoom de saída",
+   "movimento": "Oitenta e seis letras em espiral"
+  },
+  {
+   "de": 2.07,
+   "ate": 4.07,
+   "acao": "Três gritos, cada um maior que o outro",
+   "camera": "Treme cada vez mais",
+   "passagem": "Zoom na haste do I",
+   "movimento": "Altura de cada letra oscila como som"
+  },
+  {
+   "de": 4.07,
+   "ate": 5.3,
+   "acao": "A palavra é cortada três vezes",
+   "camera": "Parada",
+   "passagem": "Abre para o preto",
+   "movimento": "As metades correm 110 px, 0,05 s depois do risco"
+  },
+  {
+   "de": 5.3,
+   "ate": 7,
+   "acao": "As letras fogem uma a uma",
+   "camera": "Parada",
+   "passagem": "Silêncio",
+   "movimento": "Recuam antes de correr"
+  },
+  {
+   "de": 7,
+   "ate": 9.07,
+   "acao": "Frase calma e pequena",
+   "camera": "Aproxima devagar",
+   "passagem": "Golpe",
+   "movimento": "Cada palavra na voz"
+  },
+  {
+   "de": 9.07,
+   "ate": 11,
+   "acao": "Enche a tela e não se mexe",
+   "camera": "Parada",
+   "passagem": "Fim",
+   "movimento": "Só o fundo troca, a cada meio segundo"
+  }
+ ],
+ "aproveitar": [
+  "O verbo vira movimento",
+  "Cresce em três degraus e depois cai no silêncio",
+  "A última palavra é a única parada",
+  "Uma cor por ideia, trocada na batida",
+  "Letra recua 0,05 s antes de sair",
+  "Eco em contorno, nunca em sombra"
+ ],
+ "naoCopiar": [
+  "A sequência pesa, gira, grita, corta, some, fica",
+  "As frases do exemplo"
+ ]
+}

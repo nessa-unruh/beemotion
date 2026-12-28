@@ -1,0 +1,77 @@
+{
+  "id": "apresentacao-software",
+  "nome": "Apresentação de software",
+  "como": "Telas, cursor, cliques e cartões em movimento limpo",
+  "bom": "Aplicativos, sites, cursos, serviços",
+  "desenhoPadrao": "cor-chapada",
+  "desenhosRecomendados": [
+    "cor-chapada",
+    "3d-fofo",
+    "traco-simples"
+  ],
+  "opcoes": [
+    {
+      "id": "tela",
+      "rotulo": "Tela",
+      "efeito": "imediato",
+      "valores": [
+        "Celular",
+        "Computador",
+        "As duas",
+        "Só cartões"
+      ],
+      "padrao": "Celular",
+      "varios": false
+    },
+    {
+      "id": "origem",
+      "rotulo": "Origem",
+      "efeito": "novas-imagens",
+      "valores": [
+        "Tela ilustrativa",
+        "Imagem enviada"
+      ],
+      "padrao": "Tela ilustrativa",
+      "varios": false
+    },
+    {
+      "id": "visual",
+      "rotulo": "Visual",
+      "efeito": "imediato",
+      "valores": [
+        "Claro",
+        "Escuro",
+        "Vidro",
+        "Blocos arredondados"
+      ],
+      "padrao": "Claro",
+      "varios": false
+    },
+    {
+      "id": "movimento",
+      "rotulo": "Movimento",
+      "efeito": "imediato",
+      "valores": [
+        "Cursor",
+        "Zoom no detalhe",
+        "Telas empilhadas",
+        "Rolagem"
+      ],
+      "padrao": "Cursor",
+      "varios": false
+    },
+    {
+      "id": "elementos",
+      "rotulo": "Elementos",
+      "efeito": "imediato",
+      "valores": [
+        "Gráficos",
+        "Notificações",
+        "Avaliações",
+        "Botões"
+      ],
+      "padrao": "Gráficos",
+      "varios": false
+    }
+  ]
+}

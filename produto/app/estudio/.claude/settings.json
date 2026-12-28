@@ -1,0 +1,64 @@
+{
+  "env": {
+    "BASH_MAX_TIMEOUT_MS": "7200000"
+  },
+  "permissions": {
+    "allow": [
+      "Bash(./beemotion.cmd *)",
+      "Bash(./beemotion *)",
+      "PowerShell(./beemotion.cmd *)",
+      "PowerShell(.\\beemotion.cmd *)",
+      "Read(/**)",
+      "Edit(/videos/**)"
+    ],
+    "deny": [
+      "Read(~/.beemotion/**)",
+      "Edit(~/.beemotion/**)",
+      "Read(*.env)",
+      "Edit(/videos/*/ajustes.json)",
+      "Edit(/videos/*/pedido.json)",
+      "Edit(/videos/*/aprovacao.json)",
+      "Edit(/videos/*/mudancas.json)",
+      "Edit(/sistema/**)",
+      "Edit(/videos/*/laudo.json)"
+    ]
+  },
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Bash",
+        "hooks": [
+          {
+            "type": "command",
+            "if": "Bash(./beemotion.cmd parecer *)",
+            "command": "./beemotion.cmd vigia",
+            "timeout": 30
+          },
+          {
+            "type": "command",
+            "if": "Bash(./beemotion parecer *)",
+            "command": "./beemotion vigia",
+            "timeout": 30
+          }
+        ]
+      },
+      {
+        "matcher": "PowerShell",
+        "hooks": [
+          {
+            "type": "command",
+            "if": "PowerShell(./beemotion.cmd parecer *)",
+            "command": "./beemotion.cmd vigia",
+            "timeout": 30
+          },
+          {
+            "type": "command",
+            "if": "PowerShell(.\\beemotion.cmd parecer *)",
+            "command": "./beemotion.cmd vigia",
+            "timeout": 30
+          }
+        ]
+      }
+    ]
+  }
+}

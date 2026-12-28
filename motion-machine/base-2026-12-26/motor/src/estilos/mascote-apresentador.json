@@ -1,0 +1,122 @@
+{
+  "id": "mascote-apresentador",
+  "nome": "Mascote apresentador",
+  "como": "O mascote mostra o produto e conduz a fala",
+  "bom": "Comércio local, comida, marcas infantis",
+  "grupo": "Vender",
+  "pronto": false,
+  "desenhoPadrao": "3d-fofo",
+  "desenhosRecomendados": [
+    "3d-fofo",
+    "cartoon",
+    "cartoon-retro",
+    "massinha"
+  ],
+  "opcoes": [
+    {
+      "id": "mascote",
+      "rotulo": "Mascote",
+      "tipo": "escolha",
+      "valores": [
+        {
+          "id": "usar-um-salvo",
+          "nome": "Usar um salvo"
+        },
+        {
+          "id": "criar-novo",
+          "nome": "Criar novo"
+        }
+      ],
+      "padrao": "usar-um-salvo",
+      "efeito": "novas-imagens"
+    },
+    {
+      "id": "personalidade",
+      "rotulo": "Personalidade",
+      "tipo": "escolha",
+      "valores": [
+        {
+          "id": "engracado",
+          "nome": "Engraçado"
+        },
+        {
+          "id": "simpatico",
+          "nome": "Simpático"
+        },
+        {
+          "id": "exagerado",
+          "nome": "Exagerado"
+        },
+        {
+          "id": "serio",
+          "nome": "Sério"
+        }
+      ],
+      "padrao": "engracado",
+      "efeito": "imediato"
+    },
+    {
+      "id": "produto",
+      "rotulo": "Produto",
+      "tipo": "escolha",
+      "valores": [
+        {
+          "id": "foto-real",
+          "nome": "Foto real"
+        },
+        {
+          "id": "mesmo-desenho-do-mascote",
+          "nome": "Mesmo desenho do mascote"
+        }
+      ],
+      "padrao": "foto-real",
+      "efeito": "novas-imagens"
+    },
+    {
+      "id": "fundo",
+      "rotulo": "Fundo",
+      "tipo": "escolha",
+      "valores": [
+        {
+          "id": "raios",
+          "nome": "Raios"
+        },
+        {
+          "id": "cor-chapada",
+          "nome": "Cor chapada"
+        },
+        {
+          "id": "cenario",
+          "nome": "Cenário"
+        },
+        {
+          "id": "loja",
+          "nome": "Loja"
+        }
+      ],
+      "padrao": "raios",
+      "efeito": "imediato"
+    },
+    {
+      "id": "fala",
+      "rotulo": "Fala",
+      "tipo": "escolha",
+      "valores": [
+        {
+          "id": "balao-de-texto",
+          "nome": "Balão de texto"
+        },
+        {
+          "id": "voz-do-mascote",
+          "nome": "Voz do mascote"
+        },
+        {
+          "id": "narracao",
+          "nome": "Narração"
+        }
+      ],
+      "padrao": "balao-de-texto",
+      "efeito": "imediato"
+    }
+  ]
+}

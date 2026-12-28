@@ -1,0 +1,9 @@
+// Tira de quadros de um roteiro de roteiros.json, lado a lado, para ver se parece um vídeo só. Uso: node teste/tira.mjs <saida.jpg> <roteiro> [quadros por cena]
+import fs from 'fs'; import { abrir } from './navegador.mjs';
+const [, , saida, nome, por = '4'] = process.argv, t = JSON.parse(fs.readFileSync(new URL('./roteiros.json', import.meta.url)))[nome], pts = JSON.parse(fs.readFileSync(new URL('./pontos.json', import.meta.url))), { pagina, fechar } = await abrir();
+const o = await pagina.evaluate(async ({ t, personagens, por }) => {
+  await M.carregarFontes(); const e = M.estiloDe(t.estilo), r = M.montarReceita({ pedido: { titulo: 'x', tema: '', estilo: t.estilo, combinacao: t.combinacao, desenho: t.desenho ?? e.desenhoPadrao, opcoes: t.opcoes ?? {}, paleta: M.PALETAS.find((p) => p.id === t.paleta), fontes: e.fontes, voz: { modo: 'elevenlabs' } }, roteiro: t.roteiro, personagens });
+  const cv = document.createElement('canvas'), m = await M.Motor.criar(cv, 0.25, await M.carregarRecursos(r, (c) => `/teste/imagens/${t.nomes[c.replace('imagens/', '').replace('.png', '')]}.webp`)); m.definirReceita(r);
+  const its = m.tl.itens, f = document.createElement('canvas'); f.width = 270 * its.length; f.height = 480 * por; const g = f.getContext('2d'); its.forEach(({ inicio, cena }, i) => { for (let k = 0; k < por; k++) { m.desenhar(inicio + cena.duracao * [0.06, 0.3, 0.6, 0.93, 0.5, 0.8][k]); m.terminar(); g.drawImage(cv, i * 270, k * 480, 270, 480); } });
+  return { d: f.toDataURL('image/jpeg', 0.9), avisos: [...M.validarReceita(r), ...M.conferirDirecao(r)].map((a) => a.cena + ' ' + a.problema), t: r.cenas.map((c) => c.duracao) }; }, { t, por: +por, personagens: Object.fromEntries(Object.entries(t.pontos ?? {}).map(([k, v]) => [k, pts[v]])) });
+fs.writeFileSync(saida, Buffer.from(o.d.split(',')[1], 'base64')); console.log(o.t, o.avisos); await fechar();

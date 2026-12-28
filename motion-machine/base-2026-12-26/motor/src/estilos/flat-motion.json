@@ -1,0 +1,122 @@
+{
+  "id": "flat-motion",
+  "nome": "Flat motion",
+  "como": "Formas e ícones em movimento suave",
+  "bom": "Empresas, educação, saúde, processos",
+  "grupo": "Explicar",
+  "pronto": false,
+  "desenhoPadrao": "cor-chapada",
+  "desenhosRecomendados": [
+    "cor-chapada",
+    "traco-simples",
+    "papel-camadas",
+    "risografia"
+  ],
+  "opcoes": [
+    {
+      "id": "cenario",
+      "rotulo": "Cenário",
+      "tipo": "escolha",
+      "valores": [
+        {
+          "id": "cena-completa",
+          "nome": "Cena completa"
+        },
+        {
+          "id": "icones-soltos",
+          "nome": "Ícones soltos"
+        },
+        {
+          "id": "infografico",
+          "nome": "Infográfico"
+        }
+      ],
+      "padrao": "cena-completa",
+      "efeito": "imediato"
+    },
+    {
+      "id": "pessoas",
+      "rotulo": "Pessoas",
+      "tipo": "escolha",
+      "valores": [
+        {
+          "id": "simples",
+          "nome": "Simples"
+        },
+        {
+          "id": "sem",
+          "nome": "Sem"
+        },
+        {
+          "id": "detalhadas",
+          "nome": "Detalhadas"
+        }
+      ],
+      "padrao": "simples",
+      "efeito": "imediato"
+    },
+    {
+      "id": "formas",
+      "rotulo": "Formas",
+      "tipo": "escolha",
+      "valores": [
+        {
+          "id": "arredondadas",
+          "nome": "Arredondadas"
+        },
+        {
+          "id": "geometricas",
+          "nome": "Geométricas"
+        },
+        {
+          "id": "organicas",
+          "nome": "Orgânicas"
+        }
+      ],
+      "padrao": "arredondadas",
+      "efeito": "imediato"
+    },
+    {
+      "id": "transicao",
+      "rotulo": "Transição",
+      "tipo": "escolha",
+      "valores": [
+        {
+          "id": "forma-que-cresce",
+          "nome": "Forma que cresce"
+        },
+        {
+          "id": "deslizar",
+          "nome": "Deslizar"
+        },
+        {
+          "id": "objeto-que-vira-outro",
+          "nome": "Objeto que vira outro"
+        }
+      ],
+      "padrao": "forma-que-cresce",
+      "efeito": "imediato"
+    },
+    {
+      "id": "contorno",
+      "rotulo": "Contorno",
+      "tipo": "escolha",
+      "valores": [
+        {
+          "id": "sem",
+          "nome": "Sem"
+        },
+        {
+          "id": "fino",
+          "nome": "Fino"
+        },
+        {
+          "id": "grosso",
+          "nome": "Grosso"
+        }
+      ],
+      "padrao": "sem",
+      "efeito": "imediato"
+    }
+  ]
+}

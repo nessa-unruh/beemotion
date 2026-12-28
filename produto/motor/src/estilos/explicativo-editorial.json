@@ -1,0 +1,117 @@
+{
+  "id": "explicativo-editorial",
+  "nome": "Estilo Vox",
+  "como": "Recortes de foto, setas e marca-texto ilustram cada frase",
+  "bom": "Temas, notícias, curiosidades, finanças",
+  "grupo": "Explicar",
+  "pronto": false,
+  "desenhoPadrao": "recorte-editorial",
+  "desenhosRecomendados": [
+    "recorte-editorial",
+    "colagem-recortada",
+    "halftone",
+    "gravura-antiga"
+  ],
+  "opcoes": [
+    {
+      "id": "fundo",
+      "rotulo": "Fundo",
+      "tipo": "escolha",
+      "valores": [
+        {
+          "id": "papel-claro",
+          "nome": "Papel claro"
+        },
+        {
+          "id": "papel-pardo",
+          "nome": "Papel pardo"
+        },
+        {
+          "id": "jornal",
+          "nome": "Jornal"
+        },
+        {
+          "id": "cor-chapada",
+          "nome": "Cor chapada"
+        },
+        {
+          "id": "quadriculado",
+          "nome": "Quadriculado"
+        }
+      ],
+      "padrao": "papel-claro",
+      "efeito": "imediato"
+    },
+    {
+      "id": "destaques",
+      "rotulo": "Destaques",
+      "tipo": "escolha",
+      "valores": [
+        {
+          "id": "marca-texto",
+          "nome": "Marca-texto"
+        },
+        {
+          "id": "circulo-a-mao",
+          "nome": "Círculo à mão"
+        },
+        {
+          "id": "setas",
+          "nome": "Setas"
+        },
+        {
+          "id": "sublinhado",
+          "nome": "Sublinhado"
+        }
+      ],
+      "padrao": "marca-texto",
+      "efeito": "imediato"
+    },
+    {
+      "id": "elementos-extras",
+      "rotulo": "Elementos extras",
+      "tipo": "escolha",
+      "valores": [
+        {
+          "id": "mapa",
+          "nome": "Mapa"
+        },
+        {
+          "id": "grafico",
+          "nome": "Gráfico"
+        },
+        {
+          "id": "documento",
+          "nome": "Documento"
+        },
+        {
+          "id": "linha-do-tempo",
+          "nome": "Linha do tempo"
+        }
+      ],
+      "padrao": "mapa",
+      "efeito": "novo-roteiro"
+    },
+    {
+      "id": "textura",
+      "rotulo": "Textura",
+      "tipo": "escolha",
+      "valores": [
+        {
+          "id": "impressa",
+          "nome": "Impressa"
+        },
+        {
+          "id": "limpa",
+          "nome": "Limpa"
+        },
+        {
+          "id": "tela-antiga",
+          "nome": "Tela antiga"
+        }
+      ],
+      "padrao": "impressa",
+      "efeito": "imediato"
+    }
+  ]
+}

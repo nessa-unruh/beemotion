@@ -1,0 +1,8 @@
+{
+  "compilerOptions": {
+    "target": "ES2024", "module": "NodeNext", "moduleResolution": "NodeNext", "lib": ["ES2024", "DOM", "DOM.Iterable"],
+    "strict": true, "noEmit": true, "allowImportingTsExtensions": true, "erasableSyntaxOnly": true, "verbatimModuleSyntax": true, "skipLibCheck": true, "types": ["node"]
+  },
+  "include": ["supabase/functions/api/*.ts", "local/*.ts", "testes/*.ts", "ferramentas/*.ts"],
+  "exclude": ["supabase/functions/api/index.ts"]
+}

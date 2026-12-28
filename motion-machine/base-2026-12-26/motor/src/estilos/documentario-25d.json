@@ -1,0 +1,138 @@
+{
+  "id": "documentario-25d",
+  "nome": "Documentário cinematográfico 2.5D",
+  "como": "Foto em camadas, com luz de cena e câmera passeando",
+  "bom": "História, arte, biografias, mistério",
+  "grupo": "Contar",
+  "pronto": false,
+  "desenhoPadrao": "foto-realista",
+  "desenhosRecomendados": [
+    "foto-realista",
+    "foto-pb-grao",
+    "tinta-oleo",
+    "gravura-antiga"
+  ],
+  "opcoes": [
+    {
+      "id": "clima",
+      "rotulo": "Clima",
+      "tipo": "escolha",
+      "valores": [
+        {
+          "id": "misterioso",
+          "nome": "Misterioso"
+        },
+        {
+          "id": "emocionante",
+          "nome": "Emocionante"
+        },
+        {
+          "id": "solene",
+          "nome": "Solene"
+        },
+        {
+          "id": "nostalgico",
+          "nome": "Nostálgico"
+        }
+      ],
+      "padrao": "misterioso",
+      "efeito": "imediato"
+    },
+    {
+      "id": "luz",
+      "rotulo": "Luz",
+      "tipo": "escolha",
+      "valores": [
+        {
+          "id": "foco-de-galeria",
+          "nome": "Foco de galeria"
+        },
+        {
+          "id": "janela",
+          "nome": "Janela"
+        },
+        {
+          "id": "noite",
+          "nome": "Noite"
+        },
+        {
+          "id": "luz-de-vela",
+          "nome": "Luz de vela"
+        }
+      ],
+      "padrao": "foco-de-galeria",
+      "efeito": "imediato"
+    },
+    {
+      "id": "camera",
+      "rotulo": "Câmera",
+      "tipo": "escolha",
+      "valores": [
+        {
+          "id": "aproximar",
+          "nome": "Aproximar"
+        },
+        {
+          "id": "afastar",
+          "nome": "Afastar"
+        },
+        {
+          "id": "lateral",
+          "nome": "Lateral"
+        },
+        {
+          "id": "sobrevoo",
+          "nome": "Sobrevoo"
+        }
+      ],
+      "padrao": "aproximar",
+      "efeito": "imediato"
+    },
+    {
+      "id": "elementos",
+      "rotulo": "Elementos",
+      "tipo": "escolha",
+      "valores": [
+        {
+          "id": "poeira-no-ar",
+          "nome": "Poeira no ar"
+        },
+        {
+          "id": "fotos-antigas",
+          "nome": "Fotos antigas"
+        },
+        {
+          "id": "papel-rasgado",
+          "nome": "Papel rasgado"
+        },
+        {
+          "id": "molduras",
+          "nome": "Molduras"
+        }
+      ],
+      "padrao": "poeira-no-ar",
+      "efeito": "imediato"
+    },
+    {
+      "id": "profundidade",
+      "rotulo": "Profundidade",
+      "tipo": "escolha",
+      "valores": [
+        {
+          "id": "media",
+          "nome": "Média"
+        },
+        {
+          "id": "suave",
+          "nome": "Suave"
+        },
+        {
+          "id": "forte",
+          "nome": "Forte"
+        }
+      ],
+      "padrao": "media",
+      "efeito": "imediato"
+    }
+  ]
+}

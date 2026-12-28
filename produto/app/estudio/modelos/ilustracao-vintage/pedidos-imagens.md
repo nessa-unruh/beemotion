@@ -1,0 +1,25 @@
+# Pedidos feitos ao ChatGPT
+
+Texto exato, em uma conversa só. A imagem base saiu em escala diferente das edições, por isso a animação usou só as edições.
+
+
+
+## Pedido 1: personagem base
+
+```text
+Create an image (portrait 1024x1536, PNG with REAL transparent background). Original character for a 2D hand-drawn feature-animation sample, late-1950s mood. STYLE: hand-painted cel look, thin dark-brown ink linework of varying weight, flat warm colours with one soft-edged shadow tone, subtle painterly gradients, delicate blush, a thin bright golden backlight rim along the whole outline of hair, shoulders and arms, warm amber grade, elegant classic feature-animation proportions, big expressive almond eyes. CHARACTER: an adult Brazilian woman about 30, warm brown skin, very big voluminous dark-brown curly hair down to below the shoulders with clearly drawn flowing curl clumps and fine strand lines, small cherry-red scarf tied at the neck, butter-yellow short-sleeved blouse with a white collar and small red buttons, small gold hoop earrings. POSE: front view, perfectly centred, symmetrical shoulders, waist-up, head straight and upright, both hands holding a big appetizing cheeseburger (sesame bun, melted cheddar, beef patty, lettuce, tomato) at chest height, well below the chin with clear space between burger and chin, elbows close to the body. Eyes open looking straight at the viewer, mouth closed in a small amused smile. Whole hair silhouette fully inside the frame with a margin at top and sides; body cropped only by the bottom edge. No background, no floor, no shadow, no text, no logo.
+```
+
+
+## Pedido 2: poses e cenário
+
+```text
+Perfect. Now make 5 SEPARATE image files (five separate generations, not a sheet). Files 1-4 are EDITS of that exact character image: same 1024x1536 canvas, same transparent background, same scale and pixel position of head, hair, scarf, torso and skirt, same linework and rim light, so they can be swapped frame by frame in an animation. Change ONLY what is listed. (1) eyes_closed: both eyes gently closed with long lashes, brows relaxed and raised, blissful closed-mouth smile, as if smelling the burger; everything else identical. (2) no_arms: both arms, hands and the burger removed completely, leaving the full clean yellow blouse front with its button row, side seams, the two short sleeves (empty, naturally hanging) and the skirt; everything else identical. (3) bite: she is biting the burger: both forearms raised, hands holding the burger up against her open mouth, burger covering the mouth and lower chin, eyes tightly and happily closed, brows raised; head, hair and torso stay in place. (4) chew: burger back at chest height in the same place as the original, held the same way, but with a clear bite taken from the top centre; one cheek full and rounded, lips closed with a tiny bit of sauce at the corner, eyes wide open and sparkling at the viewer, brows raised in delighted surprise. (5) background: opaque, portrait 1024x1536, no people: interior of an original late-1950s Brazilian lunch counter at golden hour, painted in the same style but as a softly out-of-focus background plate: teal-green tiled wall, big round warm window light on the left, brass pendant lamps with glow, chrome and dark wood counter low in the frame, shelves with bottles and jars, a few warm bokeh lights, low contrast in the centre, no text, no signs, no logo.
+```
+
+
+## Pedido 3: bocas de fala, gesto e close (versão completa, v2)
+
+```text
+Great set. Now make 5 more SEPARATE image files (five separate generations, not a sheet). Files 1-4 are EDITS of the no_arms character image from the previous set: same 1024x1536 canvas, transparent background, exactly the same scale and pixel position of head, hair, eyes, scarf, torso and skirt, same linework and rim light, so they can be swapped frame by frame for lip sync. Change ONLY what is listed. (1) mouth_A: mouth wide open talking on an open 'AH' sound, jaw slightly lowered, upper teeth and tongue visible, same red lips, lively friendly expression; everything else identical. (2) mouth_E: mouth in a wide 'EE' speaking shape, both rows of teeth slightly parted, corners pulled into a smile; everything else identical. (3) mouth_O: small rounded 'OO' speaking mouth, lips pushed forward; everything else identical. (4) point: arms are back: the hand on the left side of the picture holds the bitten cheeseburger at chest height exactly like in the chew image, the other arm is bent with the forearm raised and the index finger pointing DOWN towards the bottom of the frame at chest height beside the burger, other fingers curled, inviting gesture; eyes open at the viewer, closed-mouth smile. (5) macro: opaque portrait 1024x1536 close-up of the same whole unbitten cheeseburger filling the lower two thirds of the frame on a small white plate on the chrome lunch counter, same hand-painted style with ink lines and golden rim light, glossy sesame bun, thick melted cheddar dripping down over the juicy patty, crisp lettuce, tomato, warm softly out-of-focus lunch counter behind, darker calm empty area in the top third, no people, no text, no logo.
+```

@@ -1,0 +1,90 @@
+{
+ "versao": 1,
+ "audioOuvido": false,
+ "resumo": "Um círculo vira sol, relógio, xícara e ponto final. A continuidade da forma amarra quatro cenas de um segundo.",
+ "gancho": "O sol nasce e a paisagem inteira se monta em meio segundo.",
+ "imagem": "Formas geométricas sem contorno, de cor chapada, com cantos precisos.",
+ "profundidade": "Camadas de papel sem sombra. Na xícara, uma sombra longa e dura.",
+ "luz": "Nenhuma. A cor faz o trabalho.",
+ "cor": "Cinco cores fixas em todo o vídeo: vermelho, amarelo, rosa, azul e verde-escuro, mais o creme.",
+ "camera": "Parada. O zoom acontece quando a forma cresce e toma a tela.",
+ "ritmo": "Uma cena por segundo, no compasso de 120 batidas. A troca leva cerca de 0,15 s.",
+ "texto": "Uma palavra larga e pesada por cena. As letras sobem de trás de uma linha, uma após a outra.",
+ "transicoes": [
+  "O círculo do centro cresce, cobre a tela e vira o objeto seguinte"
+ ],
+ "cenas": [
+  {
+   "de": 0,
+   "ate": 1,
+   "comeca": "O sol sobe atrás do morro",
+   "termina": "O sol toma a tela",
+   "acao": "A paisagem brota",
+   "planos": [
+    "céu em anéis",
+    "sol",
+    "morros e casa"
+   ],
+   "camera": "Parada",
+   "passagem": "O círculo cresce",
+   "texto": "Acorda.",
+   "movimento": "Árvores e casa crescem do chão, com atraso entre elas"
+  },
+  {
+   "de": 1,
+   "ate": 2,
+   "comeca": "O círculo vira relógio",
+   "termina": "O mostrador fica vermelho",
+   "acao": "Os ponteiros giram até a hora",
+   "planos": [
+    "raios",
+    "relógio"
+   ],
+   "camera": "Parada",
+   "passagem": "O mostrador cresce",
+   "texto": "7h00",
+   "movimento": "Passa do tamanho, assenta e toca"
+  },
+  {
+   "de": 2,
+   "ate": 3,
+   "comeca": "Xícara vista de cima",
+   "termina": "O café escurece a tela",
+   "acao": "O leite gira e vira coração",
+   "planos": [
+    "toalha xadrez",
+    "pires e xícara"
+   ],
+   "camera": "Parada",
+   "passagem": "O círculo cresce",
+   "texto": "Café.",
+   "movimento": "Gira, desacelera e muda de forma"
+  },
+  {
+   "de": 3,
+   "ate": 4,
+   "comeca": "Mosaico de formas",
+   "termina": "A bolinha para como ponto final",
+   "acao": "O mosaico se monta e a bolinha quica até o fim da palavra",
+   "planos": [
+    "mosaico",
+    "palavra"
+   ],
+   "camera": "Parada",
+   "passagem": "Fim",
+   "texto": "Bora.",
+   "movimento": "Cada peça gira na sua vez"
+  }
+ ],
+ "aproveitar": [
+  "Uma forma que atravessa o vídeo inteiro",
+  "Trocas no tempo da música",
+  "Paleta curta e fixa",
+  "Uma palavra por cena",
+  "Final que fecha a forma do começo"
+ ],
+ "naoCopiar": [
+  "A sequência sol, relógio, xícara e ponto",
+  "As palavras"
+ ]
+}

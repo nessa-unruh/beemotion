@@ -1,0 +1,22 @@
+{
+  "name": "beemotion-landing",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "sincronizar": "node ferramentas/sincronizar.mjs",
+    "dev": "astro dev",
+    "build": "astro build",
+    "servir": "node ferramentas/servir.mjs",
+    "testar": "node ferramentas/testar.mjs",
+    "compartilhar": "node ferramentas/compartilhar.mjs",
+    "publicar": "node ferramentas/publicar.mjs"
+  },
+  "dependencies": {
+    "astro": "7.5.3"
+  },
+  "devDependencies": {
+    "axe-core": "4.14.1",
+    "playwright": "1.66.1"
+  }
+}

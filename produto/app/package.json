@@ -1,0 +1,27 @@
+{
+  "name": "beemotion",
+  "productName": "Beemotion",
+  "version": "0.5.4",
+  "private": true,
+  "description": "Beemotion: estúdio de motion graphics ligado ao Claude Code",
+  "author": "Beemotion",
+  "type": "module",
+  "main": "electron/principal.cjs",
+  "scripts": {
+    "teste": "node --test testes/*.test.mjs",
+    "compilar": "node scripts/compilar.mjs",
+    "local": "node scripts/empacotar-local.mjs"
+  },
+  "dependencies": {
+    "mediabunny": "1.66.8",
+    "yauzl": "3.4.0",
+    "yazl": "3.3.1",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "electron": "45.8.2",
+    "electron-builder": "26.18.0",
+    "esbuild": "0.28.2",
+    "playwright": "1.63.0"
+  }
+}

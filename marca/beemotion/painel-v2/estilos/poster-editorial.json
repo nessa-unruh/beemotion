@@ -1,0 +1,76 @@
+{
+  "id": "poster-editorial",
+  "nome": "Pôster editorial",
+  "como": "Um pôster por frase, com zoom lento e corte na voz",
+  "bom": "Marca pessoal, reflexão, moda",
+  "desenhoPadrao": "foto-pb-grao",
+  "desenhosRecomendados": [
+    "foto-pb-grao",
+    "duotone",
+    "halftone",
+    "foto-realista"
+  ],
+  "opcoes": [
+    {
+      "id": "composicao",
+      "rotulo": "Composição",
+      "efeito": "imediato",
+      "valores": [
+        "Atrás da pessoa",
+        "Em cima",
+        "Embaixo",
+        "Tela cheia"
+      ],
+      "padrao": "Atrás da pessoa",
+      "varios": false
+    },
+    {
+      "id": "zoom",
+      "rotulo": "Zoom",
+      "efeito": "imediato",
+      "valores": [
+        "Aproximar",
+        "Afastar",
+        "Alternar",
+        "Parado"
+      ],
+      "padrao": "Aproximar",
+      "varios": false
+    },
+    {
+      "id": "grao",
+      "rotulo": "Grão",
+      "efeito": "imediato",
+      "valores": [
+        "Leve",
+        "Sem",
+        "Forte"
+      ],
+      "padrao": "Leve",
+      "varios": false
+    },
+    {
+      "id": "cor-de-fundo",
+      "rotulo": "Cor de fundo",
+      "efeito": "imediato",
+      "valores": [
+        "Alternada por pôster",
+        "Uma só"
+      ],
+      "padrao": "Alternada por pôster",
+      "varios": false
+    },
+    {
+      "id": "troca",
+      "rotulo": "Troca",
+      "efeito": "imediato",
+      "valores": [
+        "Corte seco",
+        "Piscada",
+        "Deslizar"
+      ],
+      "padrao": "Corte seco",
+      "varios": false
+    }
+  ]
+}

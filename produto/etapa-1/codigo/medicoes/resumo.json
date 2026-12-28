@@ -1,0 +1,68 @@
+{
+ "ambiente": "Contêiner Linux, 4 núcleos, sem placa de vídeo (SwiftShader), Chromium 159.0.8154.112",
+ "video_principal": {
+  "rel": {
+   "quadros": 450,
+   "duracao": 15,
+   "segundos": 140.71690000000015,
+   "vezesTempoReal": 0.10659700433991925,
+   "bytes": 22391110,
+   "aac": "reserva",
+   "memoriaMB": 68.85528564453125,
+   "lufsMistura": -14.115862119823074
+  },
+  "conf": {
+   "desvioCor": [
+    0.2559735082304527,
+    0.2390502829218107,
+    2.6425321502057613
+   ],
+   "psnrMin": 31.033234199281946,
+   "psnrMedio": 33.80738771053044,
+   "atrasoSomMs": 0,
+   "video": "avc1.640c28",
+   "audio": "mp4a.40.2"
+  }
+ },
+ "video_alterado": {
+  "rel": {
+   "quadros": 180,
+   "duracao": 6,
+   "segundos": 43.163199999999954,
+   "vezesTempoReal": 0.13900730251695903,
+   "bytes": 8930883,
+   "aac": "reserva",
+   "memoriaMB": 48.065185546875,
+   "lufsMistura": -24.672120668564837
+  },
+  "conf": {
+   "desvioCor": [
+    0.5563310185185185,
+    -0.0746926440329218,
+    -1.1721264146090535
+   ],
+   "psnrMin": 29.891931006062702,
+   "psnrMedio": 32.600363662986176,
+   "atrasoSomMs": 0,
+   "video": "avc1.640c28",
+   "audio": "mp4a.40.2"
+  }
+ },
+ "sincronia_cortes_secos_ms_max": 0.4,
+ "controles": {
+  "determinismo": 0,
+  "total": 78,
+  "controles": 38,
+  "falhas": [],
+  "msMax": 430,
+  "previaVsCheia_dB": [
+   32.2,
+   33.9,
+   30.8,
+   34.2,
+   28.2,
+   34.5,
+   30.1
+  ]
+ }
+}

@@ -1,0 +1,143 @@
+[
+ {
+  "item": "pixi.js",
+  "versao": "8.24.0",
+  "uso": "desenho",
+  "licenca": "MIT",
+  "autor": "PixiJS Team",
+  "endereco": "https://www.npmjs.com/package/pixi.js",
+  "data": "2026-12-26"
+ },
+ {
+  "item": "mediabunny",
+  "versao": "1.66.8",
+  "uso": "MP4",
+  "licenca": "MPL-2.0",
+  "autor": "Vanilagy",
+  "endereco": "https://www.npmjs.com/package/mediabunny",
+  "data": "2026-12-26",
+  "observacao": "Alterações nos arquivos da biblioteca precisam ser publicadas."
+ },
+ {
+  "item": "@mediabunny/aac-encoder",
+  "versao": "1.66.8",
+  "uso": "AAC de reserva",
+  "licenca": "MPL-2.0",
+  "autor": "Vanilagy",
+  "endereco": "https://www.npmjs.com/package/@mediabunny/aac-encoder",
+  "data": "2026-12-26",
+  "observacao": "Contém FFmpeg sob LGPL 2.1+. Revisão jurídica pendente."
+ },
+ {
+  "item": "zod",
+  "versao": "4.6.7",
+  "uso": "validação da receita",
+  "licenca": "MIT",
+  "autor": "Colin McDonnell <zod@colinhacks.com>",
+  "endereco": "https://www.npmjs.com/package/zod",
+  "data": "2026-12-26"
+ },
+ {
+  "item": "@fontsource/big-shoulders-display",
+  "versao": "6.0.0",
+  "uso": "fonte",
+  "licenca": "OFL-1.1",
+  "autor": "Copyright 2019 The Big Shoulders Project Authors (https://github.com/xotypeco/big_shoulders)",
+  "endereco": "https://www.npmjs.com/package/@fontsource/big-shoulders-display",
+  "data": "2026-12-26"
+ },
+ {
+  "item": "@fontsource/newsreader",
+  "versao": "6.0.0",
+  "uso": "fonte",
+  "licenca": "OFL-1.1",
+  "autor": "Copyright 2020 The Newsreader Project Authors (http://github.com/productiontype/Newsreader)",
+  "endereco": "https://www.npmjs.com/package/@fontsource/newsreader",
+  "data": "2026-12-26"
+ },
+ {
+  "item": "@fontsource/league-gothic",
+  "versao": "6.0.0",
+  "uso": "fonte",
+  "licenca": "OFL-1.1",
+  "autor": "Copyright 2010 The League Gothic Project Authors (https://github.com/theleagueof/league-gothic)",
+  "endereco": "https://www.npmjs.com/package/@fontsource/league-gothic",
+  "data": "2026-12-26"
+ },
+ {
+  "item": "@fontsource/literata",
+  "versao": "6.0.0",
+  "uso": "fonte",
+  "licenca": "OFL-1.1",
+  "autor": "Copyright 2017 The Literata Project Authors (https://github.com/googlefonts/literata)",
+  "endereco": "https://www.npmjs.com/package/@fontsource/literata",
+  "data": "2026-12-26"
+ },
+ {
+  "item": "@fontsource/gloock",
+  "versao": "6.0.0",
+  "uso": "fonte",
+  "licenca": "OFL-1.1",
+  "autor": "Copyright 2022 The Gloock Project Authors (https://github.com/duartp/gloock)",
+  "endereco": "https://www.npmjs.com/package/@fontsource/gloock",
+  "data": "2026-12-26"
+ },
+ {
+  "item": "@fontsource/instrument-sans",
+  "versao": "6.0.0",
+  "uso": "fonte",
+  "licenca": "OFL-1.1",
+  "autor": "Copyright 2022 The Instrument Sans Project Authors (https://github.com/Instrument/instrument-sans)",
+  "endereco": "https://www.npmjs.com/package/@fontsource/instrument-sans",
+  "data": "2026-12-26"
+ },
+ {
+  "item": "imagens/relogio.png",
+  "uso": "imagem de teste",
+  "licenca": "própria",
+  "autor": "gerada por código neste projeto (ferramentas/imagens.glsl)",
+  "data": "2026-12-26"
+ },
+ {
+  "item": "imagens/rolo.png",
+  "uso": "imagem de teste",
+  "licenca": "própria",
+  "autor": "gerada por código neste projeto (ferramentas/imagens.glsl)",
+  "data": "2026-12-26"
+ },
+ {
+  "item": "imagens/trigo.png",
+  "uso": "imagem de teste",
+  "licenca": "própria",
+  "autor": "gerada por código neste projeto (ferramentas/imagens.glsl)",
+  "data": "2026-12-26"
+ },
+ {
+  "item": "imagens/forno.png",
+  "uso": "imagem de teste",
+  "licenca": "própria",
+  "autor": "gerada por código neste projeto (ferramentas/imagens.glsl)",
+  "data": "2026-12-26"
+ },
+ {
+  "item": "imagens/pao.png",
+  "uso": "imagem de teste",
+  "licenca": "própria",
+  "autor": "gerada por código neste projeto (ferramentas/imagens.glsl)",
+  "data": "2026-12-26"
+ },
+ {
+  "item": "imagens/croissant.png",
+  "uso": "imagem de teste",
+  "licenca": "própria",
+  "autor": "gerada por código neste projeto (ferramentas/imagens.glsl)",
+  "data": "2026-12-26"
+ },
+ {
+  "item": "trilha e efeitos",
+  "uso": "som",
+  "licenca": "próprio",
+  "autor": "sintetizados por código neste projeto (src/motor/som.ts)",
+  "data": "2026-12-26"
+ }
+]

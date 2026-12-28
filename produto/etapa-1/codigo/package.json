@@ -1,0 +1,30 @@
+{
+  "name": "motor",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@fontsource/big-shoulders-display": "6.0.0",
+    "@fontsource/gloock": "6.0.0",
+    "@fontsource/instrument-sans": "6.0.0",
+    "@fontsource/league-gothic": "6.0.0",
+    "@fontsource/literata": "6.0.0",
+    "@fontsource/newsreader": "6.0.0",
+    "@mediabunny/aac-encoder": "1.66.8",
+    "mediabunny": "1.66.8",
+    "pixi.js": "8.24.0",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "playwright": "1.63.0",
+    "typescript": "7.1.2",
+    "vite": "8.4.6",
+    "vite-plugin-singlefile": "2.3.4"
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "id": "retro-anos-30",
+  "nome": "Retrô anos 30",
+  "como": "Braços de borracha e corpo quicando no ritmo da música",
+  "bom": "Hamburguerias, cafés, barbearias",
+  "grupo": "Personagens",
+  "pronto": false,
+  "desenhoPadrao": "cartoon-retro",
+  "desenhosRecomendados": [
+    "cartoon-retro",
+    "gravura-antiga",
+    "traco-simples"
+  ],
+  "opcoes": [
+    {
+      "id": "cor",
+      "rotulo": "Cor",
+      "tipo": "escolha",
+      "valores": [
+        {
+          "id": "preto-e-branco",
+          "nome": "Preto e branco"
+        },
+        {
+          "id": "sepia",
+          "nome": "Sépia"
+        },
+        {
+          "id": "duas-cores",
+          "nome": "Duas cores"
+        },
+        {
+          "id": "colorido",
+          "nome": "Colorido"
+        }
+      ],
+      "padrao": "preto-e-branco",
+      "efeito": "imediato"
+    },
+    {
+      "id": "pelicula",
+      "rotulo": "Película",
+      "tipo": "escolha",
+      "valores": [
+        {
+          "id": "leve",
+          "nome": "Leve"
+        },
+        {
+          "id": "limpa",
+          "nome": "Limpa"
+        },
+        {
+          "id": "muito-gasta",
+          "nome": "Muito gasta"
+        }
+      ],
+      "padrao": "leve",
+      "efeito": "imediato"
+    },
+    {
+      "id": "movimento",
+      "rotulo": "Movimento",
+      "tipo": "escolha",
+      "valores": [
+        {
+          "id": "quicar",
+          "nome": "Quicar"
+        },
+        {
+          "id": "dancar",
+          "nome": "Dançar"
+        },
+        {
+          "id": "caminhar-no-ritmo",
+          "nome": "Caminhar no ritmo"
+        }
+      ],
+      "padrao": "quicar",
+      "efeito": "imediato"
+    },
+    {
+      "id": "mistura",
+      "rotulo": "Mistura",
+      "tipo": "escolha",
+      "valores": [
+        {
+          "id": "tudo-desenhado",
+          "nome": "Tudo desenhado"
+        },
+        {
+          "id": "desenho-com-foto-real",
+          "nome": "Desenho com foto real"
+        }
+      ],
+      "padrao": "tudo-desenhado",
+      "efeito": "novas-imagens"
+    },
+    {
+      "id": "cartelas-de-texto",
+      "rotulo": "Cartelas de texto",
+      "tipo": "escolha",
+      "valores": [
+        {
+          "id": "com",
+          "nome": "Com"
+        },
+        {
+          "id": "sem",
+          "nome": "Sem"
+        }
+      ],
+      "padrao": "com",
+      "efeito": "imediato"
+    }
+  ]
+}

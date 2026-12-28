@@ -1,0 +1,71 @@
+{
+ "versao": 1,
+ "audioOuvido": false,
+ "resumo": "Uma voz ameaça tirar uma parte do produto e o mascote defende. Cada parte aparece porque está em disputa.",
+ "gancho": "O produto já está aberto no ar, com o mascote em cima, e a pergunta entra em 1 s.",
+ "imagem": "Mascote chapado em duas cores, com contorno. Produto em foto real.",
+ "profundidade": "Raios ao fundo, produto, mascote e lascas na frente",
+ "luz": "Clara e de estúdio no produto. Sombra no chão para os dois",
+ "cor": "Uma cor forte da marca, a cor clara oposta e o tom do produto",
+ "camera": "Parada no geral. Aproxima no contato e corta para o detalhe",
+ "ritmo": "De 1 a 3 s por fala. No fim, uma palavra por cena",
+ "texto": "Uma frase curta em cima, com a palavra principal em outra cor",
+ "transicoes": [
+  "Corte seco entre fundo escuro e claro",
+  "Corte para o detalhe da matéria"
+ ],
+ "cenas": [
+  {
+   "de": 0,
+   "ate": 4,
+   "acao": "Produto aberto e mascote equilibrado em cima",
+   "camera": "Aberta",
+   "passagem": "Corte na reação",
+   "movimento": "Camadas flutuam de leve"
+  },
+  {
+   "de": 4,
+   "ate": 14.2,
+   "acao": "Ele puxa, segura e pisa em duas partes",
+   "camera": "Média, com um detalhe",
+   "passagem": "Lascas voam",
+   "movimento": "Peso cai, a parte amassa e o corpo assenta"
+  },
+  {
+   "de": 14.2,
+   "ate": 23,
+   "acao": "Ergue uma parte e abraça outra",
+   "camera": "Média e detalhe",
+   "passagem": "Derretido desce",
+   "movimento": "Braços esticam antes de levantar"
+  },
+  {
+   "de": 23,
+   "ate": 30.5,
+   "acao": "Sobe, se encosta e afunda no produto",
+   "camera": "Média",
+   "passagem": "Uma palavra por corte",
+   "movimento": "Chapéu atrasa em relação à cabeça"
+  },
+  {
+   "de": 30.5,
+   "ate": 38.5,
+   "acao": "Sobra ele, some, e o produto se monta",
+   "camera": "Aberta",
+   "passagem": "Montagem de baixo para cima",
+   "movimento": "Cada parte cai e amassa ao tocar"
+  }
+ ],
+ "aproveitar": [
+  "O mascote toca o produto em toda cena",
+  "Um detalhe muito próximo a cada duas cenas",
+  "Raios giram devagar e trocam de cor a cada parte",
+  "Chapéu e mãos atrasam de 0,03 a 0,08 s",
+  "A sombra dos dois tem a mesma direção"
+ ],
+ "naoCopiar": [
+  "Marca, logo e nome de produto",
+  "Personagem, lugar e história",
+  "Frases e piadas"
+ ]
+}

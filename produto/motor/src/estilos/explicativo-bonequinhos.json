@@ -1,0 +1,128 @@
+{
+  "id": "explicativo-bonequinhos",
+  "nome": "Explicativo com bonequinhos",
+  "como": "Bonecos simples encenam o que o narrador explica",
+  "bom": "Ensinar, saúde, direitos, treinamento",
+  "grupo": "Explicar",
+  "pronto": false,
+  "desenhoPadrao": "traco-simples",
+  "desenhosRecomendados": [
+    "traco-simples",
+    "cor-chapada",
+    "massinha",
+    "guache",
+    "lapis-de-cor",
+    "giz-de-cera"
+  ],
+  "opcoes": [
+    {
+      "id": "boneco",
+      "rotulo": "Boneco",
+      "tipo": "escolha",
+      "valores": [
+        {
+          "id": "palito",
+          "nome": "Palito"
+        },
+        {
+          "id": "cabeca-grande",
+          "nome": "Cabeça grande"
+        },
+        {
+          "id": "silhueta",
+          "nome": "Silhueta"
+        },
+        {
+          "id": "detalhado",
+          "nome": "Detalhado"
+        }
+      ],
+      "padrao": "palito",
+      "efeito": "imediato"
+    },
+    {
+      "id": "cenario",
+      "rotulo": "Cenário",
+      "tipo": "escolha",
+      "valores": [
+        {
+          "id": "simples",
+          "nome": "Simples"
+        },
+        {
+          "id": "branco",
+          "nome": "Branco"
+        },
+        {
+          "id": "completo",
+          "nome": "Completo"
+        }
+      ],
+      "padrao": "simples",
+      "efeito": "imediato"
+    },
+    {
+      "id": "o-desenho-aparece",
+      "rotulo": "O desenho aparece",
+      "tipo": "escolha",
+      "valores": [
+        {
+          "id": "sendo-tracado",
+          "nome": "Sendo traçado"
+        },
+        {
+          "id": "pronto",
+          "nome": "Pronto"
+        },
+        {
+          "id": "peca-por-peca",
+          "nome": "Peça por peça"
+        }
+      ],
+      "padrao": "sendo-tracado",
+      "efeito": "imediato"
+    },
+    {
+      "id": "apoios",
+      "rotulo": "Apoios",
+      "tipo": "escolha",
+      "valores": [
+        {
+          "id": "palavras-chave",
+          "nome": "Palavras-chave"
+        },
+        {
+          "id": "icones",
+          "nome": "Ícones"
+        },
+        {
+          "id": "setas",
+          "nome": "Setas"
+        },
+        {
+          "id": "numeros",
+          "nome": "Números"
+        }
+      ],
+      "padrao": "palavras-chave",
+      "efeito": "imediato"
+    },
+    {
+      "id": "quem-fala",
+      "rotulo": "Quem fala",
+      "tipo": "escolha",
+      "valores": [
+        {
+          "id": "so-narrador",
+          "nome": "Só narrador"
+        },
+        {
+          "id": "narrador-e-personagens",
+          "nome": "Narrador e personagens"
+        }
+      ],
+      "padrao": "so-narrador",
+      "efeito": "novo-roteiro"
+    }
+  ]
+}

@@ -1,0 +1,170 @@
+[
+  {
+    "id": "foto-realista",
+    "nome": "Realista colorida",
+    "grupo": "Foto",
+    "motor": false
+  },
+  {
+    "id": "foto-cinematografica",
+    "nome": "Cinematográfica",
+    "grupo": "Foto",
+    "motor": false
+  },
+  {
+    "id": "foto-pb-grao",
+    "nome": "Preto e branco com grão",
+    "grupo": "Foto",
+    "motor": true
+  },
+  {
+    "id": "duotone",
+    "nome": "Duotone",
+    "grupo": "Foto",
+    "motor": true
+  },
+  {
+    "id": "recorte-editorial",
+    "nome": "Recorte editorial",
+    "grupo": "Impressão e recorte",
+    "motor": false
+  },
+  {
+    "id": "halftone",
+    "nome": "Halftone",
+    "grupo": "Impressão e recorte",
+    "motor": true
+  },
+  {
+    "id": "colagem-recortada",
+    "nome": "Colagem recortada",
+    "grupo": "Impressão e recorte",
+    "motor": false
+  },
+  {
+    "id": "papel-camadas",
+    "nome": "Papel em camadas",
+    "grupo": "Impressão e recorte",
+    "motor": false
+  },
+  {
+    "id": "risografia",
+    "nome": "Risografia",
+    "grupo": "Impressão e recorte",
+    "motor": false
+  },
+  {
+    "id": "gravura-antiga",
+    "nome": "Gravura antiga",
+    "grupo": "Impressão e recorte",
+    "motor": false
+  },
+  {
+    "id": "cartoon",
+    "nome": "Cartoon",
+    "grupo": "Personagem e ilustração",
+    "motor": false
+  },
+  {
+    "id": "cartoon-retro",
+    "nome": "Cartoon retrô",
+    "grupo": "Personagem e ilustração",
+    "motor": false
+  },
+  {
+    "id": "quadrinhos",
+    "nome": "Quadrinhos",
+    "grupo": "Personagem e ilustração",
+    "motor": false
+  },
+  {
+    "id": "anime",
+    "nome": "Anime",
+    "grupo": "Personagem e ilustração",
+    "motor": false
+  },
+  {
+    "id": "infantil",
+    "nome": "Infantil",
+    "grupo": "Personagem e ilustração",
+    "motor": false
+  },
+  {
+    "id": "cor-chapada",
+    "nome": "Cor chapada",
+    "grupo": "Personagem e ilustração",
+    "motor": false
+  },
+  {
+    "id": "traco-simples",
+    "nome": "Traço simples",
+    "grupo": "Feito à mão",
+    "motor": false
+  },
+  {
+    "id": "rabisco",
+    "nome": "Rabisco",
+    "grupo": "Feito à mão",
+    "motor": false
+  },
+  {
+    "id": "lapis-de-cor",
+    "nome": "Lápis de cor",
+    "grupo": "Feito à mão",
+    "motor": false
+  },
+  {
+    "id": "giz-de-cera",
+    "nome": "Giz de cera",
+    "grupo": "Feito à mão",
+    "motor": false
+  },
+  {
+    "id": "carvao",
+    "nome": "Carvão",
+    "grupo": "Feito à mão",
+    "motor": false
+  },
+  {
+    "id": "guache",
+    "nome": "Guache",
+    "grupo": "Pintura",
+    "motor": false
+  },
+  {
+    "id": "aquarela",
+    "nome": "Aquarela",
+    "grupo": "Pintura",
+    "motor": false
+  },
+  {
+    "id": "tinta-oleo",
+    "nome": "Tinta a óleo",
+    "grupo": "Pintura",
+    "motor": false
+  },
+  {
+    "id": "massinha",
+    "nome": "Massinha",
+    "grupo": "3D",
+    "motor": false
+  },
+  {
+    "id": "3d-fofo",
+    "nome": "3D fofo",
+    "grupo": "3D",
+    "motor": false
+  },
+  {
+    "id": "feltro",
+    "nome": "Feltro ou pelúcia",
+    "grupo": "3D",
+    "motor": false
+  },
+  {
+    "id": "texto-formas",
+    "nome": "Texto e formas",
+    "grupo": "Sem imagem",
+    "motor": true
+  }
+]

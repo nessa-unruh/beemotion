@@ -1,0 +1,8 @@
+{"pedido":{"titulo":"A padaria das quatro","id":"2026-12-26-padaria","tema":"Padaria de bairro que abre às quatro da manhã","estilo":"poster-editorial","desenho":"foto-grao","paleta":{"papel":"#F2E6CF","tinta":"#17120E","destaque":"#E8481C"},"fontes":"big-shoulders+newsreader","duracaoMedia":15,"marca":{"arroba":"@padariadasquatro"}},
+"roteiro":{"titulo":"A padaria das quatro","cenas":[
+{"id":"relogio","fala":"São quatro da manhã. A cidade dorme.","linha":"São quatro. A cidade","destaque":"dorme.","etiqueta":"4h da manhã","imagem":"Despertador"},
+{"id":"rolo","fala":"O padeiro, não.","linha":"O padeiro,","destaque":"não.","imagem":"Rolo de massa"},
+{"id":"trigo","fala":"Basta farinha, água e tempo.","linha":"Basta","destaque":"farinha, água e tempo.","imagem":"Trigo"},
+{"id":"forno","fala":"O forno já ruge.","linha":"O forno já","destaque":"ruge.","imagem":"Forno"},
+{"id":"pao","fala":"E o pão sai quente.","linha":"E o pão sai","destaque":"quente.","imagem":"Pão"},
+{"id":"croissant","fala":"A padaria das quatro.","linha":"A padaria","destaque":"das quatro","imagem":"Croissant"}]}}

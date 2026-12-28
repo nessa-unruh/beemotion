@@ -1,0 +1,86 @@
+{ "conferidoEm": "2026-12-26", "fonte": "campo license do package.json de cada pacote instalado", "itens": [
+  {
+    "pacote": "@fontsource/big-shoulders-display",
+    "versao": "6.0.0",
+    "licenca": "OFL-1.1",
+    "endereco": "https://www.npmjs.com/package/@fontsource/big-shoulders-display"
+  },
+  {
+    "pacote": "@fontsource/gloock",
+    "versao": "6.0.0",
+    "licenca": "OFL-1.1",
+    "endereco": "https://www.npmjs.com/package/@fontsource/gloock"
+  },
+  {
+    "pacote": "@fontsource/instrument-sans",
+    "versao": "6.0.0",
+    "licenca": "OFL-1.1",
+    "endereco": "https://www.npmjs.com/package/@fontsource/instrument-sans"
+  },
+  {
+    "pacote": "@fontsource/league-gothic",
+    "versao": "6.0.0",
+    "licenca": "OFL-1.1",
+    "endereco": "https://www.npmjs.com/package/@fontsource/league-gothic"
+  },
+  {
+    "pacote": "@fontsource/literata",
+    "versao": "6.0.0",
+    "licenca": "OFL-1.1",
+    "endereco": "https://www.npmjs.com/package/@fontsource/literata"
+  },
+  {
+    "pacote": "@fontsource/newsreader",
+    "versao": "6.0.0",
+    "licenca": "OFL-1.1",
+    "endereco": "https://www.npmjs.com/package/@fontsource/newsreader"
+  },
+  {
+    "pacote": "@mediabunny/aac-encoder",
+    "versao": "1.66.8",
+    "licenca": "MPL-2.0",
+    "endereco": "https://www.npmjs.com/package/@mediabunny/aac-encoder"
+  },
+  {
+    "pacote": "lucide-react",
+    "versao": "1.96.0",
+    "licenca": "ISC",
+    "endereco": "https://www.npmjs.com/package/lucide-react"
+  },
+  {
+    "pacote": "mediabunny",
+    "versao": "1.66.8",
+    "licenca": "MPL-2.0",
+    "endereco": "https://www.npmjs.com/package/mediabunny"
+  },
+  {
+    "pacote": "pixi.js",
+    "versao": "8.24.0",
+    "licenca": "MIT",
+    "endereco": "https://www.npmjs.com/package/pixi.js"
+  },
+  {
+    "pacote": "react",
+    "versao": "19.3.1",
+    "licenca": "MIT",
+    "endereco": "https://www.npmjs.com/package/react"
+  },
+  {
+    "pacote": "react-dom",
+    "versao": "19.3.1",
+    "licenca": "MIT",
+    "endereco": "https://www.npmjs.com/package/react-dom"
+  },
+  {
+    "pacote": "zod",
+    "versao": "4.6.7",
+    "licenca": "MIT",
+    "endereco": "https://www.npmjs.com/package/zod"
+  },
+  {
+    "pacote": "zustand",
+    "versao": "5.1.1",
+    "licenca": "MIT",
+    "endereco": "https://www.npmjs.com/package/zustand"
+  }
+] }

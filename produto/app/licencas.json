@@ -1,0 +1,110 @@
+[
+  {
+    "item": "electron",
+    "versao": "45.8.2",
+    "licenca": "MIT",
+    "autor": "Electron Community",
+    "endereco": "",
+    "uso": "Janela do aplicativo; inclui Chromium e FFmpeg (LGPL) como biblioteca separada, ffmpeg.dll",
+    "data": "2026-12-26"
+  },
+  {
+    "item": "mediabunny",
+    "versao": "1.66.8",
+    "licenca": "MPL-2.0",
+    "autor": "Vanilagy",
+    "endereco": "https://mediabunny.dev/",
+    "uso": "Duração dos áudios; leitura das referências",
+    "data": "2026-12-26"
+  },
+  {
+    "item": "zod",
+    "versao": "4.6.7",
+    "licenca": "MIT",
+    "autor": "Colin McDonnell <zod@colinhacks.com>",
+    "endereco": "https://zod.dev",
+    "uso": "Conferência dos arquivos",
+    "data": "2026-12-26"
+  },
+  {
+    "item": "electron-builder",
+    "versao": "26.18.0",
+    "licenca": "MIT",
+    "autor": "Vladimir Krivosheev",
+    "endereco": "https://github.com/electron-userland/electron-builder",
+    "uso": "Só na compilação",
+    "data": "2026-12-26"
+  },
+  {
+    "item": "esbuild",
+    "versao": "0.28.2",
+    "licenca": "MIT",
+    "autor": "",
+    "endereco": "git+https://github.com/evanw/esbuild.git",
+    "uso": "Só na compilação",
+    "data": "2026-12-26"
+  },
+  {
+    "item": "playwright",
+    "versao": "1.63.0",
+    "licenca": "Apache-2.0",
+    "autor": "Microsoft Corporation",
+    "endereco": "https://playwright.dev",
+    "uso": "Só nos testes",
+    "data": "2026-12-26"
+  },
+  {
+    "item": "Node.js",
+    "versao": "26.15.1",
+    "licenca": "MIT e outras, em sistema/node/LICENSE",
+    "autor": "OpenJS Foundation",
+    "endereco": "https://nodejs.org",
+    "uso": "Pacote local",
+    "data": "2026-12-26"
+  },
+  {
+    "item": "Outfit",
+    "versao": "6.0.0",
+    "licenca": "OFL-1.1",
+    "autor": "The Outfit Project Authors",
+    "endereco": "https://fonts.google.com/specimen/Outfit",
+    "uso": "Tela de login",
+    "data": "2026-12-26"
+  },
+  {
+    "item": "yazl",
+    "versao": "3.3.1",
+    "licenca": "MIT",
+    "autor": "Josh Wolfe",
+    "endereco": "https://github.com/thejoshwolfe/yazl",
+    "uso": "Exportar projeto em zip",
+    "data": "2026-12-26"
+  },
+  {
+    "item": "yauzl",
+    "versao": "3.4.0",
+    "licenca": "MIT",
+    "autor": "Josh Wolfe",
+    "endereco": "https://github.com/thejoshwolfe/yauzl",
+    "uso": "Importar projeto em zip",
+    "data": "2026-12-26"
+  },
+  {
+    "item": "buffer-crc32",
+    "versao": "1.0.0",
+    "licenca": "MIT",
+    "autor": "Brian J. Brennan",
+    "endereco": "https://github.com/brianloveswords/buffer-crc32",
+    "uso": "Usado por yazl",
+    "data": "2026-12-26"
+  },
+  {
+    "item": "pend",
+    "versao": "1.2.0",
+    "licenca": "MIT",
+    "autor": "Andrew Kelley",
+    "endereco": "https://github.com/andrewrk/node-pend",
+    "uso": "Usado por yauzl",
+    "data": "2026-12-26"
+  }
+]

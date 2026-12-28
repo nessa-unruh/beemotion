@@ -1,0 +1,152 @@
+{
+ "versao": 3,
+ "motor": "cenas",
+ "titulo": "Teste de movimento",
+ "semente": 53455,
+ "formato": {
+  "tipo": "9:16",
+  "largura": 1080,
+  "altura": 1920,
+  "fps": 30
+ },
+ "cores": {
+  "papel": "#fff4dc",
+  "tinta": "#24133a",
+  "destaque": "#e8481c",
+  "amarelo": "#ffd23f"
+ },
+ "fontes": "bagel-fat-one+familjen-grotesk",
+ "fontesProprias": {
+  "titulo": null,
+  "texto": null
+ },
+ "audio": {
+  "musica": "suingue",
+  "arquivo": null,
+  "arquivoInicio": 0,
+  "bpm": 112,
+  "trilha": 0.5,
+  "efeitos": 0.8,
+  "voz": 1
+ },
+ "cenas": [
+  {
+   "id": "c1",
+   "nome": "Teste de movimento",
+   "duracao": 8.4,
+   "fala": "",
+   "quem": "narrador",
+   "voz": null,
+   "trilha": 0.6,
+   "textos": [],
+   "sons": [
+    {
+     "id": "p0",
+     "tipo": "toque",
+     "nome": "Passo",
+     "em": 1.35,
+     "volume": 0.4
+    },
+    {
+     "id": "p1",
+     "tipo": "toque",
+     "nome": "Passo",
+     "em": 1.81,
+     "volume": 0.4
+    },
+    {
+     "id": "p2",
+     "tipo": "toque",
+     "nome": "Passo",
+     "em": 2.27,
+     "volume": 0.4
+    },
+    {
+     "id": "p3",
+     "tipo": "toque",
+     "nome": "Passo",
+     "em": 2.73,
+     "volume": 0.4
+    },
+    {
+     "id": "p4",
+     "tipo": "toque",
+     "nome": "Passo",
+     "em": 3.05,
+     "volume": 0.4
+    },
+    {
+     "id": "p5",
+     "tipo": "toque",
+     "nome": "Passo",
+     "em": 4.56,
+     "volume": 0.4
+    },
+    {
+     "id": "p6",
+     "tipo": "toque",
+     "nome": "Passo",
+     "em": 4.8,
+     "volume": 0.4
+    },
+    {
+     "id": "p7",
+     "tipo": "toque",
+     "nome": "Passo",
+     "em": 5.04,
+     "volume": 0.4
+    },
+    {
+     "id": "p8",
+     "tipo": "toque",
+     "nome": "Passo",
+     "em": 5.28,
+     "volume": 0.4
+    },
+    {
+     "id": "p9",
+     "tipo": "toque",
+     "nome": "Passo",
+     "em": 5.52,
+     "volume": 0.4
+    },
+    {
+     "id": "susto",
+     "tipo": "estalo",
+     "nome": "Susto",
+     "em": 3.97,
+     "volume": 0.7
+    },
+    {
+     "id": "cai",
+     "tipo": "impacto",
+     "nome": "Cai",
+     "em": 4.2,
+     "volume": 0.3
+    },
+    {
+     "id": "freia",
+     "tipo": "vento",
+     "nome": "Freia",
+     "em": 5.76,
+     "volume": 0.6
+    },
+    {
+     "id": "pega",
+     "tipo": "toque",
+     "nome": "Pega",
+     "em": 7.0,
+     "volume": 0.5
+    },
+    {
+     "id": "abre",
+     "tipo": "impacto",
+     "nome": "Abre o guarda-chuva",
+     "em": 7.48,
+     "volume": 0.6
+    }
+   ],
+   "desfoque": []
+  }
+ ]
+}

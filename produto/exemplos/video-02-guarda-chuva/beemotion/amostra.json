@@ -1,0 +1,40 @@
+{
+ "versao": 1,
+ "tentativas": [
+  {
+   "caminho": "codigo",
+   "trechos": [
+    {
+     "de": 0.3,
+     "ate": 1.7
+    }
+   ],
+   "itens": {
+    "articulacao": {
+     "situacao": "reprovou",
+     "visto": "0,5 a 0,7 s: o cotovelo salta de fora do corpo para cima do peito. Os braços cruzam a barriga"
+    },
+    "passo": {
+     "situacao": "reprovou",
+     "visto": "0,3 a 1,7 s: tronco de frente com pernas de lado, pernas se cruzam e o joelho abre para fora"
+    },
+    "contato": {
+     "situacao": "passou",
+     "visto": "A sola fica na altura da sombra nos quadros de 0,7 a 1,7 s"
+    },
+    "silhueta": {
+     "situacao": "reprovou",
+     "visto": "0,5 a 1,1 s: braço branco sobre camisa branca, a pose não se lê"
+    },
+    "rosto": {
+     "situacao": "passou",
+     "visto": "O rosto fica igual e inteiro de 0,3 a 1,7 s, com pupila e boca no lugar"
+    },
+    "acabamento": {
+     "situacao": "reprovou",
+     "visto": "0,5 s: braço de lá desenhado por cima do tronco, camada na ordem errada"
+    }
+   }
+  }
+ ]
+}

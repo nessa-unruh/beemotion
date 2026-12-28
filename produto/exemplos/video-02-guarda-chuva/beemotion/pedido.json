@@ -1,0 +1,39 @@
+{
+  "versao": 1,
+  "titulo": "Só chove quando eu esqueço o guarda-chuva",
+  "tema": "Só chove quando eu esqueço o guarda-chuva",
+  "objetivo": "contar",
+  "estilo": "cartoon-articulado",
+  "desenho": "cartoon",
+  "opcoes": {
+    "exagero": "muito",
+    "personagens": "1",
+    "cenario": "simples",
+    "expressoes": "caricatas",
+    "efeitos": "linhas-de-velocidade"
+  },
+  "opcoesDesenho": {},
+  "paleta": {
+    "papel": "#F2E6CF",
+    "tinta": "#17120E",
+    "destaque": "#E8481C"
+  },
+  "fontes": "bagel-fat-one+familjen-grotesk",
+  "formato": "9:16",
+  "duracaoMedia": 30,
+  "imagens": "automatico",
+  "voz": {
+    "modo": "sem",
+    "quem": [
+      {
+        "id": "narrador",
+        "nome": "Narrador"
+      }
+    ]
+  },
+  "marca": {
+    "chamada": "Marque quem sempre esquece"
+  },
+  "criadoEm": "2026-12-27T07:28:31.535Z",
+  "id": "2026-12-27-so-chove-quando-eu-esqueco-o-guarda-chuv"
+}

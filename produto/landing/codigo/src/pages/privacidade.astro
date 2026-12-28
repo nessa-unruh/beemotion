@@ -1,0 +1,17 @@
+---
+import Base from '../componentes/Base.astro'; import { config, falta } from '../config';
+const quem = config.responsavel ?? falta('Responsável e CPF ou CNPJ'), contato = config.contato ?? falta('E-mail de contato');
+---
+<Base aba="Privacidade | Beemotion" descricao="Como o Beemotion usa os dados da lista de espera." caminho="privacidade">
+  <article class="faixa texto">
+    <h1>Privacidade</h1>
+    <p>Esta página trata só da lista de espera do Beemotion. {falta('Revisão de advogado antes de publicar')}</p>
+    <h2>Quem é o responsável</h2><p>{quem}. Contato: {contato}.</p>
+    <h2>O que coletamos</h2><p>Seu e-mail, a resposta sobre pagar ou não o Claude, o tipo de computador que você usa, o idioma da página e a data em que você aceitou receber e-mails. Seu endereço IP não é gravado: guardamos só um código gerado a partir dele, por até 2 dias, para limitar tentativas repetidas.</p>
+    <h2>Para que usamos</h2><p>Para avisar sobre o lançamento e para entender quem se interessa pelo produto. A base legal é o seu consentimento, conforme a Lei Geral de Proteção de Dados.</p>
+    <h2>Com quem compartilhamos</h2><p>Com os fornecedores que hospedam o banco de dados e enviam os e-mails: {falta('Nome dos fornecedores e país')}.</p>
+    <h2>Por quanto tempo</h2><p>Até você sair da lista ou até {falta('prazo máximo')}.</p>
+    <h2>Seus direitos</h2><p>Você pode pedir acesso, correção ou exclusão dos dados e retirar o consentimento quando quiser. Escreva para {contato} ou use o link de saída em qualquer e-mail nosso.</p>
+    <h2>Esta página</h2><p>O site não usa cookies nem ferramenta de medição. </p>
+  </article>
+</Base>

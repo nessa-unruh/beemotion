@@ -1,0 +1,79 @@
+{
+ "versao": 1,
+ "audioOuvido": false,
+ "resumo": "Um caso real contado com fotos da época, que viram lugares por onde a câmera passa.",
+ "gancho": "A fumaça se abre em 1 s e mostra a porta. Lugar e ano entram na primeira palavra.",
+ "imagem": "Fotos e jornal de época, recortados em planos",
+ "profundidade": "Parede ao fundo, molduras à frente, objeto, texto, poeira e fumaça",
+ "luz": "Uma lâmpada que acende falhando. O resto é sombra",
+ "cor": "Marrom de museu, branco quente e um vermelho",
+ "camera": "Mergulha para dentro da foto na saída e assenta na entrada",
+ "ritmo": "Seis cenas em 12 s, de 1,5 a 2,3 s",
+ "texto": "Serifa itálica branca para ligar, vermelha e enorme para a palavra-chave, máquina de escrever para a prova",
+ "transicoes": [
+  "Mergulho na porta ou no vão",
+  "A luz acende",
+  "O papel chega girado e assenta"
+ ],
+ "cenas": [
+  {
+   "de": 0,
+   "ate": 2.34,
+   "acao": "A fumaça abre, a data entra e a câmera mergulha",
+   "camera": "Avança e mergulha",
+   "passagem": "Escurece",
+   "movimento": "Fumaça sobe e se desfaz"
+  },
+  {
+   "de": 2.34,
+   "ate": 4.6,
+   "acao": "O quadro sai dos ganchos e sobra o contorno",
+   "camera": "Avança devagar",
+   "passagem": "Aproxima forte",
+   "movimento": "Recua, gira e voa em 0,5 s. Contorno em 0,55 s"
+  },
+  {
+   "de": 4.6,
+   "ate": 6.73,
+   "acao": "Fotos sobre a mesa e a pessoa recortada entra pela direita",
+   "camera": "Chega girada e assenta",
+   "passagem": "Aproxima",
+   "movimento": "Fotos caem uma a uma e a etiqueta abre com o nome"
+  },
+  {
+   "de": 6.73,
+   "ate": 8.37,
+   "acao": "O objeto viaja sobre o mapa",
+   "camera": "Acompanha a linha",
+   "passagem": "Aproxima",
+   "movimento": "A linha vermelha se desenha e ele balança"
+  },
+  {
+   "de": 8.37,
+   "ate": 10.54,
+   "acao": "Jornal, rosto circulado e detalhe em destaque",
+   "camera": "Passeia de um ponto a outro",
+   "passagem": "Aproxima",
+   "movimento": "Círculo à mão em 0,45 s"
+  },
+  {
+   "de": 10.54,
+   "ate": 12,
+   "acao": "O objeto volta e a luz fecha nele",
+   "camera": "Assenta",
+   "passagem": "Fim",
+   "movimento": "Balança e para. A sombra fecha"
+  }
+ ],
+ "aproveitar": [
+  "O que a frase diz acontece com o objeto",
+  "O mesmo lugar volta no fim com o caso resolvido",
+  "A foto original aparece com data e origem na tela",
+  "Uma palavra vermelha por cena",
+  "O detalhe sai do jornal e fica nítido enquanto o resto escurece"
+ ],
+ "naoCopiar": [
+  "O caso, as pessoas e as fotos do exemplo",
+  "Foto sem origem e licença conferidas"
+ ]
+}

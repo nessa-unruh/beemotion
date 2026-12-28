@@ -1,0 +1,162 @@
+[
+  {
+    "nome": "@electric-sql/pglite",
+    "versao": "0.6.4",
+    "licenca": "Apache-2.0",
+    "endereco": "https://www.npmjs.com/package/@electric-sql/pglite",
+    "uso": "desenvolvimento",
+    "data": "2026-12-26"
+  },
+  {
+    "nome": "@electric-sql/pglite-age",
+    "versao": "0.1.4",
+    "licenca": "Apache-2.0",
+    "endereco": "https://www.npmjs.com/package/@electric-sql/pglite-age",
+    "uso": "desenvolvimento",
+    "data": "2026-12-26"
+  },
+  {
+    "nome": "@electric-sql/pglite-pg_hashids",
+    "versao": "0.1.4",
+    "licenca": "Apache-2.0",
+    "endereco": "https://www.npmjs.com/package/@electric-sql/pglite-pg_hashids",
+    "uso": "desenvolvimento",
+    "data": "2026-12-26"
+  },
+  {
+    "nome": "@electric-sql/pglite-pg_ivm",
+    "versao": "0.1.4",
+    "licenca": "Apache-2.0",
+    "endereco": "https://www.npmjs.com/package/@electric-sql/pglite-pg_ivm",
+    "uso": "desenvolvimento",
+    "data": "2026-12-26"
+  },
+  {
+    "nome": "@electric-sql/pglite-pg_textsearch",
+    "versao": "0.1.4",
+    "licenca": "Apache-2.0",
+    "endereco": "https://www.npmjs.com/package/@electric-sql/pglite-pg_textsearch",
+    "uso": "desenvolvimento",
+    "data": "2026-12-26"
+  },
+  {
+    "nome": "@electric-sql/pglite-pg_uuidv7",
+    "versao": "0.1.4",
+    "licenca": "Apache-2.0",
+    "endereco": "https://www.npmjs.com/package/@electric-sql/pglite-pg_uuidv7",
+    "uso": "desenvolvimento",
+    "data": "2026-12-26"
+  },
+  {
+    "nome": "@electric-sql/pglite-pgtap",
+    "versao": "0.1.4",
+    "licenca": "Apache-2.0",
+    "endereco": "https://www.npmjs.com/package/@electric-sql/pglite-pgtap",
+    "uso": "desenvolvimento",
+    "data": "2026-12-26"
+  },
+  {
+    "nome": "@electric-sql/pglite-pgvector",
+    "versao": "0.2.0",
+    "licenca": "Apache-2.0",
+    "endereco": "https://www.npmjs.com/package/@electric-sql/pglite-pgvector",
+    "uso": "desenvolvimento",
+    "data": "2026-12-26"
+  },
+  {
+    "nome": "@electric-sql/pglite-socket",
+    "versao": "0.3.5",
+    "licenca": "Apache-2.0",
+    "endereco": "https://www.npmjs.com/package/@electric-sql/pglite-socket",
+    "uso": "desenvolvimento",
+    "data": "2026-12-26"
+  },
+  {
+    "nome": "@hono/node-server",
+    "versao": "2.2.0",
+    "licenca": "MIT",
+    "endereco": "https://www.npmjs.com/package/@hono/node-server",
+    "uso": "desenvolvimento",
+    "data": "2026-12-26"
+  },
+  {
+    "nome": "@types/node",
+    "versao": "22.20.8",
+    "licenca": "MIT",
+    "endereco": "https://www.npmjs.com/package/@types/node",
+    "uso": "servidor",
+    "data": "2026-12-26"
+  },
+  {
+    "nome": "@typescript/typescript-linux-x64",
+    "versao": "7.1.2",
+    "licenca": "Apache-2.0",
+    "endereco": "https://www.npmjs.com/package/@typescript/typescript-linux-x64",
+    "uso": "desenvolvimento",
+    "data": "2026-12-26"
+  },
+  {
+    "nome": "hono",
+    "versao": "5.0.4",
+    "licenca": "MIT",
+    "endereco": "https://www.npmjs.com/package/hono",
+    "uso": "servidor",
+    "data": "2026-12-26"
+  },
+  {
+    "nome": "jose",
+    "versao": "6.3.1",
+    "licenca": "MIT",
+    "endereco": "https://www.npmjs.com/package/jose",
+    "uso": "servidor",
+    "data": "2026-12-26"
+  },
+  {
+    "nome": "postgres",
+    "versao": "4.3.0",
+    "licenca": "Unlicense",
+    "endereco": "https://www.npmjs.com/package/postgres",
+    "uso": "servidor",
+    "data": "2026-12-26"
+  },
+  {
+    "nome": "stripe",
+    "versao": "23.4.0",
+    "licenca": "MIT",
+    "endereco": "https://www.npmjs.com/package/stripe",
+    "uso": "servidor",
+    "data": "2026-12-26"
+  },
+  {
+    "nome": "typescript",
+    "versao": "7.1.2",
+    "licenca": "Apache-2.0",
+    "endereco": "https://www.npmjs.com/package/typescript",
+    "uso": "desenvolvimento",
+    "data": "2026-12-26"
+  },
+  {
+    "nome": "undici-types",
+    "versao": "6.21.0",
+    "licenca": "MIT",
+    "endereco": "https://www.npmjs.com/package/undici-types",
+    "uso": "servidor",
+    "data": "2026-12-26"
+  },
+  {
+    "nome": "zod",
+    "versao": "4.6.7",
+    "licenca": "MIT",
+    "endereco": "https://www.npmjs.com/package/zod",
+    "uso": "servidor",
+    "data": "2026-12-26"
+  },
+  {
+    "nome": "Outfit",
+    "versao": "variável",
+    "licenca": "OFL-1.1",
+    "endereco": "https://fonts.google.com/specimen/Outfit",
+    "uso": "site",
+    "data": "2026-12-26"
+  }
+]

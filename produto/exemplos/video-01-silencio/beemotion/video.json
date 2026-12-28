@@ -1,0 +1,352 @@
+{
+ "versao": 3,
+ "motor": "cenas",
+ "titulo": "Silêncio",
+ "semente": 7,
+ "cores": {
+  "papel": "#fff1d8",
+  "tinta": "#2a1710",
+  "destaque": "#ffbe2e",
+  "vermelho": "#e8432b"
+ },
+ "fontes": "bricolage-grotesque+dm-mono",
+ "fontesProprias": {
+  "titulo": "fontes/titulo.woff2",
+  "texto": null
+ },
+ "audio": {
+  "musica": "sem",
+  "arquivo": "audio/trilha.wav",
+  "trilha": 1,
+  "efeitos": 0.8,
+  "voz": 1
+ },
+ "cenas": [
+  {
+   "id": "gancho",
+   "nome": "Quase dorme e a broca atravessa a parede",
+   "duracao": 2.12,
+   "textos": [
+    {
+     "id": "gancho-1",
+     "texto": "O seu Nestor",
+     "em": 0,
+     "ate": null
+    },
+    {
+     "id": "gancho-2",
+     "texto": "só queria dormir.",
+     "em": 0.12,
+     "ate": null
+    }
+   ],
+   "desfoque": [
+    [
+     1.32,
+     1.75,
+     7
+    ]
+   ],
+   "trilha": 1
+  },
+  {
+   "id": "susto",
+   "nome": "Close do susto",
+   "duracao": 0.88,
+   "textos": [],
+   "desfoque": [
+    [
+     0,
+     0.16,
+     6
+    ]
+   ],
+   "trilha": 1
+  },
+  {
+   "id": "barulhos",
+   "nome": "Furadeira, trombone e cachorro",
+   "duracao": 3.75,
+   "textos": [
+    {
+     "id": "barulho-1",
+     "texto": "A furadeira.",
+     "em": 0.1,
+     "ate": 1.24
+    },
+    {
+     "id": "barulho-2",
+     "texto": "O trombone.",
+     "em": 1.36,
+     "ate": 2.44
+    },
+    {
+     "id": "barulho-3",
+     "texto": "O cachorro!",
+     "em": 2.54,
+     "ate": null
+    }
+   ],
+   "desfoque": [
+    [
+     0,
+     0.25,
+     7
+    ],
+    [
+     1.2,
+     1.5,
+     7
+    ],
+    [
+     2.4,
+     2.75,
+     6
+    ]
+   ],
+   "trilha": 1
+  },
+  {
+   "id": "grito",
+   "nome": "Ele grita",
+   "duracao": 1.05,
+   "textos": [
+    {
+     "id": "grito-1",
+     "texto": "SILÊNCIO!",
+     "em": 0.04,
+     "ate": null
+    }
+   ],
+   "desfoque": [
+    [
+     0,
+     0.2,
+     7
+    ]
+   ],
+   "trilha": 1
+  },
+  {
+   "id": "caixa",
+   "nome": "A caixa cai no colo e abre",
+   "duracao": 3.15,
+   "textos": [
+    {
+     "id": "caixa-1",
+     "texto": "Até que chegou",
+     "em": 0.86,
+     "ate": 1.95
+    },
+    {
+     "id": "caixa-2",
+     "texto": "uma caixa.",
+     "em": 1.16,
+     "ate": 1.95
+    }
+   ],
+   "desfoque": [
+    [
+     0,
+     0.12,
+     5
+    ],
+    [
+     0.5,
+     0.62,
+     14
+    ],
+    [
+     0.62,
+     0.8,
+     20
+    ],
+    [
+     0.8,
+     0.95,
+     7
+    ],
+    [
+     2.7,
+     3.1,
+     5
+    ]
+   ],
+   "trilha": 1
+  },
+  {
+   "id": "produto",
+   "nome": "O fone se abre em partes",
+   "duracao": 6.25,
+   "textos": [
+    {
+     "id": "parte-1",
+     "texto": "Almofada macia",
+     "em": 1.66,
+     "ate": 2.42
+    },
+    {
+     "id": "parte-2",
+     "texto": "Alto-falante",
+     "em": 2.42,
+     "ate": 3.42
+    },
+    {
+     "id": "parte-3",
+     "texto": "Placa com microfone",
+     "em": 3.42,
+     "ate": 4.52
+    },
+    {
+     "id": "parte-4",
+     "texto": "Concha externa",
+     "em": 4.52,
+     "ate": 5.42
+    }
+   ],
+   "desfoque": [
+    [
+     0,
+     0.2,
+     4
+    ],
+    [
+     1.02,
+     1.6,
+     7
+    ],
+    [
+     2.28,
+     2.6,
+     8
+    ],
+    [
+     3.28,
+     3.6,
+     8
+    ],
+    [
+     4.38,
+     4.7,
+     8
+    ],
+    [
+     5.35,
+     5.85,
+     8
+    ]
+   ],
+   "trilha": 1
+  },
+  {
+   "id": "coloca",
+   "nome": "Ele põe o fone",
+   "duracao": 2.3,
+   "textos": [
+    {
+     "id": "coloca-1",
+     "texto": "E o mundo…",
+     "em": 1.22,
+     "ate": null
+    }
+   ],
+   "desfoque": [
+    [
+     0,
+     0.3,
+     6
+    ],
+    [
+     0.85,
+     1.05,
+     5
+    ]
+   ],
+   "trilha": 1
+  },
+  {
+   "id": "paz",
+   "nome": "Close da paz",
+   "duracao": 1.35,
+   "textos": [
+    {
+     "id": "paz-1",
+     "texto": "calou.",
+     "em": 0.18,
+     "ate": null
+    }
+   ],
+   "desfoque": [],
+   "trilha": 1
+  },
+  {
+   "id": "parede",
+   "nome": "A parede cai e ele não ouve",
+   "duracao": 3.2,
+   "textos": [
+    {
+     "id": "parede-1",
+     "texto": "A parede caiu.",
+     "em": 1.05,
+     "ate": null
+    },
+    {
+     "id": "parede-2",
+     "texto": "Ele nem viu.",
+     "em": 1.95,
+     "ate": null
+    }
+   ],
+   "desfoque": [
+    [
+     0.28,
+     0.8,
+     7
+    ]
+   ],
+   "trilha": 1
+  },
+  {
+   "id": "espia",
+   "nome": "Ele espia",
+   "duracao": 0.8,
+   "textos": [],
+   "desfoque": [],
+   "trilha": 1
+  },
+  {
+   "id": "volta",
+   "nome": "Levanta a concha e tudo volta",
+   "duracao": 2.1,
+   "textos": [],
+   "desfoque": [
+    [
+     0.12,
+     0.4,
+     6
+    ],
+    [
+     1.3,
+     1.6,
+     6
+    ]
+   ],
+   "trilha": 1
+  },
+  {
+   "id": "todos",
+   "nome": "Todos de fone",
+   "duracao": 3.55,
+   "textos": [
+    {
+     "id": "final-1",
+     "texto": "Shhh.",
+     "em": 0.95,
+     "ate": null
+    }
+   ],
+   "desfoque": [],
+   "trilha": 1
+  }
+ ]
+}

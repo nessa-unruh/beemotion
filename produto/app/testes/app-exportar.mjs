@@ -1,0 +1,9 @@
+// Exporta um MP4 dentro do aplicativo Electron. uso: xvfb-run -a node testes/app-exportar.mjs <pasta com vídeo montado> <video> <pasta de fotos>
+import { _electron } from 'playwright'; import fs from 'node:fs'; import path from 'node:path';
+const [raiz, video, F] = process.argv.slice(2), R = path.resolve(import.meta.dirname, '..'), T = '/tmp/bm-exp'; fs.rmSync(T, { recursive: true, force: true }); fs.mkdirSync(T + '/dados', { recursive: true }); fs.writeFileSync(T + '/dados/preferencias.json', JSON.stringify({ raiz }));
+const a = await _electron.launch({ executablePath: path.join(R, 'node_modules/electron/dist/electron'), args: ['--no-sandbox', '--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--password-store=basic', path.join(R, 'dist'), '--video=' + video], env: { ...process.env, BEEMOTION_TESTE: T, BEEMOTION_CONFIG: path.join(raiz, '.config-teste') } });
+try {
+  const p = await a.firstWindow(); p.on('console', (m) => m.type() === 'error' && console.log('[console]', m.text().slice(0, 300))); p.on('pageerror', (e) => console.log('[erro]', e.message)); p.on('response', (r) => r.status() >= 400 && console.log('[http]', r.status(), new URL(r.url()).pathname));
+  await p.waitForTimeout(5000); await p.screenshot({ path: F + '/app-estudio.png' }); console.log(p.url().replace(/s=[^#]+/, 's=…')); const bt = p.locator('button', { hasText: /baixar vídeo|exportar/i }).first(); console.log('botão:', await bt.innerText()); const t = Date.now(); await bt.click();
+  const pronto = p.locator('button', { hasText: 'Baixar MP4' }); for (let i = 0; i < 45 && !(await pronto.count()); i++) await p.waitForTimeout(5000); console.log('exportação:', ((Date.now() - t) / 1000).toFixed(0) + ' s'); await p.screenshot({ path: F + '/app-exportado.png' }); await p.waitForTimeout(1500);
+} finally { await a.close(); } console.log(fs.readdirSync(path.join(raiz, 'videos', video, 'saida')));
