@@ -38,3 +38,4 @@ Na revisão, "Mostrar pendências", no fim da página, mostra o que falta em cad
 - Trocar o instalador: ver `instalador/LEIA-ME.md`.
 - Testar: compile com os dois `--build-arg` indicados em `ferramentas/testar-imagem.mjs` e rode `node ferramentas/testar-imagem.mjs <imagem> <pasta do back-end>`.
 - `publicar.mjs` sem `--imagem` continua recusando enquanto houver item por comprovar. O Dockerfile usa `--imagem`: avisa desses itens e recusa só erro técnico.
+- Administração: a página é feita em `produto/backend/site` e entra aqui com `node ferramentas/trazer-admin.mjs <pasta do back-end>`. Abre em `/admin`, com `noindex`, fora do sitemap e sem link no site. O acesso é conferido na API.

@@ -57,8 +57,10 @@ const servidor = createServer(async (q, r) => { try {
     if (nome !== instalador?.arquivo) return aviso(r, 404, 'Esta versão não está mais aqui', 'Entre na sua conta para baixar a versão atual.', '/conta.html', 'Entrar na minha conta');
     return enviar(q, r, instalador.f, instalador.tamanho, { 'content-type': 'application/octet-stream', 'content-disposition': `attachment; filename="${instalador.arquivo}"`, 'cache-control': 'private, no-store', etag: `"${instalador.sha512.slice(0, 32)}"` });
   }
+  if (u.caminho === '/admin/') return r.writeHead(301, { location: '/admin' }).end();
+  const admin = /^\/admin(\.html|\/|$)/.test(u.caminho); if (admin) r.setHeader('x-robots-tag', 'noindex, nofollow');
   const p = publicos.get(u.caminho); if (!p) return aviso(r, 404, 'Página não encontrada', 'O endereço mudou ou foi digitado errado.', '/', 'Ir para o início');
-  const cab = { 'content-type': p.tipo, etag: p.etag, 'cache-control': p.fixo ? 'public, max-age=31536000, immutable' : p.tipo.startsWith('text/html') ? 'no-cache' : 'public, max-age=3600' };
+  const cab = { 'content-type': p.tipo, etag: p.etag, 'cache-control': p.fixo ? 'public, max-age=31536000, immutable' : admin || p.tipo.startsWith('text/html') ? 'no-cache' : 'public, max-age=3600' };
   if (q.headers['if-none-match'] === p.etag) return r.writeHead(304, { ...SEGURANCA, ...cab }).end();
   if (p.br && /\bbr\b/.test(q.headers['accept-encoding'] ?? '')) return r.writeHead(200, { ...SEGURANCA, ...cab, vary: 'accept-encoding', 'content-encoding': 'br', 'content-length': p.br.length }).end(q.method === 'HEAD' ? undefined : p.br);
   return enviar(q, r, p.f, p.tam, p.br ? { ...cab, vary: 'accept-encoding' } : cab);

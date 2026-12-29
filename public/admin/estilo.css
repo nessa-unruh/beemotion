@@ -1,0 +1,30 @@
+/* Cores de marca/beemotion/interface/marca.css (caminho A, provisório). */
+:root { color-scheme: dark; --fundo:#17130A; --painel:#211C12; --sulco:#100D06; --linha:#3B3424; --borda:#8A7E62; --texto:#FFF; --fraco:#BDB49F; --acao:#FFC61A; --acao-txt:#17130A; --sobre:#FFD452; --erro:#FF9A86; --ok:#6FD79A; }
+@font-face { font-family: 'Outfit Variable'; font-weight: 100 900; font-display: swap; src: url('outfit-latin-wght-normal.woff2') format('woff2'); }
+* { box-sizing: border-box }
+body { margin: 0; background: var(--fundo); color: var(--texto); font: 16px/1.5 'Outfit Variable', 'Segoe UI', Arial, sans-serif }
+header { display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 16px 24px; border-bottom: 1px solid var(--linha) }
+header strong { font-size: 20px }
+main { max-width: 720px; margin: 0 auto; padding: 32px 20px 64px }
+body.largo main { max-width: 1120px }
+h1 { font-size: 28px; line-height: 1.2; margin: 0 0 24px; text-wrap: balance } h2 { font-size: 20px; margin: 0 0 12px }
+section { background: var(--painel); border-radius: 16px; padding: 24px; margin-bottom: 16px }
+label { display: block; margin-bottom: 14px; color: var(--fraco); font-size: 14px }
+input, select, textarea { display: block; width: 100%; margin-top: 4px; min-height: 44px; padding: 8px 12px; font: inherit; font-size: 16px; color: var(--texto); background: var(--sulco); border: 1px solid var(--borda); border-radius: 10px }
+input[type=checkbox] { display: inline-block; width: 20px; min-height: 20px; margin: 0 8px 0 0; vertical-align: middle }
+.opcao { display: flex; gap: 12px; align-items: center; min-height: 44px; margin: 0; color: var(--texto); font-size: 16px }
+input[type=radio] { flex: none; width: 20px; min-height: 20px; margin: 0; accent-color: var(--acao) } form > .opcao + label:not(.opcao) { margin-top: 12px }
+button, .botao { display: inline-block; min-height: 44px; padding: 9px 18px; font: inherit; font-weight: 600; color: var(--acao-txt); background: var(--acao); border: 1px solid var(--acao); border-radius: 12px; cursor: pointer; text-decoration: none }
+button:hover { background: var(--sobre) } button:disabled { opacity: .5; cursor: default }
+button.leve { background: none; color: var(--texto); border-color: var(--borda) } button.leve:hover { background: #2D2719 }
+button.texto { background: none; border: 0; color: var(--acao); padding: 9px 4px }
+:focus-visible { outline: 3px solid var(--acao); outline-offset: 2px }
+.linha { display: flex; flex-wrap: wrap; gap: 12px; align-items: center } .entre { justify-content: space-between }
+.fraco { color: var(--fraco) } p { margin: 0 0 12px }
+[role=status]:empty, [role=alert]:empty { display: none } [role=alert] { color: var(--erro) } [role=status] { color: var(--ok) }
+dl { display: grid; grid-template-columns: max-content 1fr; gap: 6px 20px; margin: 0 0 16px } dt { color: var(--fraco) } dd { margin: 0; overflow-wrap: anywhere }
+.tabela { overflow-x: auto } table { width: 100%; border-collapse: collapse; font-size: 14px } th { text-align: left; color: var(--fraco); font-weight: 500 } th, td { padding: 10px 12px 10px 0; border-bottom: 1px solid var(--linha); vertical-align: top; white-space: nowrap } td.quebra { white-space: normal; min-width: 220px }
+nav { display: flex; flex-wrap: wrap; gap: 4px; margin-bottom: 24px } nav button { background: none; border-color: transparent; color: var(--fraco) } nav button[aria-current] { color: var(--texto); background: var(--painel) }
+.grade { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 16px } .numero { font-size: 28px; font-weight: 600; font-variant-numeric: tabular-nums }
+.qr { background: #fff; padding: 12px; border-radius: 10px; width: 204px } .qr img { display: block; width: 180px; height: 180px }
+@media (max-width: 480px) { dl { grid-template-columns: 1fr; gap: 0 } dd { margin-bottom: 10px } section { padding: 18px } }
