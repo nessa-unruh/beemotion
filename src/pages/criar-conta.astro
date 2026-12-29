@@ -1,0 +1,22 @@
+---
+import Balcao from '../componentes/Balcao.astro'; import Campo from '../componentes/Campo.astro'; import { conta as c } from '../conteudo/conta'; const t = c.criar;
+---
+<Balcao t={t} caminho="criar-conta" passo={0} painel canto={{ texto: c.entrar, href: 'entrar.html?ir=compra' }}>
+  <section data-tela="criar"><h1>{t.titulo}</h1><p class="sub">{t.texto}</p>
+    <form class="dados" id="criar"><Campo id="nome" rotulo={c.campo.nome} completar="name" max={100} /><Campo id="email" rotulo={c.campo.email} tipo="email" completar="email" /><Campo id="senha" rotulo={c.campo.senha} tipo="password" completar="new-password" min={8} ajuda={c.campo.regra} />
+      <p role="alert"></p><button class="botao" type="submit">{t.botao}</button><button class="botao vazado" type="button" id="google" hidden>{c.google}</button></form>
+    <p class="outro">{t.ja} <a href="entrar.html?ir=compra">{c.entrar}</a></p></section>
+  <section data-tela="confirmar" hidden><h1 tabindex="-1">{t.confirme}</h1><p class="sub" id="enviado" data-texto={t.enviado}></p><p role="alert" id="aviso"></p><p role="status" id="reenviado" data-texto={t.reenviado}></p><button class="botao vazado" type="button" id="reenviar">{t.reenviar}</button></section>
+</Balcao>
+<script>
+  import { $, abrir, agir, formulario, mostrar } from '../scripts/sessao';
+  void abrir((S) => {
+    if (S.entrou()) { location.replace('compra.html'); return; }
+    const g = $<HTMLButtonElement>('#google'), al = $('#criar [role=alert]'); al.textContent = S.aviso; g.hidden = !S.google; g.onclick = () => agir(g, al, () => S.irAoGoogle('compra.html'));
+    formulario($<HTMLFormElement>('#criar'), async (d) => {
+      if (await S.criar(d.email, d.senha, d.nome.trim())) { location.href = 'compra.html'; return; }
+      const e = $('#enviado'), b = $<HTMLButtonElement>('#reenviar'), r = $('#reenviado'); e.textContent = e.dataset.texto!.replace('{email}', d.email); mostrar('confirmar'); $('[data-tela=confirmar] h1').focus();
+      b.onclick = () => agir(b, $('#aviso'), async () => { r.textContent = ''; await S.reenviar(d.email); r.textContent = r.dataset.texto!; });
+    });
+  });
+</script>

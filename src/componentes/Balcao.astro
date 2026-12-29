@@ -1,0 +1,20 @@
+---
+// Moldura das páginas de conta e compra: formulário de um lado, o que a pessoa leva do outro.
+import Base from './Base.astro'; import { config, REVISAO } from '../config'; import { conta as c } from '../conteudo/conta'; import { venda } from '../conteudo/pt';
+interface Props { t: { aba: string; descricao: string }; caminho: string; passo?: number; painel?: boolean; canto?: { texto: string; href?: string; id?: string } }
+const { t, caminho, passo, painel = false, canto } = Astro.props;
+---
+<Base aba={t.aba} descricao={t.descricao} caminho={caminho} canto={canto} fechada={true}>
+  <div class:list={['balcao', { dupla: painel }]} data-api={config.api ?? ''}>
+    <div class="lado">
+      {REVISAO && !config.api && <p class="so-previa">{c.previa}</p>}
+      {passo !== undefined && <ol class="passos">{c.passos.map((x, i) => <li class:list={{ feito: i < passo }} aria-current={i === passo ? 'step' : undefined}>{x}</li>)}</ol>}
+      <slot />
+    </div>
+    {painel && <aside class="leva" aria-label={c.painel.titulo}>
+      <div class="trio" aria-hidden="true">{['massinha', 'cavana', 'anos60'].map((x) => <img src={`exemplos/${x}.webp`} alt="" width="360" height="640">)}</div>
+      <p class="valor"><strong>{config.preco}</strong> <span>{venda.forma}</span></p>
+      <ul>{c.painel.itens.map((x) => <li>{x}</li>)}</ul><p>{c.painel.contas}</p><p>{c.painel.usa}</p>
+    </aside>}
+  </div>
+</Base>

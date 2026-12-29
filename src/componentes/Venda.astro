@@ -1,0 +1,41 @@
+---
+import Base from './Base.astro'; import Leque from './Leque.astro'; import Duelo from './Duelo.astro'; import Como from './Como.astro'; import Falta from './Falta.astro';
+import t1 from '../midia/tira-1.webp?url'; import t2 from '../midia/tira-2.webp?url'; import t3 from '../midia/tira-3.webp?url'; import t4 from '../midia/tira-4.webp?url'; import t5 from '../midia/tira-5.webp?url';
+import derreteu from '../midia/dor-derreteu.webp?url'; import no from '../midia/dor-no.webp?url'; import cadeira from '../midia/dor-cadeira.webp?url';
+import { venda as t, comum } from '../conteudo/pt'; import { exemplos } from '../conteudo/exemplos'; import { config } from '../config';
+const tiras = [t1, t2, t3, t4, t5], caras: Record<string, string> = { derreteu, no, cadeira }, v = comum.video;
+const comprar = config.linkComprar ?? '#preco';
+const dados = { '@context': 'https://schema.org', '@type': 'SoftwareApplication', name: config.nome, applicationCategory: 'MultimediaApplication', operatingSystem: 'Windows', description: t.descricao, offers: { '@type': 'Offer', price: config.preco.replace(/[^\d,]/g, '').replace(',', '.'), priceCurrency: 'BRL' } };
+---
+<Base aba={t.aba} descricao={t.descricao} menu={t.menu} botao={{ texto: t.botao, href: '#preco' }} caminho={config.fase === 'venda' ? '' : 'venda'} dados={dados}>
+  <section class="abertura"><div class="faixa"><h1>{t.abertura.titulo.map((x) => <span>{x} </span>)}</h1><p class="sub">{t.abertura.texto}</p>
+    <p class="acoes"><a class="botao" href="#preco">{t.botao}</a><span class="ao-lado"><strong>{config.preco}</strong> {t.forma}</span></p><Falta deps={t.abertura.deps} /></div><Leque /></section>
+  <Duelo />
+  <section class="historia"><div class="faixa"><h2>{t.historia.titulo}</h2><div>{t.historia.texto.map((x) => <p>{x}</p>)}</div><p class="fecho">{t.historia.fecho}</p><p class="assina">{t.historia.assina}</p></div></section>
+  <section class="anatomia"><div class="faixa"><h2>{t.anatomia.titulo}</h2><p class="sub">{t.anatomia.texto}</p><Falta deps={t.anatomia.deps} /></div>
+    <ol tabindex="0" aria-label={t.anatomia.titulo}>{t.anatomia.passos.map(([a, b], i) => <li><img src={tiras[i]} alt="" width="400" height="711" loading="lazy"><h3>{a}</h3><p>{b}</p></li>)}</ol></section>
+  <Como />
+  <section class="estilos" id="estilos"><div class="faixa"><h2>{t.estilos.titulo}</h2><p class="sub">{t.estilos.texto}</p><div class="setas"><button type="button" class="redondo" data-rolar="-1" aria-label={t.estilos.voltar}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" class="redondo" data-rolar="1" aria-label={t.estilos.avancar}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button><button type="button" class="redondo pausa" data-pausar={v.pausar} data-tocar={v.tocar} aria-label={v.pausar}><svg viewBox="0 0 24 24" aria-hidden="true"><path class="p1" d="M8.5 6v12M15.5 6v12"/><path class="p2" d="M8 5.500v13l11-6.500z"/></svg></button></div><Falta deps={t.estilos.deps} /></div>
+    <ul tabindex="0" aria-label={t.estilos.titulo}>{exemplos.map((e) => <li data-clipe><video src={`exemplos/${e.id}.mp4`} poster={`exemplos/${e.id}.webp`} width="540" height="960" muted loop playsinline preload="none" tabindex="-1" aria-label={e.descricao}></video><button type="button" aria-pressed="false" aria-label={`${v.ouvir} ${e.nome}`}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.500v5h3.500L12 18.500V5.500L7.500 9.500z"/><path class="ondas" d="M15.500 9a4.500 4.500 0 010 6M18 6.500a8 8 0 010 11"/><path class="corte" d="M15.500 9.500l5 5m0-5l-5 5"/></svg></button><h3>{e.nome}</h3></li>)}</ul></section>
+  <section class="faixa dores"><h2>{t.dores.titulo}</h2><ul>{t.dores.itens.map((x) => <li class={x.arte}><img src={caras[x.arte]} alt="" width="720" height="720" loading="lazy"><blockquote>{x.fala}</blockquote><p>{x.texto}</p></li>)}</ul></section>
+  <section class="preco" id="preco"><div class="faixa"><div><h2>{t.preco.titulo}</h2><p class="sub">{t.preco.contas}</p><ul>{t.preco.itens.map((x) => <li>{x}</li>)}</ul></div>
+    <div class="bilhete"><p class="valor"><strong>{config.preco}</strong><span>{t.forma}</span></p><a class="botao" href={comprar}>{t.botaoComprar}</a><p>{t.preco.usa}</p><p class="so-celular">{t.preco.celular}</p></div><Falta deps={t.preco.deps} /></div></section>
+  <section class="faixa clara perguntas" id="perguntas"><h2>{t.perguntasTitulo}</h2><div>{t.perguntas.map((q) => <details><summary>{q.p}</summary><p>{q.r}</p><Falta deps={q.deps} /></details>)}</div></section>
+  <section class="fim"><div class="parede" aria-hidden="true">{exemplos.slice(0, 16).map((e) => <img src={`exemplos/${e.id}.webp`} alt="" width="540" height="960" loading="lazy">)}</div><div class="faixa"><h2>{t.fim.titulo}</h2><a class="botao" href="#preco">{t.botao}</a></div></section>
+  <div class="fixo" hidden><span><strong>{config.preco}</strong> {t.forma}</span><a class="botao" href="#preco">{t.botao}</a></div>
+</Base>
+<script>
+  import { aoMudar, comSom, naTela } from '../scripts/clipes';
+  // Galeria: anda sozinha devagar, e a pessoa também rola com as setas, arrastando ou no toque. Para quando alguém mexe ou liga o som.
+  const g = document.querySelector<HTMLElement>('.estilos ul')!; let anda = false, visivel = false, sobre = false, dir = 1, pos = 0, antes = 0;
+  const quadro = (t: number) => { const dt = Math.min(50, t - antes); antes = t; if (!anda) return; if (!sobre) { if (Math.abs(pos - g.scrollLeft) > 3) pos = g.scrollLeft; pos += dir * dt * 0.045; const fim = g.scrollWidth - g.clientWidth; if (pos >= fim) dir = -1; if (pos <= 0) dir = 1; g.scrollLeft = pos; } requestAnimationFrame(quadro); };
+  let mexeu = false; const rever = () => { const v = visivel && !mexeu && !comSom && !document.documentElement.hasAttribute('data-parado'); if (v && !anda) { anda = true; pos = g.scrollLeft; requestAnimationFrame((t) => { antes = t; quadro(t); }); } else if (!v) anda = false; }, parar = () => { mexeu = true; rever(); };
+  naTela(g, (v) => { visivel = v; rever(); }, 0.2); aoMudar(rever); g.addEventListener('pointerenter', () => (sobre = true)); g.addEventListener('pointerleave', () => (sobre = false)); for (const e of ['touchstart', 'wheel', 'focusin', 'keydown']) g.addEventListener(e, parar, { passive: true });
+  document.querySelectorAll<HTMLElement>('[data-rolar]').forEach((b) => (b.onclick = () => { parar(); g.scrollBy({ left: +b.dataset.rolar! * g.clientWidth * 0.75, behavior: 'smooth' }); }));
+  let x0 = 0, s0 = 0, puxa = false, puxou = false; g.addEventListener('pointerdown', (e) => { if (e.pointerType !== 'mouse') return; puxa = true; puxou = false; x0 = e.clientX; s0 = g.scrollLeft; });
+  addEventListener('pointermove', (e) => { if (!puxa) return; const d = e.clientX - x0; if (Math.abs(d) > 6) { puxou = true; parar(); } if (puxou) g.scrollLeft = s0 - d; }); addEventListener('pointerup', () => (puxa = false)); g.addEventListener('click', (e) => { if (puxou) { e.preventDefault(); e.stopPropagation(); puxou = false; } }, true);
+
+  // Barra de comprar no celular: aparece depois da abertura e some perto do preço.
+  const b = document.querySelector<HTMLElement>('.fixo')!, vistos = new Set<Element>(), o = new IntersectionObserver((es) => { for (const e of es) e.isIntersecting ? vistos.add(e.target) : vistos.delete(e.target); b.hidden = vistos.size > 0; });
+  document.querySelectorAll('.abertura > .faixa, #preco, .fim, .rodape').forEach((e) => o.observe(e));
+</script>

@@ -1,0 +1,4 @@
+---
+import Lista from '../componentes/Lista.astro'; import Venda from '../componentes/Venda.astro'; import { config } from '../config';
+---
+{config.fase === 'lista' ? <Lista /> : <Venda />}

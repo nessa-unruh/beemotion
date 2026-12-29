@@ -1,0 +1,8 @@
+---
+import Base from './Base.astro'; import Leque from './Leque.astro'; import Formulario from './Formulario.astro';
+import { lista as t } from '../conteudo/pt'; import { config } from '../config';
+---
+<Base aba={t.aba} descricao={t.descricao} botao={{ texto: t.botao, href: '#lista' }} caminho={config.fase === 'lista' ? '' : 'lista'}>
+  <section class="abertura"><div class="faixa"><h1>{t.abertura.titulo.map((x) => <span>{x} </span>)}</h1><p class="sub">{t.abertura.texto}</p><p class="acoes"><a class="botao" href="#lista">{t.botao}</a></p></div><Leque /></section>
+  <section class="preco" id="lista"><div class="faixa"><div><h2>{t.titulo}</h2><p class="sub">{t.texto}</p></div><Formulario /></div></section>
+</Base>

@@ -1,0 +1,6 @@
+---
+// Só na revisão: a página que não é a principal (config.fase).
+import Lista from '../componentes/Lista.astro'; import Venda from '../componentes/Venda.astro'; import { config, REVISAO } from '../config';
+export const getStaticPaths = () => (REVISAO ? [{ params: { previa: config.fase === 'venda' ? 'lista' : 'venda' } }] : []);
+---
+{config.fase === 'venda' ? <Lista /> : <Venda />}

@@ -1,0 +1,5 @@
+---
+import { REVISAO, liberado, pendencias, type Pendencia } from '../config';
+const { deps } = Astro.props as { deps: readonly Pendencia[] }; const f = deps.filter((d) => !liberado([d]));
+---
+{REVISAO && f.length > 0 && <p class="falta">Antes de publicar: {f.map((d) => pendencias[d]).join('; ')}.</p>}

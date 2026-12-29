@@ -1,0 +1,24 @@
+---
+// Comparação: o mesmo tema com um pedido simples (simulação em CSS) e com o Beemotion (vídeo).
+import { venda } from '../conteudo/pt'; import { comparado } from '../conteudo/exemplos'; import Falta from './Falta.astro';
+const t = venda.duelo;
+---
+<section class="faixa duelo" id="diferenca">
+  <div class="fala-duelo"><p class="balao">{t.pedido}</p><h2>{t.titulo}</h2>{t.texto.map((x) => <p>{x}</p>)}<Falta deps={t.deps} /></div>
+  <div class="ringue" data-clipe>
+    <video src={`exemplos/${comparado}.mp4`} poster={`exemplos/${comparado}.webp`} width="540" height="960" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video>
+    <div class="falso" aria-hidden="true"><svg viewBox="0 0 200 170"><ellipse cx="100" cy="156" rx="78" ry="7" opacity=".25"/><path fill="#e8a33d" d="M24 74c0-40 34-58 76-58s76 18 76 58z"/><rect fill="#5bbf4a" x="18" y="78" width="164" height="12" rx="6"/><rect fill="#7a4022" x="22" y="92" width="156" height="22" rx="10"/><path fill="#ffd23f" d="M22 90h156l-30 16-22-14-30 16-30-16-20 10z"/><path fill="#e8a33d" d="M24 118h152v10c0 14-10 20-24 20H48c-14 0-24-6-24-20z"/></svg>{t.falso.map((x, i) => <p class={`f${i}`}>{x}</p>)}<i></i><i></i><i></i></div>
+    <span class="marca-ruim">{t.ruim}</span><span class="marca-bom">{t.bom}</span><span class="fio" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6"/></svg></span>
+    <input type="range" min="0" max="100" value="50" step="any" aria-label={t.arraste}>
+  </div>
+</section>
+<script>
+  const r = document.querySelector<HTMLElement>('.ringue')!, i = r.querySelector('input')!, por = () => r.style.setProperty('--x', i.value + '%');
+  i.addEventListener('input', () => { r.dataset.mexeu = ''; por(); }); por();
+  // Na primeira vez que aparece, a divisória varre a tela sozinha e mostra os dois lados. Para no primeiro toque.
+  if (!matchMedia('(prefers-reduced-motion: reduce)').matches) new IntersectionObserver(([e], o) => {
+    if (!e.isIntersecting) return; o.disconnect(); const pontos = [50, 96, 96, 4, 4, 50], ms = [900, 1700, 1100, 1900, 900]; let k = 0, t0 = 0;
+    const passo = (t: number) => { if ('mexeu' in r.dataset) return; t0 ||= t; let p = Math.min(1, (t - t0) / ms[k]); const s = p * p * (3 - 2 * p); i.value = String(pontos[k] + (pontos[k + 1] - pontos[k]) * s); por(); if (p === 1) { k++; t0 = t; } if (k < ms.length) requestAnimationFrame(passo); };
+    requestAnimationFrame(passo);
+  }, { threshold: 0.6 }).observe(r);
+</script>

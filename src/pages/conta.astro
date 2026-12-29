@@ -1,0 +1,34 @@
+---
+import Balcao from '../componentes/Balcao.astro'; import { conta as c } from '../conteudo/conta'; const t = c.minha;
+---
+<Balcao t={t} caminho="conta" canto={{ texto: c.sair, id: 'sair' }}>
+  <section data-tela="carregando"><p class="sub" role="status">{c.carregando}</p></section>
+  <section data-tela="conta" hidden><h1>{t.titulo}</h1><p class="sub" id="quem"></p><p class="recado" role="status" id="recado"></p><div class="blocos" id="blocos"></div></section>
+</Balcao>
+<script>
+  import { $, abrir, agir, baixar, data, exigirLogin, mostrar, type Sessao } from '../scripts/sessao'; import { conta as c } from '../conteudo/conta';
+  const t = c.minha;
+  // Textos do servidor entram sempre como texto, nunca como HTML.
+  const el = (tag: string, texto = '', classe = '', ...filhos: (Node | false | null | undefined)[]) => { const e = document.createElement(tag); if (texto) e.textContent = texto; if (classe) e.className = classe; e.append(...(filhos.filter(Boolean) as Node[])); return e; };
+  const botao = (texto: string, classe = 'botao vazado') => { const b = el('button', texto, classe) as HTMLButtonElement; b.type = 'button'; return b; };
+  const alerta = () => { const p = el('p'); p.setAttribute('role', 'alert'); return p; };
+  const linhas = (o: Record<string, string | undefined | null>) => el('dl', '', '', ...Object.entries(o).filter(([, v]) => v).flatMap(([k, v]) => [el('dt', k), el('dd', v!)]));
+  void abrir(async (S) => { $('#sair').onclick = async () => { await S.sair(); location.href = 'index.html'; }; if (exigirLogin(S, 'conta')) return; await desenhar(S); });
+  async function desenhar(S: Sessao, feito = '') {
+    const eu = await S.api('/v1/conta').catch((e) => { if (!S.entrou()) location.replace('entrar.html?ir=conta'); throw e; }), l = eu.licenca, s = l?.situacao, viva = s && !s.bloqueada && ['ativa', 'pagamento_pendente'].includes(s.estado);
+    // Primeiro clique mostra o que vai acontecer; o segundo faz.
+    const acao = (rotulo: string, pergunta: string, fazer: () => Promise<unknown>, pronto: string) => { const area = el('div', '', 'acao'), al = alerta(), inicio = () => { const b = botao(rotulo); b.onclick = () => { if (!pergunta) return void agir(b, al, ir); const sim = botao(rotulo), nao = botao('Voltar', 'link'); sim.onclick = () => agir(sim, al, ir); nao.onclick = inicio; area.replaceChildren(el('p', pergunta), sim, nao, al); sim.focus(); }; area.replaceChildren(b, al); }, ir = async () => { await fazer(); if (pronto) await desenhar(S, pronto); }; inicio(); return area; };
+    const comprar = (x: string) => { const a = el('a', x, 'botao') as HTMLAnchorElement; a.href = 'compra.html'; return a; };
+    const al = alerta(), bx = botao(c.obrigado.baixar, 'botao'); bx.onclick = () => agir(bx, al, () => baixar(S));
+    $('#quem').textContent = eu.perfil.email; $('#recado').textContent = feito;
+    $('#blocos').replaceChildren(...[
+      el('section', '', '', el('h2', t.compra), el('p', s ? s.mensagem : t.sem),
+        s && linhas({ Produto: l.plano?.nome, Acesso: viva ? (s.valida_ate ? `Até ${data(s.valida_ate)}` : t.semVencimento) : null, 'Exportar até': data(s.exportar_ate) }),
+        !viva && !s?.bloqueada && comprar(s ? t.deNovo : t.comprar)),
+      s?.permissoes.abrir && el('section', '', '', el('h2', t.app), el('p', 'Instale no computador que você vai usar e entre com esta conta.'), bx, al),
+      s?.permissoes.abrir && el('section', '', '', el('h2', t.computador), eu.computador ? linhas({ 'Em uso': eu.computador.nome, Sistema: eu.computador.sistema, Desde: data(eu.computador.ativo_desde) }) : el('p', 'Nenhum computador ativo. Entre pelo aplicativo no computador que você vai usar.'),
+        eu.trocas && el('p', `Trocas de computador neste mês: ${eu.trocas.usadas} de ${eu.trocas.limite}.`, 'fraco'),
+        eu.computador && acao('Liberar computador', `“${eu.computador.nome}” perde o acesso agora. Voltar a usar o mesmo computador não conta como troca. Usar outro conta.`, () => S.api('/v1/computador/liberar', {}), 'Computador liberado.')),
+    ].filter(Boolean) as Node[]); mostrar('conta');
+  }
+</script>

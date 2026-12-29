@@ -1,0 +1,31 @@
+---
+import { comum } from '../conteudo/pt'; import { config } from '../config';
+const t = comum.form; const grupos = [['pagaClaude', t.paga, t.pagaOps], ['computador', t.pc, t.pcOps]] as const;
+---
+<form class="bm ficha" id="ficha" novalidate data-api={config.api ?? ''} data-idioma={comum.idioma} data-textos={JSON.stringify(t)}>
+  <div class="bm-campo"><label for="email">{t.email}</label><input type="email" id="email" name="email" autocomplete="email" inputmode="email" required aria-describedby="email-erro"><small id="email-erro"></small></div>
+  {grupos.map(([n, r, ops]) => <fieldset aria-describedby={`${n}-erro`}><legend>{r}</legend><div class="bm-segmentos">{ops.map(([v, x]) => <label><input type="radio" id={`${n}-${v}`} name={n} value={v} required>{x}</label>)}</div><small id={`${n}-erro`}></small></fieldset>)}
+  <div class="aceite"><input type="checkbox" id="consentimento" name="consentimento" required aria-describedby="consentimento-erro"><label for="consentimento">{t.aceite}</label><small id="consentimento-erro"></small></div>
+  <p class="isca" aria-hidden="true"><label for="site">Site</label><input type="text" id="site" name="site" tabindex="-1" autocomplete="off"></p>
+  <button class="bm-botao acao" type="submit">{t.enviar}</button>
+  <p class="retorno" role="status"></p>
+  <p class="nota">{t.uso} <a href="privacidade.html">{t.politica}</a></p>
+</form>
+<script>
+  const f = document.querySelector<HTMLFormElement>('#ficha')!, t = JSON.parse(f.dataset.textos!), retorno = f.querySelector<HTMLElement>('.retorno')!, bt = f.querySelector<HTMLButtonElement>('button')!;
+  const erro = (n: string, msg: string) => { f.querySelector(`#${n}-erro`)!.textContent = msg; f.querySelectorAll(`[name=${n}]`).forEach((c) => c.setAttribute('aria-invalid', String(!!msg))); return msg ? f.querySelector<HTMLElement>(`[name=${n}]`) : null; };
+  f.onsubmit = async (e) => {
+    e.preventDefault(); const d = new FormData(f), email = f.querySelector<HTMLInputElement>('#email')!; retorno.textContent = ''; retorno.className = 'retorno'; email.value = email.value.trim();
+    const ruins = [erro('email', email.checkValidity() ? '' : t.faltaEmail), erro('pagaClaude', d.get('pagaClaude') ? '' : t.faltaEscolha), erro('computador', d.get('computador') ? '' : t.faltaEscolha), erro('consentimento', d.get('consentimento') ? '' : t.faltaAceite)].filter(Boolean);
+    if (ruins.length) { ruins[0]!.focus(); return; }
+    if (!f.dataset.api) { retorno.textContent = t.desligado; retorno.classList.add('ruim'); return; }
+    bt.disabled = true; bt.textContent = t.enviando;
+    try {
+      const r = await fetch(`${f.dataset.api}/v1/lista-de-espera`, { method: 'POST', headers: { 'content-type': 'application/json' }, signal: AbortSignal.timeout(15000),
+        body: JSON.stringify({ email: email.value, consentimento: true, versaoConsentimento: '2026-12-26', pagaClaude: d.get('pagaClaude'), computador: d.get('computador'), idioma: f.dataset.idioma, site: d.get('site') }) });
+      if (!r.ok) throw new Error(String(r.status));
+      retorno.textContent = t.ok.replace('{email}', email.value); f.reset();
+    } catch { retorno.textContent = t.erro; retorno.classList.add('ruim'); }
+    bt.disabled = false; bt.textContent = t.enviar;
+  };
+</script>

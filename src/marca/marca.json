@@ -1,0 +1,49 @@
+{
+  "situacao": "PROVISORIO: caminho A usado para nao parar a construcao. A escolha final e da Vanessa.",
+  "nome": "Beemotion",
+  "ativo": "A",
+  "comum": {
+    "sucesso-claro": "#176B3A", "sucesso-escuro": "#6FD79A",
+    "erro-claro": "#B3261E", "erro-escuro": "#FF9A86",
+    "info-claro": "#1F4FD1", "info-escuro": "#8FB1FF",
+    "palco": "#121212"
+  },
+  "caminhos": {
+    "A": {
+      "titulo": "Rota de voo", "modo": "escuro",
+      "fonte": "Outfit Variable", "arquivoFonte": "outfit", "pacote": "@fontsource-variable/outfit",
+      "raio": { "p": 6, "m": 10, "g": 16, "botao": 12 },
+      "cores": {
+        "marca": "#FFC61A", "marca-txt": "#17130A",
+        "fundo": "#17130A", "painel": "#211C12", "sulco": "#100D06", "elevado": "#2D2719",
+        "linha": "#3B3424", "borda": "#8A7E62", "texto": "#FFFFFF", "fraco": "#BDB49F",
+        "acao": "#FFC61A", "acao-txt": "#17130A", "acao-sobre": "#FFD452",
+        "trilha-cena": "#4A412C", "trilha-texto": "#8FB1FF", "trilha-voz": "#7A6F55"
+      }
+    },
+    "B": {
+      "titulo": "Batida de asa", "modo": "claro",
+      "fonte": "Familjen Grotesk Variable", "arquivoFonte": "familjen-grotesk", "pacote": "@fontsource-variable/familjen-grotesk",
+      "raio": { "p": 8, "m": 12, "g": 20, "botao": 22 },
+      "cores": {
+        "marca": "#4A12B8", "marca-txt": "#FFFFFF",
+        "fundo": "#FFFFFF", "painel": "#F5F0FF", "sulco": "#FFFFFF", "elevado": "#EDE4FF",
+        "linha": "#D9CBF7", "borda": "#8471B5", "texto": "#1D0A47", "fraco": "#5D4E84",
+        "acao": "#4A12B8", "acao-txt": "#FFFFFF", "acao-sobre": "#3A0C94",
+        "trilha-cena": "#D9CBF7", "trilha-texto": "#FF8E78", "trilha-voz": "#B7A3E3"
+      }
+    },
+    "C": {
+      "titulo": "Corte", "modo": "escuro",
+      "fonte": "Unbounded Variable", "arquivoFonte": "unbounded", "pacote": "@fontsource-variable/unbounded", "tamanho": 13,
+      "raio": { "p": 0, "m": 2, "g": 4, "botao": 2 },
+      "cores": {
+        "marca": "#FF6A13", "marca-txt": "#1C0D04",
+        "fundo": "#1C0D04", "painel": "#28160B", "sulco": "#140902", "elevado": "#3A2314",
+        "linha": "#4C301F", "borda": "#A07E69", "texto": "#FFFFFF", "fraco": "#CDB5A6",
+        "acao": "#FF6A13", "acao-txt": "#1C0D04", "acao-sobre": "#FF8A45",
+        "trilha-cena": "#5A3A26", "trilha-texto": "#BFE4F5", "trilha-voz": "#8A6853"
+      }
+    }
+  }
+}

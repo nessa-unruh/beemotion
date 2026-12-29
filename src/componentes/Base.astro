@@ -1,0 +1,39 @@
+---
+import '../marca/marca.css'; import '../marca/componentes.css'; import '../estilo/pagina.css';
+import fonte from '../marca/fontes/outfit-latin-wght-normal.woff2?url'; import marca from '../marca/marca.json';
+import { config, REVISAO } from '../config'; import { comum as t } from '../conteudo/pt';
+interface Props { aba: string; descricao: string; menu?: string[][]; botao?: { texto: string; href: string }; caminho: string; dados?: object; canto?: { texto: string; href?: string; id?: string }; fechada?: boolean }
+const { aba, descricao, menu = [], botao, caminho, dados, canto, fechada = false } = Astro.props;
+const url = config.dominio && new URL(caminho, config.dominio).href, img = config.dominio && new URL('og.png', config.dominio).href;
+---
+<!doctype html>
+<html lang={t.idioma}>
+<head>
+  <meta charset="utf-8"><title>{aba}</title>
+  {REVISAO && <meta name="claude:search" content="Página de venda do Beemotion, estúdio de animação para Windows que trabalha com o Claude. Fundo escuro, leque de vídeos animados em vários estilos, comparação de antes e depois, história da criadora, passos e preço.">}
+  <meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content={descricao}>
+  {(REVISAO || fechada) && <meta name="robots" content="noindex,nofollow">}{fechada && <meta name="referrer" content="no-referrer">}
+  <meta name="theme-color" content={(marca.caminhos as any)[marca.ativo].cores.marca}>
+  <link rel="icon" href="icone.svg" type="image/svg+xml">
+  {marca.ativo === 'A' && <link rel="preload" href={fonte} as="font" type="font/woff2" crossorigin>}
+  {url && <><link rel="canonical" href={url}><meta property="og:url" content={url}><meta property="og:image" content={img}><meta name="twitter:card" content="summary_large_image"></>}
+  <meta property="og:type" content="website"><meta property="og:locale" content="pt_BR"><meta property="og:site_name" content={config.nome}><meta property="og:title" content={aba}><meta property="og:description" content={descricao}>
+  {dados && url && <script type="application/ld+json" is:inline set:html={JSON.stringify(dados).replace(/</g, '\\u003c')} />}
+</head>
+<body>
+  <a class="pular" href="#conteudo">{t.pular}</a>
+  <header class:list={['topo faixa', { simples: fechada }]}>
+    <a class="logo" href="index.html"><span class="simbolo" aria-hidden="true"></span>{config.nome}</a>
+    {menu.length > 0 && <nav aria-label="Seções">{menu.map(([h, x]) => <a href={h}>{x}</a>)}</nav>}
+    {botao && <a class="botao pequeno" href={botao.href}>{botao.texto}</a>}
+    {canto && (canto.href ? <a class="link" href={canto.href}>{canto.texto}</a> : <button class="link" type="button" id={canto.id}>{canto.texto}</button>)}
+  </header>
+  <main id="conteudo"><slot /></main>
+  <footer class="faixa rodape">
+    <p class="logo"><span class="simbolo" aria-hidden="true"></span>{config.nome}</p>
+    <p>{t.rodape}</p>
+    <p><a href="entrar.html">{t.entrar}</a> <a href="privacidade.html">{t.privacidade}</a></p>
+  </footer>
+  {REVISAO && <nav class="revisao" aria-label="Revisão">Revisão: {(config.fase === "venda" ? [["index.html", "Venda"], ["lista.html", "Lista de espera"]] : [["index.html", "Lista de espera"], ["venda.html", "Venda"]]).map(([h, x]) => <a href={h}>{x}</a>)} {[['criar-conta', 'Criar conta'], ['compra', 'Pagamento'], ['obrigado', 'Download'], ['entrar', 'Entrar'], ['recuperar-senha', 'Senha'], ['conta', 'Conta']].map(([h, x]) => <a href={`${h}.html`}>{x}</a>)} <a href="privacidade.html">Privacidade</a> <label><input type="checkbox" id="pendencias"> Mostrar pendências</label></nav>}
+</body>
+</html>

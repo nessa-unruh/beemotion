@@ -1,0 +1,8 @@
+---
+import { conta as t } from '../conteudo/conta';
+interface Props { id: string; rotulo: string; tipo?: string; completar?: string; ajuda?: string; min?: number; max?: number }
+const { id, rotulo, tipo = 'text', completar = 'off', ajuda, min, max } = Astro.props;
+---
+<div class="dado"><label for={id}>{rotulo}</label>
+  <div><input id={id} name={id} type={tipo} autocomplete={completar} required minlength={min} maxlength={max} aria-describedby={`${ajuda ? `${id}-ajuda ` : ''}${id}-erro`}>{tipo === 'password' && <button type="button" data-olho aria-pressed="false" aria-controls={id}>{t.campo.mostrar}</button>}</div>
+  {ajuda && <small id={`${id}-ajuda`}>{ajuda}</small>}<small class="ruim" id={`${id}-erro`}></small></div>

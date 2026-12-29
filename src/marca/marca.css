@@ -1,0 +1,47 @@
+/* GERADO por gerar.mjs a partir de marca.json. Não editar à mão.
+   Beemotion, caminho A: Rota de voo. PROVISORIO: caminho A usado para nao parar a construcao. A escolha final e da Vanessa. */
+@font-face {
+  font-family: 'Outfit Variable'; font-style: normal; font-weight: 100 900; font-display: swap;
+  src: url('./fontes/outfit-latin-wght-normal.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Outfit Variable'; font-style: normal; font-weight: 100 900; font-display: swap;
+  src: url('./fontes/outfit-latin-ext-wght-normal.woff2') format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+:root {
+  color-scheme: dark;
+  --marca: #FFC61A;
+  --marca-txt: #17130A;
+  --fundo: #17130A;
+  --painel: #211C12;
+  --sulco: #100D06;
+  --elevado: #2D2719;
+  --linha: #3B3424;
+  --borda: #8A7E62;
+  --texto: #FFFFFF;
+  --fraco: #BDB49F;
+  --acao: #FFC61A;
+  --acao-txt: #17130A;
+  --acao-sobre: #FFD452;
+  --trilha-cena: #4A412C;
+  --trilha-texto: #8FB1FF;
+  --trilha-voz: #7A6F55;
+  --sucesso: #6FD79A;
+  --erro: #FF9A86;
+  --info: #8FB1FF;
+  --palco: #121212;
+  --fonte: 'Outfit Variable', 'Segoe UI', Arial, sans-serif;
+  --t-1: 13px; --t-2: 14px; --t-3: 16px; --t-4: 20px; --t-5: 28px; --t-6: 40px;
+  --e-1: 4px; --e-2: 8px; --e-3: 12px; --e-4: 16px; --e-5: 24px; --e-6: 40px;
+  --raio-p: 6px;
+  --raio-m: 10px;
+  --raio-g: 16px;
+  --raio-botao: 12px;
+  --alvo: 36px; /* altura de controle no computador; vira 44px no toque */
+  --sombra: 0 12px 32px rgb(0 0 0 / .5);
+  --rapido: 120ms; --medio: 240ms; --curva: cubic-bezier(.2, .9, .2, 1);
+}
+@media (pointer: coarse), (max-width: 860px) { :root { --alvo: 44px; } }
+@media (prefers-reduced-motion: reduce) { :root { --rapido: 0ms; --medio: 0ms; } }

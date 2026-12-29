@@ -1,0 +1,19 @@
+---
+// Quatro passos com telas ilustrativas. Todas contam o mesmo vídeo: a ideia, o roteiro, as imagens e o resultado.
+import { venda } from '../conteudo/pt'; import { exemplos } from '../conteudo/exemplos'; import Falta from './Falta.astro';
+import esnobe from '../midia/img-esnobe.webp?url'; import mordida from '../midia/img-mordida.webp?url'; import pulo from '../midia/img-pulo.webp?url'; import rei from '../midia/img-rei.webp?url';
+const t = venda.como, x = t.tela, artes = [esnobe, mordida, pulo, rei];
+---
+<section class="faixa clara como" id="como">
+  <h2>{t.titulo}</h2><Falta deps={t.deps} />
+  <ol>
+    <li class="p-ideia"><div class="dizer"><b aria-hidden="true">1</b><h3>{t.passos[0].titulo}</h3><p>{t.passos[0].texto}</p></div>
+      <div class="tela" aria-hidden="true"><small>{x.ideia}</small><p class="campo">{x.exemplo}<b></b></p><small>{x.estilo}</small><div class="mini">{['anos40', 'cavana', 'massinha', 'colagem'].map((id) => exemplos.find((e) => e.id === id)!).map((e, i) => <span class={i ? '' : 'sim'}><img src={`exemplos/${e.id}.webp`} alt="" width="540" height="960" loading="lazy"></span>)}</div></div></li>
+    <li class="p-roteiro"><div class="dizer"><b aria-hidden="true">2</b><h3>{t.passos[1].titulo}</h3><p>{t.passos[1].texto}</p></div>
+      <div class="tela" aria-hidden="true">{x.roteiro.map(([n, a, b]) => <div class="linha"><b>{n}</b><p>{a}<em>{b}</em></p></div>)}<div class="fila"><span class="sim">{x.aprovar}</span><span>{x.mudar}</span></div></div></li>
+    <li class="p-imagens"><div class="dizer"><b aria-hidden="true">3</b><h3>{t.passos[2].titulo}</h3><p>{t.passos[2].texto}</p></div>
+      <div class="tela" aria-hidden="true"><p class="gerando"><i></i>{x.gerando}</p><div class="quatro">{artes.map((a, i) => <figure><img src={a} alt="" width="360" height="450" loading="lazy"><figcaption>{x.imagens[i]}</figcaption></figure>)}</div></div></li>
+    <li class="p-pronto"><div class="dizer"><b aria-hidden="true">4</b><h3>{t.passos[3].titulo}</h3><p>{t.passos[3].texto}</p></div>
+      <div class="tela" aria-hidden="true"><div class="visor" data-clipe><video src="exemplos/anos40.mp4" poster="exemplos/anos40.webp" width="540" height="960" muted loop playsinline preload="none" tabindex="-1"></video></div><div class="ajustes"><small>{x.frase}</small><p class="campo">{x.valor}</p><small>{x.cor}</small><div class="cores"><i></i><i></i><i></i><i></i></div><span class="sim">{x.baixar}</span></div></div></li>
+  </ol>
+</section>

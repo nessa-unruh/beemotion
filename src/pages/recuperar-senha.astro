@@ -1,0 +1,15 @@
+---
+import Balcao from '../componentes/Balcao.astro'; import Campo from '../componentes/Campo.astro'; import { conta as c } from '../conteudo/conta'; const t = c.senha;
+---
+<Balcao t={t} caminho="recuperar-senha" canto={{ texto: c.entrar, href: 'entrar.html' }}>
+  <section data-tela="pedir"><h1>{t.titulo}</h1><p class="sub">{t.texto}</p><form class="dados" id="pedir"><Campo id="email" rotulo={c.campo.email} tipo="email" completar="email" /><p role="alert"></p><p role="status" data-texto={t.enviado}></p><button class="botao" type="submit">{t.botao}</button></form><p class="outro"><a href="entrar.html">{t.voltar}</a></p></section>
+  <section data-tela="nova" hidden><h1>{t.tituloNova}</h1><p class="sub">{t.textoNova}</p><form class="dados" id="nova"><Campo id="senha" rotulo={c.campo.nova} tipo="password" completar="new-password" min={8} ajuda={c.campo.regra} /><p role="alert"></p><button class="botao" type="submit">{t.botaoNova}</button></form></section>
+</Balcao>
+<script>
+  import { $, abrir, formulario, mostrar } from '../scripts/sessao';
+  void abrir((S) => {
+    if (S.recuperando) mostrar('nova'); $('#pedir [role=alert]').textContent = S.aviso; const st = $('#pedir [role=status]');
+    formulario($<HTMLFormElement>('#pedir'), async (d) => { st.textContent = ''; await S.recuperar(d.email); st.textContent = st.dataset.texto!; });
+    formulario($<HTMLFormElement>('#nova'), async (d) => { await S.trocarSenha(d.senha); location.href = 'conta.html'; });
+  });
+</script>

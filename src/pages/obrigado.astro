@@ -1,0 +1,26 @@
+---
+import Balcao from '../componentes/Balcao.astro'; import { conta as c } from '../conteudo/conta'; const t = c.obrigado;
+---
+<Balcao t={t} caminho="obrigado" passo={2} canto={{ texto: t.conta, href: 'conta.html' }}>
+  <section data-tela="esperando" aria-live="polite"><h1>{t.esperando}</h1><p class="sub">{t.esperandoTexto}</p><p class="gira" aria-hidden="true"></p></section>
+  <section data-tela="demorou" hidden><h1 tabindex="-1">{t.demorou}</h1><p class="sub">{t.demorouTexto}</p><button class="botao" type="button" id="verificar">{t.verificar}</button></section>
+  <section data-tela="pronto" hidden><h1 tabindex="-1">{t.titulo}</h1>
+    <ol class="tarefas">{t.passos.map(([a, b]) => <li><h2>{a}</h2><p data-texto={b}>{b}</p></li>)}</ol><p role="alert" id="aviso"></p><button class="botao" type="button" id="baixar">{t.baixar}</button><p class="recado" id="fora" hidden>{t.celular}</p></section>
+</Balcao>
+<script>
+  import { $, abrir, agir, baixar, exigirLogin, mostrar, noWindows } from '../scripts/sessao';
+  void abrir(async (S) => {
+    if (exigirLogin(S, 'obrigado')) return;
+    // Quem libera é o aviso do meio de pagamento. Esta página só acompanha, por até 2 minutos.
+    const acompanhar = async () => {
+      mostrar('esperando');
+      for (const fim = Date.now() + 120000; Date.now() < fim; await new Promise((ok) => setTimeout(ok, 3000))) {
+        const eu = await S.api('/v1/conta').catch((e) => { if (!S.entrou()) location.replace('entrar.html?ir=obrigado'); if (e.codigo) throw e; return null; });
+        if (eu?.licenca?.situacao.estado !== 'ativa') continue;
+        const p = document.querySelector<HTMLElement>('.tarefas li:last-child p')!; p.textContent = p.dataset.texto!.replace('{email}', eu.perfil.email); $('#fora').hidden = noWindows(); mostrar('pronto'); $('[data-tela=pronto] h1').focus(); return;
+      }
+      mostrar('demorou'); $('[data-tela=demorou] h1').focus();
+    };
+    const b = $<HTMLButtonElement>('#baixar'); b.onclick = () => agir(b, $('#aviso'), () => baixar(S)); $('#verificar').onclick = () => void acompanhar(); await acompanhar();
+  });
+</script>

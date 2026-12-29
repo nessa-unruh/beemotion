@@ -1,0 +1,109 @@
+/* Componentes da interface do Beemotion. Dependem só das variáveis de marca.css: nenhuma cor escrita aqui.
+   Estados usam atributos nativos (disabled, aria-*), então o leitor de tela e o visual nunca divergem. */
+.bm { background: var(--fundo); color: var(--texto); font: 400 var(--t-2)/1.45 var(--fonte); }
+.bm *, .bm *::before, .bm *::after { box-sizing: border-box; }
+.bm :focus-visible { outline: 2px solid var(--acao); outline-offset: 2px; }
+.bm [hidden] { display: none !important; }
+.bm-num { font-variant-numeric: tabular-nums; }
+.bm-fraco { color: var(--fraco); }
+.bm-titulo { margin: 0; font-size: var(--t-4); font-weight: 600; line-height: 1.2; }
+
+/* Botão: padrão contornado, um único .acao por tela, .limpo para ações de apoio */
+.bm-botao { display: inline-flex; align-items: center; justify-content: center; gap: var(--e-2); min-height: var(--alvo); padding: 0 var(--e-4); border: 1px solid var(--borda); border-radius: var(--raio-botao); background: transparent; color: var(--texto); font: 500 var(--t-2)/1.2 var(--fonte); text-decoration: none; cursor: pointer; transition: background var(--rapido), border-color var(--rapido); }
+.bm-botao:hover { background: var(--elevado); }
+.bm-botao.acao { background: var(--acao); border-color: var(--acao); color: var(--acao-txt); font-weight: 600; }
+.bm-botao.acao:hover { background: var(--acao-sobre); border-color: var(--acao-sobre); }
+.bm-botao.acao:focus-visible { outline-color: var(--texto); }
+.bm-botao.limpo { border-color: transparent; }
+.bm-botao.icone { width: var(--alvo); padding: 0; }
+.bm-botao[aria-pressed=true] { background: var(--elevado); border-color: var(--acao); }
+.bm-botao:disabled { opacity: .45; cursor: not-allowed; }
+
+/* Campo: rótulo, valor e controle. .mudou marca valor diferente do original */
+.bm-campo { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: var(--e-1) var(--e-2); align-items: baseline; }
+.bm-campo > label { color: var(--fraco); }
+.bm-campo > output { font-variant-numeric: tabular-nums; }
+.bm-campo > :is(input, select, textarea, .bm-segmentos), .bm-campo > small { grid-column: 1 / -1; }
+.bm-campo > small { color: var(--fraco); font-size: var(--t-1); }
+.bm-campo.mudou > label::after { content: ' · alterado'; color: var(--acao); }
+.bm-campo.erro > small { color: var(--erro); }
+.bm-campo.erro > :is(input, select, textarea) { border-color: var(--erro); }
+.bm :is(input[type=text], input[type=search], input[type=number], select, textarea) { width: 100%; min-height: var(--alvo); padding: var(--e-2) var(--e-3); border: 1px solid var(--borda); border-radius: var(--raio-m); background: var(--sulco); color: var(--texto); font: inherit; }
+.bm textarea:not([type]) { min-height: 88px; resize: vertical; }
+.bm ::placeholder { color: var(--fraco); opacity: 1; }
+.bm input[type=range] { width: 100%; height: var(--alvo); margin: 0; accent-color: var(--acao); }
+.bm :is(input[type=checkbox], input[type=radio]) { width: 20px; height: 20px; margin: 0; accent-color: var(--acao); }
+.bm input[type=color] { width: 56px; height: var(--alvo); padding: 3px; border: 1px solid var(--borda); border-radius: var(--raio-p); background: var(--sulco); }
+
+/* Escolha curta (formato, duração): rádios nativos */
+.bm-segmentos { display: flex; flex-wrap: wrap; gap: var(--e-2); margin: 0; padding: 0; border: 0; }
+.bm-segmentos label { position: relative; display: inline-flex; align-items: center; min-height: var(--alvo); padding: 0 var(--e-3); border: 1px solid var(--borda); border-radius: var(--raio-botao); color: var(--texto); cursor: pointer; }
+.bm-segmentos input { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; cursor: pointer; }
+.bm-segmentos label:has(:checked) { background: var(--acao); border-color: var(--acao); color: var(--acao-txt); font-weight: 600; }
+.bm-segmentos label:has(:focus-visible) { outline: 2px solid var(--texto); outline-offset: 2px; }
+
+/* Escolha com prévia (estilo, desenho, paleta) */
+.bm-opcoes { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: var(--e-3); }
+.bm-opcao { position: relative; display: flex; flex-direction: column; gap: var(--e-2); padding: var(--e-2); border: 2px solid var(--linha); border-radius: var(--raio-g); background: var(--painel); cursor: pointer; }
+.bm-opcao:hover { border-color: var(--borda); }
+.bm-opcao:has(:checked) { border-color: var(--acao); }
+.bm-opcao:has(:focus-visible) { outline: 2px solid var(--texto); outline-offset: 2px; }
+.bm-opcao input { position: absolute; top: var(--e-4); right: var(--e-4); z-index: 1; }
+.bm-opcao .previa { aspect-ratio: 4 / 5; border-radius: var(--raio-m); background: var(--palco); overflow: hidden; }
+.bm-opcao .nome { padding: 0 var(--e-1) var(--e-1); font-weight: 500; }
+
+/* Cartão de cena do roteiro */
+.bm-cena { display: grid; gap: var(--e-3); padding: var(--e-4); border: 1px solid var(--linha); border-radius: var(--raio-g); background: var(--painel); }
+.bm-cena.mudou { border-color: var(--acao); }
+.bm-cena header { display: flex; align-items: center; gap: var(--e-2); }
+.bm-cena header .bm-fraco { margin-right: auto; }
+.bm-cena .fala { margin: 0; font-size: var(--t-3); line-height: 1.4; }
+.bm-cena dl { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: var(--e-1) var(--e-3); margin: 0; }
+.bm-cena dt { color: var(--fraco); } .bm-cena dd { margin: 0; }
+.bm-fila { display: flex; flex-wrap: wrap; gap: var(--e-2); align-items: center; }
+
+/* Situação: forma e texto, nunca só cor */
+.bm-situacao { display: inline-flex; align-items: center; gap: 6px; font-size: var(--t-1); font-weight: 500; white-space: nowrap; }
+.bm-situacao::before { content: ''; width: 10px; height: 10px; border: 2px solid currentColor; border-radius: 50%; }
+.bm-situacao.pendente { color: var(--fraco); }
+.bm-situacao.andamento { color: var(--info); } .bm-situacao.andamento::before { background: linear-gradient(90deg, currentColor 50%, transparent 50%); }
+.bm-situacao.pronta { color: var(--sucesso); } .bm-situacao.pronta::before { background: currentColor; }
+.bm-situacao.problema { color: var(--erro); } .bm-situacao.problema::before { border-radius: 0; transform: rotate(45deg) scale(.85); background: currentColor; }
+
+.bm-aviso { display: flex; gap: var(--e-3); align-items: center; padding: var(--e-3) var(--e-4); border: 1px solid var(--info); border-radius: var(--raio-m); background: var(--elevado); }
+.bm-aviso.erro { border-color: var(--erro); } .bm-aviso.sucesso { border-color: var(--sucesso); }
+.bm-aviso > :last-child:is(button, a) { margin-left: auto; flex: none; }
+
+.bm-abas { display: flex; border-bottom: 1px solid var(--linha); }
+.bm-abas button { flex: 1; min-height: 44px; border: 0; border-bottom: 3px solid transparent; background: none; color: var(--fraco); font: inherit; cursor: pointer; }
+.bm-abas button[aria-selected=true] { color: var(--texto); border-color: var(--acao); font-weight: 600; }
+
+.bm-progresso { width: 100%; height: 8px; border: 0; border-radius: var(--raio-p); background: var(--linha); overflow: hidden; appearance: none; }
+.bm-progresso::-webkit-progress-bar { background: var(--linha); }
+.bm-progresso::-webkit-progress-value { background: var(--acao); transition: width var(--medio) var(--curva); }
+
+.bm-soltar { display: grid; place-items: center; gap: var(--e-2); padding: var(--e-5); border: 2px dashed var(--borda); border-radius: var(--raio-g); background: var(--sulco); text-align: center; }
+.bm-soltar.sobre { border-color: var(--acao); border-style: solid; background: var(--elevado); }
+
+/* Linha do tempo: um bloco por trecho, posição por --de e --larg em % */
+.bm-trilhas { display: grid; gap: 6px; }
+.bm-trilha { display: grid; grid-template-columns: 56px minmax(0, 1fr); gap: var(--e-2); align-items: center; color: var(--fraco); font-size: var(--t-1); }
+.bm-trilha > div { position: relative; height: 28px; }
+.bm-trilha > .fina { height: 18px; }
+.bm-bloco { position: absolute; left: calc(var(--de) * 1%); width: calc(var(--larg) * 1% - 2px); height: 100%; padding: 0 var(--e-2); border: 0; border-radius: var(--raio-p); background: var(--trilha-cena); color: var(--texto); font: 500 var(--t-1)/1 var(--fonte); text-align: left; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+.bm-bloco[aria-current=true] { background: var(--acao); color: var(--acao-txt); }
+.bm-bloco.texto { background: var(--trilha-texto); } .bm-bloco.voz { background: var(--trilha-voz); }
+
+/* Nota presa a um ponto do quadro: posição por --x e --y em % */
+.bm-pino { position: absolute; left: calc(var(--x) * 1%); top: calc(var(--y) * 1%); display: grid; place-items: center; width: 28px; height: 28px; margin: -28px 0 0; padding: 0; border: 2px solid var(--acao-txt); border-radius: 50% 50% 50% 0; background: var(--acao); color: var(--acao-txt); font: 600 var(--t-1)/1 var(--fonte); cursor: pointer; }
+/* Cursor com nome (andamento, guia, replay). Só se move com evento real: seção 6.10 */
+.bm-cursor { position: absolute; left: 0; top: 0; display: inline-flex; padding: 4px 10px; border-radius: 0 var(--raio-m) var(--raio-m) var(--raio-m); background: var(--acao); color: var(--acao-txt); font-size: var(--t-1); font-weight: 600; transform: translate(var(--px, 0), var(--py, 0)); transition: transform 600ms var(--curva); pointer-events: none; }
+.bm-cursor.parado { background: var(--elevado); color: var(--texto); outline: 1px solid var(--borda); }
+@media (prefers-reduced-motion: reduce) { .bm-cursor { transition: none; } }
+
+/* Barra fixa do pedido único: "Copiar mudanças (N)" */
+.bm-pedido { position: sticky; bottom: 0; z-index: 3; display: flex; flex-wrap: wrap; align-items: center; gap: var(--e-3); padding: var(--e-3) var(--e-4); border-top: 1px solid var(--linha); background: var(--painel); }
+.bm-pedido > :first-child { margin-right: auto; }
+
+.bm-dialogo { width: min(560px, calc(100vw - 32px)); max-height: 92vh; margin: auto; padding: var(--e-5); border: 1px solid var(--linha); border-radius: var(--raio-g); background: var(--painel); color: var(--texto); font: 400 var(--t-2)/1.45 var(--fonte); box-shadow: var(--sombra); }
+.bm-dialogo::backdrop { background: rgb(0 0 0 / .6); }

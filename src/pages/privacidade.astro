@@ -1,0 +1,18 @@
+---
+import Base from '../componentes/Base.astro'; import { config } from '../config';
+---
+<Base aba="Privacidade | Beemotion" descricao="Quais dados o Beemotion usa, para quê e com quem eles são compartilhados." caminho="privacidade">
+  <article class="faixa texto">
+    <h1>Privacidade</h1>
+    <p>Esta página explica quais dados o Beemotion usa quando você cria a conta, compra e abre o aplicativo.</p>
+    <h2>O que coletamos</h2>
+    <p><strong>Na conta:</strong> seu nome, seu e-mail e sua senha, guardada de forma embaralhada. O serviço de login também registra o endereço IP e o navegador de cada entrada, por segurança.</p>
+    <p><strong>Na compra:</strong> seu CPF ou CNPJ, que segue direto para o Stripe e não fica no nosso banco de dados. O cartão é digitado na página do Stripe e não passa por nós. Guardamos o valor, a data e a situação do pagamento.</p>
+    <p><strong>No aplicativo:</strong> o nome do computador, a versão do sistema e do Beemotion, a data do último acesso e um código que identifica a máquina, sem o número de série dela.</p>
+    <h2>Para que usamos</h2><p>Para criar a sua conta, receber o pagamento, liberar o download e conferir o seu acesso ao aplicativo. Sem esses dados, não conseguimos entregar o que você comprou.</p>
+    <h2>Com quem compartilhamos</h2><p>Com o Supabase, que hospeda as contas e o banco de dados nos Estados Unidos, e com o Stripe, que processa os pagamentos. Não vendemos os seus dados.</p>
+    <h2>Por quanto tempo</h2><p>Os dados da conta ficam guardados enquanto ela existir. Os registros de pagamento ficam pelo prazo que a lei exige.</p>
+    <h2>Seus direitos</h2><p>Pela Lei Geral de Proteção de Dados, você pode pedir acesso, correção ou exclusão dos seus dados.{config.contato && <> Escreva para <a href={`mailto:${config.contato}`}>{config.contato}</a>.</>}</p>
+    <h2>Neste site</h2><p>O site não usa cookies nem ferramenta de medição. Quando você entra na conta, o seu navegador guarda o acesso até você sair.</p>
+  </article>
+</Base>

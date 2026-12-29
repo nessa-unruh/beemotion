@@ -1,0 +1,24 @@
+---
+import Balcao from '../componentes/Balcao.astro'; import Campo from '../componentes/Campo.astro'; import Falta from '../componentes/Falta.astro'; import { conta as c } from '../conteudo/conta'; const t = c.compra;
+---
+<Balcao t={t} caminho="compra" passo={1} painel canto={{ texto: c.sair, id: 'sair' }}>
+  <section data-tela="carregando"><p class="sub" role="status">{c.carregando}</p></section>
+  <section data-tela="compra" hidden><h1>{t.titulo}</h1><p class="recado" role="status" data-texto={t.cancelada}></p>
+    <div class="carrinho"><img src="icone.svg" alt="" width="64" height="64"><p><strong id="plano"></strong><span>{t.cobranca}</span></p><b class="preco-plano"></b><p class="total">{t.total}</p><b class="total preco-plano"></b></div>
+    <form class="dados" id="pagar"><p class="quem">{t.conta}: <strong id="quem"></strong></p><Campo id="doc" rotulo={t.doc} max={18} ajuda={t.docAjuda} /><p role="alert"></p><button class="botao" type="submit">{t.botao}</button></form><p class="outro">{t.onde}</p><Falta deps={['pagamento', 'juridico']} /></section>
+  <section data-tela="ja" hidden><h1>{t.ja}</h1><a class="botao" href="conta.html">{t.verConta}</a></section>
+  <section data-tela="fechado" hidden><h1>{t.fechado}</h1><a class="botao" href="conta.html">{t.verConta}</a></section>
+</Balcao>
+<script>
+  import { $, abrir, dinheiro, exigirLogin, formulario, mostrar } from '../scripts/sessao';
+  void abrir(async (S) => {
+    $('#sair').onclick = async () => { await S.sair(); location.href = 'index.html'; };
+    if (S.aviso && !S.entrou()) { location.replace('entrar.html?ir=compra&error=1'); return; } if (exigirLogin(S, 'compra')) return;
+    const [eu, { planos }] = await Promise.all([S.api('/v1/conta'), S.api('/v1/planos?pais=BR')]).catch((e) => { if (!S.entrou()) location.replace('entrar.html?ir=compra'); throw e; });
+    if (['ativa', 'pagamento_pendente'].includes(eu.licenca?.situacao.estado)) { mostrar('ja'); return; }
+    const p = planos.find((x: any) => x.tipo === 'unico'); if (!p) { mostrar('fechado'); return; }
+    $('#plano').textContent = p.nome; $('#quem').textContent = eu.perfil.email; document.querySelectorAll('.preco-plano').forEach((x) => (x.textContent = dinheiro(p.preco_centavos, p.moeda)));
+    const r = $('.recado'); if (new URLSearchParams(location.search).get('compra') === 'cancelada') r.textContent = r.dataset.texto!;
+    mostrar('compra'); formulario($<HTMLFormElement>('#pagar'), async (d) => { location.href = (await S.api('/v1/compras', { plano: p.codigo, cpf_cnpj: d.doc })).url; });
+  });
+</script>
