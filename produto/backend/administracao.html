@@ -32,10 +32,65 @@ nav { display: flex; flex-wrap: wrap; gap: 4px; margin-bottom: 24px } nav button
 .grade { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 16px } .numero { font-size: 28px; font-weight: 600; font-variant-numeric: tabular-nums }
 .qr { background: #fff; padding: 12px; border-radius: 10px; width: 204px } .qr img { display: block; width: 180px; height: 180px }
 @media (max-width: 480px) { dl { grid-template-columns: 1fr; gap: 0 } dd { margin-bottom: 10px } section { padding: 18px } }
+
+/* Administração: layout exclusivo, sem interferir na conta do cliente. */
+.admin-app { --fundo:#151412; --painel:#201f1c; --sulco:#171614; --linha:#34312a; --borda:#625e50; --fraco:#aaa69b; background:var(--fundo); font-size:14px }
+.admin-app .admin-topo { height:68px; padding:0 28px; background:#191815; }
+.admin-marca { display:flex; align-items:center; gap:10px; font-size:23px!important; font-weight:650; letter-spacing:-.7px }
+.marca-sinal { display:grid; place-items:center; width:36px; height:36px; border-radius:10px; color:#17130a; background:var(--acao); font-size:28px; line-height:1; font-weight:750; letter-spacing:-2px }
+.admin-label { margin-left:4px; padding:3px 8px; border:1px solid #4a4538; border-radius:6px; font-size:11px; color:var(--fraco); letter-spacing:.2px }
+.admin-app:not(.admin-autenticado) main { max-width:460px; padding-top:70px }
+.admin-app.admin-autenticado main { max-width:none; display:grid; grid-template-columns:236px minmax(0,1fr); padding:0; min-height:calc(100vh - 68px) }
+.admin-sidebar { display:flex; flex-direction:column; padding:24px 16px; border-right:1px solid var(--linha); background:#191815; min-width:0; }
+.admin-nav { display:flex; flex-direction:column; gap:4px; margin:0; }
+.nav-grupo { color:#8c887d; font-size:11px; text-transform:uppercase; letter-spacing:1.1px; margin:18px 12px 5px; font-weight:600 }
+.nav-grupo:first-child { margin-top:0 }
+.admin-nav button { min-height:43px; display:flex; align-items:center; gap:11px; padding:9px 12px; text-align:left; border-radius:8px; font-size:14px; font-weight:500; color:var(--fraco); }
+.admin-nav button:hover { background:#28251e; color:#fff }
+.admin-nav button[aria-current] { color:var(--acao); background:#30291a; border:1px solid #59491d; }
+.nav-icone { width:20px; text-align:center; font-size:19px; line-height:1 }
+.admin-perfil { margin-top:auto; padding:28px 4px 4px; display:flex; gap:10px; align-items:center; min-width:0 }
+.admin-perfil div { min-width:0; }
+.admin-perfil strong { display:block; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; font-size:12px; font-weight:500 }
+.admin-perfil small { display:block; color:var(--fraco); font-size:11px }
+.admin-avatar { display:grid; place-items:center; flex:none; width:34px; height:34px; border-radius:50%; background:#3a3222; color:var(--acao); font-weight:600 }
+.admin-area { min-width:0; }
+.admin-barra { display:flex; align-items:center; height:54px; border-bottom:1px solid var(--linha); padding:0 32px; color:var(--fraco); }
+.admin-conteudo { padding:30px 32px 64px; max-width:1540px; margin:auto; min-width:0; }
+.admin-titulo { display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:16px; margin-bottom:26px }
+.admin-titulo h1 { font-size:32px; margin-bottom:6px; letter-spacing:-.65px; text-align:left; }
+.admin-titulo p { margin:0; }
+.admin-app section { border:1px solid var(--linha); border-radius:12px; padding:22px; margin-bottom:18px }
+.admin-app h2 { font-size:17px; font-weight:550; }
+.admin-metricas { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:14px; margin-bottom:20px }
+.admin-metrica { min-width:0; padding:19px 18px; border:1px solid var(--linha); border-radius:12px; background:var(--painel); display:flex; flex-direction:column; gap:12px }
+.admin-metrica.destaque { border-color:#6b5525; background:#292519; }
+.admin-metrica .numero { font-size:33px; line-height:1; letter-spacing:-1px; }
+.admin-metrica small { font-size:12px; line-height:1.4; }
+.admin-dash-grid { display:grid; grid-template-columns:minmax(0,1.65fr) minmax(0,1fr); gap:18px }
+.admin-operacao { display:flex; align-items:center; justify-content:space-between; gap:10px; padding:16px 0; border-bottom:1px solid var(--linha); color:var(--fraco) }
+.admin-operacao:last-child { border-bottom:0 }
+.admin-operacao strong { color:var(--texto); font-size:20px; font-variant-numeric:tabular-nums }
+.admin-grafico-totais { display:flex; align-items:baseline; gap:10px; padding:10px 0 15px }
+.admin-grafico-totais span { font-size:30px; font-weight:600; }
+.admin-grafico { height:190px; display:flex; align-items:end; gap:3px; padding-top:8px; background:repeating-linear-gradient(to top, transparent 0,transparent calc(25% - 1px),var(--linha) calc(25% - 1px),var(--linha) 25%); border-bottom:1px solid var(--linha) }
+.admin-barra-grafico { flex:1; height:100%; display:flex; align-items:end; justify-content:center; }
+.admin-barra-grafico span { width:100%; max-width:30px; background:var(--acao); border-radius:4px 4px 0 0; }
+.admin-eixo { display:flex; justify-content:space-between; margin-top:8px; color:var(--fraco); font-size:12px; }
+.admin-vazio { min-height:140px; display:flex; align-items:center; justify-content:center; color:var(--fraco); text-align:center; padding:24px; }
+.admin-biblioteca .admin-vazio { min-height:340px; flex-direction:column; gap:10px; }
+.admin-biblioteca .admin-vazio h2 { color:var(--texto); margin:0 }
+.biblioteca-icone { font-size:44px; color:var(--acao); }
+.admin-status { padding:5px 9px; border:1px solid var(--linha); border-radius:6px; color:var(--fraco); font-size:12px }
+.admin-periodo { width:auto; margin:0; }
+.admin-app button.leve { border-color:var(--linha); }
+.admin-app button:disabled { cursor:not-allowed }
+@media(max-width:1050px) { .admin-metricas { grid-template-columns:repeat(2,minmax(0,1fr)) } .admin-dash-grid { grid-template-columns:1fr } }
+@media(max-width:720px) { .admin-app.admin-autenticado main { display:block } .admin-sidebar { padding:9px 12px; border-right:0; border-bottom:1px solid var(--linha) } .admin-nav { flex-direction:row; overflow:auto; gap:5px; } .admin-nav button { flex:none; } .nav-grupo,.admin-perfil { display:none } .admin-conteudo { padding:20px 15px 40px } .admin-barra { height:42px; padding:0 15px } .admin-app .admin-topo { padding:0 15px; height:60px } .admin-metrica { padding:14px; } .admin-metrica .numero { font-size:27px; } .admin-app section { padding:16px } }
 </style>
 </head>
-<body class="largo">
-<header><strong>Beemotion, administração</strong><button id="sair" class="leve" hidden>Sair</button></header>
+<body class="largo admin-app">
+<header class="admin-topo"><strong class="admin-marca"><span class="marca-sinal" aria-hidden="true">b.</span> beemotion<span class="admin-label">Admin</span></strong><button id="sair" class="leve" hidden>Sair</button></header>
 <main id="main"><p class="fraco">Carregando…</p></main>
 <script>// Endereço da API em produção (projeto BeeMotion no Supabase).
 // No ambiente local, o servidor entrega este arquivo já com o endereço certo.
@@ -233,6 +288,8 @@ var main = $("main");
 var S;
 var eu;
 var corpo;
+var abrirAba;
+var atualizacao = 0;
 var erroEm = (onde, e) => onde.replaceChildren(el("p", { role: "alert" }, e.message));
 var tabela = (colunas, linhas, vazio = "Nada por aqui ainda.") => !linhas.length ? el("p", { className: "fraco" }, vazio) : el(
   "div",
@@ -247,16 +304,6 @@ var tabela = (colunas, linhas, vazio = "Nada por aqui ainda.") => !linhas.length
 var campo = (rotulo, props) => el("label", {}, rotulo, el("input", props));
 var escolha = (rotulo, name, opcoes, valor) => el("label", {}, rotulo, el("select", { name }, ...opcoes.map(([v, t]) => el("option", { value: v, selected: v === valor }, t))));
 var motivo = () => campo("Motivo (fica registrado)", { name: "motivo", required: true, minLength: 3, maxLength: 500 });
-try {
-  S = await criarSessao(sessionStorage);
-  $("sair").addEventListener("click", async () => {
-    await S.sair();
-    location.reload();
-  });
-  S.entrou() ? await iniciar() : telaDeLogin(main, S, iniciar, { podeCriar: false, titulo: "Administração" });
-} catch (e) {
-  erroEm(main, e);
-}
 async function iniciar() {
   $("sair").hidden = false;
   try {
@@ -264,20 +311,42 @@ async function iniciar() {
   } catch (e) {
     return e.codigo === "duas_etapas_necessaria" ? duasEtapas() : erroEm(main, e);
   }
-  corpo = el("div", {});
-  const abas = { Resumo: resumo, Clientes: clientes, Planos: planos, Versões: versoes, Configurações: configuracoes, ...eu.papel === "dono" ? { "Lista de espera": espera } : {}, Registro: registro };
-  const nav = el("nav", {}, ...Object.entries(abas).map(([n, f]) => el("button", { onclick: () => abrir(n, f) }, n)));
-  const abrir = async (n, f) => {
-    for (const b of nav.children) b.textContent === n ? b.setAttribute("aria-current", "page") : b.removeAttribute("aria-current");
-    trocar(corpo, el("p", { className: "fraco" }, "Carregando…"));
+  document.body.classList.add("admin-autenticado");
+  corpo = el("div", { className: "admin-conteudo" });
+  const grupos = [
+    ["Principal", [["Visão geral", "◫", resumo], ["Analytics", "▥", analytics], ["Clientes", "◎", clientes]]],
+    ["Negócio", [["Planos e preços", "◇", planos], ["Biblioteca", "▤", biblioteca], ["Versões", "↑", versoes], ...eu.papel === "dono" ? [["Lista de espera", "✉︎", espera]] : []]],
+    ["Sistema", [["Configurações", "⚙︎", configuracoes], ["Registro de ações", "≡", registro]]]
+  ];
+  const botoes = /* @__PURE__ */ new Map();
+  const nav = el("nav", { className: "admin-nav", "aria-label": "Administração" });
+  for (const [grupo, abas] of grupos) {
+    nav.append(el("p", { className: "nav-grupo" }, grupo));
+    for (const [n, icone, f] of abas) {
+      const botao = el("button", { onclick: () => abrirAba(n, f) }, el("span", { className: "nav-icone", "aria-hidden": "true" }, icone), n);
+      botoes.set(n, botao);
+      nav.append(botao);
+    }
+  }
+  const titulo = el("span", { className: "admin-breadcrumb" }, "Visão geral");
+  const perfil = el("div", { className: "admin-perfil" }, el("span", { className: "admin-avatar" }, (eu.email || "A").slice(0, 1).toUpperCase()), el("div", {}, el("strong", {}, eu.email), el("small", {}, eu.papel === "dono" ? "Proprietário" : "Suporte")));
+  const sidebar = el("aside", { className: "admin-sidebar" }, nav, perfil);
+  const painel = el("div", { className: "admin-area" }, el("div", { className: "admin-barra" }, titulo), corpo);
+  abrirAba = async (n, f) => {
+    const id = ++atualizacao;
+    for (const [nome, botao] of botoes) nome === n ? botao.setAttribute("aria-current", "page") : botao.removeAttribute("aria-current");
+    titulo.textContent = n;
+    const area = el("div", { className: "admin-conteudo" }, el("p", { className: "fraco" }, "Carregando…"));
+    corpo.replaceWith(area);
+    corpo = area;
     try {
-      await f();
+      await f(area);
     } catch (e) {
-      erroEm(corpo, e);
+      if (id === atualizacao) erroEm(area, e);
     }
   };
-  trocar(main, nav, corpo);
-  await abrir("Resumo", resumo);
+  trocar(main, sidebar, painel);
+  await abrirAba("Visão geral", resumo);
 }
 async function duasEtapas() {
   const fatores = (await S.usuario()).factors ?? [];
@@ -302,16 +371,89 @@ async function duasEtapas() {
     f
   ));
 }
-async function resumo() {
-  const r = await S.api("/v1/admin/resumo");
-  const n = { "Contas": r.contas, "Licenças ativas": r.licencas_ativas, "Pagamentos pendentes": r.pagamentos_pendentes, "Computadores em 24 h": r.computadores_hoje, "Lista de espera": r.lista_de_espera, "E-mails na fila": r.emails_na_fila };
-  trocar(
-    corpo,
-    el("section", { className: "grade" }, ...Object.entries(n).map(([k, v]) => el("div", {}, el("div", { className: "numero" }, String(v)), el("div", { className: "fraco" }, k)))),
-    el("section", {}, el("h2", {}, "Contestações de pagamento"), tabela(["Recebida", "Cliente", "Pagamento"], r.contestacoes.map((c) => [data(c.recebido_em, true), c.usuario_id ? el("button", { className: "texto", onclick: () => cliente(c.usuario_id) }, c.email) : "", c.pagamento]), "Nenhuma contestação."))
+var num = (n) => n == null ? "—" : Number(n).toLocaleString("pt-BR");
+var tituloPagina = (titulo, subtitulo, acao) => el("div", { className: "admin-titulo" }, el("div", {}, el("h1", {}, titulo), subtitulo && el("p", { className: "fraco" }, subtitulo)), acao);
+var metrica = (nome, valor, nota, destaque = false) => el("article", { className: "admin-metrica" + (destaque ? " destaque" : "") }, el("span", { className: "fraco" }, nome), el("strong", { className: "numero" }, num(valor)), el("small", { className: "fraco" }, nota));
+var consultarAnalytics = async (dias) => {
+  try {
+    return await S.api(`/v1/admin/analytics?dias=${dias}`);
+  } catch (e) {
+    if (e.codigo === "nao_encontrado") return null;
+    throw e;
+  }
+};
+function grafico(a) {
+  if (!a) return el("div", { className: "admin-vazio" }, "Os dados de cadastro estarão disponíveis após atualizar a API.");
+  const max = Math.max(1, ...a.serie.map((d) => d.cadastros));
+  const barras = el(
+    "div",
+    { className: "admin-grafico", role: "img", "aria-label": `Cadastros por dia: ${a.serie.map((d) => d.dia + ": " + d.cadastros).join(", ")}` },
+    ...a.serie.map((d) => el("div", { className: "admin-barra-grafico", title: `${d.dia}: ${d.cadastros} cadastros` }, el("span", { style: `height:${d.cadastros / max * 100}%` })))
+  );
+  return el(
+    "div",
+    {},
+    el("div", { className: "admin-grafico-totais" }, el("span", {}, num(a.cadastros)), el("small", { className: "fraco" }, "novos cadastros")),
+    barras,
+    el("div", { className: "admin-eixo" }, el("span", {}, a.serie[0]?.dia.split("-").reverse().slice(0, 2).join("/") || ""), el("span", {}, a.serie.at(-1)?.dia.split("-").reverse().slice(0, 2).join("/") || ""))
   );
 }
-async function clientes() {
+async function resumo(area = corpo) {
+  const r = await S.api("/v1/admin/resumo");
+  const a = await consultarAnalytics(30).catch(() => null);
+  trocar(
+    area,
+    tituloPagina("Visão geral", "Acompanhe o desempenho do Beemotion.", el("button", { className: "leve", onclick: () => abrirAba("Visão geral", resumo) }, "Atualizar")),
+    el("div", { className: "admin-metricas" }, metrica("Contas", r.contas, "Perfis registrados", true), metrica("Novos cadastros", a?.cadastros, "Últimos 30 dias"), metrica("Licenças ativas", r.licencas_ativas, "Em vigor agora"), metrica("Pagamentos pendentes", r.pagamentos_pendentes, "Requerem atenção")),
+    el(
+      "div",
+      { className: "admin-dash-grid" },
+      el("section", {}, el("div", { className: "linha entre" }, el("h2", {}, "Crescimento de cadastros"), el("button", { className: "texto", onclick: () => abrirAba("Analytics", analytics) }, "Ver analytics")), grafico(a)),
+      el("section", {}, el("h2", {}, "Operação"), ...[["Computadores nas últimas 24h", r.computadores_hoje], ["Lista de espera", r.lista_de_espera], ["E-mails na fila", r.emails_na_fila]].map(([nome, valor]) => el("div", { className: "admin-operacao" }, nome, el("strong", {}, num(valor)))))
+    ),
+    el("section", {}, el("h2", {}, "Contestações de pagamento"), tabela(["Recebida", "Cliente", "Pagamento"], r.contestacoes.map((c) => [data(c.recebido_em, true), c.usuario_id ? el("button", { className: "texto", onclick: () => abrirAba("Clientes", () => cliente(c.usuario_id)) }, c.email) : "", c.pagamento]), "Nenhuma contestação."))
+  );
+}
+async function analytics(area = corpo) {
+  let dias = 30, pedido = 0;
+  const dados = el("div", {});
+  const filtro = el("select", { "aria-label": "Período", className: "admin-periodo" }, ...[7, 30, 90].map((n) => el("option", { value: String(n), selected: n === dias }, `Últimos ${n} dias`)));
+  const carregar = async () => {
+    const id = ++pedido;
+    try {
+      const a = await consultarAnalytics(dias);
+      if (pedido !== id) return;
+      trocar(
+        dados,
+        el("div", { className: "admin-metricas" }, metrica("Visitantes únicos", null, "Coleta não conectada"), metrica("Visualizações", null, "Coleta não conectada"), metrica("Novos cadastros", a?.cadastros, `Últimos ${dias} dias`, true), metrica("Conversão", null, "Aguardando dados de tráfego")),
+        el("section", {}, el("h2", {}, "Novos cadastros por dia"), grafico(a)),
+        el("div", { className: "admin-dash-grid" }, el("section", {}, el("h2", {}, "Origem dos acessos"), el("div", { className: "admin-vazio" }, "Aguardando integração de tráfego da página.")), el("section", {}, el("h2", {}, "Funil de conversão"), el("div", { className: "admin-vazio" }, "Aguardando dados de visitas e eventos de conversão.")))
+      );
+    } catch (e) {
+      if (pedido === id) erroEm(dados, e);
+    }
+  };
+  filtro.addEventListener("change", () => {
+    dias = Number(filtro.value);
+    carregar();
+  });
+  trocar(area, tituloPagina("Analytics", "Tráfego, cadastros e crescimento.", filtro), dados);
+  await carregar();
+}
+async function biblioteca(area = corpo) {
+  trocar(
+    area,
+    tituloPagina("Biblioteca", "Organize os vídeos e modelos do Beemotion.", el("button", { disabled: true }, "Adicionar vídeo")),
+    el("div", { className: "admin-metricas" }, metrica("Vídeos", null, "Acervo não conectado"), metrica("Modelos", null, "Acervo não conectado"), metrica("Estilos", null, "Acervo não conectado"), metrica("Publicados", null, "Acervo não conectado")),
+    el(
+      "section",
+      { className: "admin-biblioteca" },
+      el("div", { className: "linha entre" }, el("h2", {}, "Acervo de referências"), el("span", { className: "admin-status" }, "Em preparação")),
+      el("div", { className: "admin-vazio" }, el("span", { className: "biblioteca-icone", "aria-hidden": "true" }, "▤"), el("h2", {}, "Sua biblioteca começa aqui"), el("p", {}, "A gestão de vídeos, estilos e modelos será conectada em uma próxima etapa."))
+    )
+  );
+}
+async function clientes(areaAba = corpo) {
   const lista = el("div", {});
   const buscar = async (busca) => {
     const { clientes: clientes2 } = await S.api(`/v1/admin/clientes?busca=${encodeURIComponent(busca)}`);
@@ -319,15 +461,15 @@ async function clientes() {
   };
   const f = el("form", {}, campo("Buscar por e-mail ou nome", { name: "busca", type: "search", maxLength: 100 }), el("button", {}, "Buscar"));
   formulario(f, (d) => buscar(d.busca));
-  trocar(corpo, el("section", {}, f), el("section", {}, lista));
+  trocar(areaAba, el("section", {}, f), el("section", {}, lista));
   await buscar("");
 }
-async function cliente(id, aviso = "") {
+async function cliente(id, aviso = "", areaCliente = corpo) {
   let c;
   try {
     c = await S.api(`/v1/admin/clientes/${id}`);
   } catch (e) {
-    return erroEm(corpo, e);
+    return erroEm(areaCliente, e);
   }
   const l = c.licenca, s = l?.situacao;
   const acoes = [
@@ -346,11 +488,11 @@ async function cliente(id, aviso = "") {
   formulario(f, async (d) => {
     for (const k of ["quantidade", "dias"]) if (k in d) d[k] = Number(d[k]);
     await S.api(`/v1/admin/clientes/${id}/acoes`, d);
-    await cliente(id, "Feito e registrado.");
+    await cliente(id, "Feito e registrado.", areaCliente);
   });
   trocar(
-    corpo,
-    el("button", { className: "texto", onclick: clientes }, "Voltar aos clientes"),
+    areaCliente,
+    el("button", { className: "texto", onclick: () => clientes(areaCliente) }, "Voltar aos clientes"),
     el("h1", {}, c.perfil.email),
     el("p", { role: "status" }, aviso),
     el("section", {}, el("h2", {}, "Licença"), s ? el("dl", {}, ...[["Situação", s.bloqueada ? "bloqueada" : s.estado.replace("_", " ")], ["Plano", l.plano ?? "cortesia"], ["Válida até", data(s.valida_ate, true) || "sem vencimento"], ["Trocas no mês", `${l.trocas.usadas} de ${l.trocas.limite}`], ["Créditos", `${c.creditos.saldo} (${c.creditos.reservado} reservados)`]].flatMap(([k, v]) => [el("dt", {}, k), el("dd", {}, v)])) : el("p", {}, `Sem licença. Créditos: ${c.creditos.saldo}.`)),
@@ -361,7 +503,7 @@ async function cliente(id, aviso = "") {
     el("section", {}, el("h2", {}, "Ações da administração"), tabela(["Data", "Quem", "Ação", "Motivo"], c.acoes.map((a) => [data(a.criado_em, true), a.admin, a.acao.replaceAll("_", " "), a.motivo])))
   );
 }
-async function planos() {
+async function planos(areaAba = corpo) {
   const { planos: lista } = await S.api("/v1/admin/planos");
   const area = el("div", {});
   const editar = (p) => {
@@ -389,9 +531,9 @@ async function planos() {
     trocar(area, el("section", {}, el("h2", {}, p ? `Editar ${p.codigo}` : "Novo plano"), f));
     area.scrollIntoView({ behavior: "smooth" });
   };
-  trocar(corpo, el("section", {}, tabela(["Código", "Nome", "Preço", "Cobrança", "À venda", ""], lista.map((p) => [p.codigo, p.nome, dinheiro(p.preco_centavos, p.moeda), { mes: "mensal", ano: "anual" }[p.intervalo] ?? "uma vez", p.ativo ? "sim" : "não", eu.papel === "dono" ? el("button", { className: "leve", onclick: () => editar(p) }, "Editar") : ""])), eu.papel === "dono" && el("button", { style: "margin-top:16px", onclick: () => editar(null) }, "Novo plano")), area);
+  trocar(areaAba, el("section", {}, tabela(["Código", "Nome", "Preço", "Cobrança", "À venda", ""], lista.map((p) => [p.codigo, p.nome, dinheiro(p.preco_centavos, p.moeda), { mes: "mensal", ano: "anual" }[p.intervalo] ?? "uma vez", p.ativo ? "sim" : "não", eu.papel === "dono" ? el("button", { className: "leve", onclick: () => editar(p) }, "Editar") : ""])), eu.papel === "dono" && el("button", { style: "margin-top:16px", onclick: () => editar(null) }, "Novo plano")), area);
 }
-async function versoes() {
+async function versoes(areaAba = corpo) {
   const { versoes: lista } = await S.api("/v1/admin/versoes");
   const alerta = el("p", { role: "alert" });
   const publicar = (v) => async () => {
@@ -413,11 +555,11 @@ async function versoes() {
     await S.api("/v1/admin/versoes", { ...j, arquivo: d.arquivo.trim(), notas: d.notas, motivo: d.motivo });
     await versoes();
   });
-  trocar(corpo, el("section", {}, tabela(["Versão", "Tamanho", "Publicada", "Notas", ""], lista.map((v) => [v.numero, `${(v.tamanho / 1048576).toFixed(1)} MB`, data(v.publicada_em, true) || "não", v.notas, eu.papel === "dono" ? el("button", { className: "leve", onclick: publicar(v) }, v.publicada_em ? "Retirar" : "Publicar") : ""]), "Nenhuma versão cadastrada."), alerta), eu.papel === "dono" && el("section", {}, el("h2", {}, "Cadastrar versão"), f));
+  trocar(areaAba, el("section", {}, tabela(["Versão", "Tamanho", "Publicada", "Notas", ""], lista.map((v) => [v.numero, `${(v.tamanho / 1048576).toFixed(1)} MB`, data(v.publicada_em, true) || "não", v.notas, eu.papel === "dono" ? el("button", { className: "leve", onclick: publicar(v) }, v.publicada_em ? "Retirar" : "Publicar") : ""]), "Nenhuma versão cadastrada."), alerta), eu.papel === "dono" && el("section", {}, el("h2", {}, "Cadastrar versão"), f));
 }
-async function configuracoes() {
+async function configuracoes(areaAba = corpo) {
   const { configuracoes: lista } = await S.api("/v1/admin/configuracoes");
-  trocar(corpo, ...lista.map((c) => {
+  trocar(areaAba, ...lista.map((c) => {
     const f = el("form", {}, campo(c.descricao, { name: "valor", value: String(c.valor), required: true, readOnly: eu.papel !== "dono" }), eu.papel === "dono" && motivo(), eu.papel === "dono" && el("button", {}, "Salvar"));
     const ok = el("p", { role: "status" });
     formulario(f, async (d) => {
@@ -428,7 +570,7 @@ async function configuracoes() {
     return el("section", {}, el("h2", {}, c.chave.replaceAll("_", " ")), f, ok);
   }));
 }
-async function espera() {
+async function espera(areaAba = corpo) {
   const { pessoas } = await S.api("/v1/admin/lista-de-espera");
   const celula = (v) => `"${String(v).replace(/^([=+\-@\t])/, "'$1").replaceAll('"', '""')}"`;
   const csv = () => {
@@ -437,11 +579,21 @@ async function espera() {
     a.click();
     URL.revokeObjectURL(a.href);
   };
-  trocar(corpo, el("section", {}, el("div", { className: "linha entre" }, el("h2", {}, `${pessoas.length} pessoas`), pessoas.length > 0 && el("button", { className: "leve", onclick: csv }, "Baixar CSV")), tabela(["E-mail", "Data", "Paga o Claude", "Computador", "Idioma"], pessoas.slice(0, 200).map((p) => [p.email, data(p.consentimento_em, true), p.paga_claude, p.computador, p.idioma]))));
+  trocar(areaAba, el("section", {}, el("div", { className: "linha entre" }, el("h2", {}, `${pessoas.length} pessoas`), pessoas.length > 0 && el("button", { className: "leve", onclick: csv }, "Baixar CSV")), tabela(["E-mail", "Data", "Paga o Claude", "Computador", "Idioma"], pessoas.slice(0, 200).map((p) => [p.email, data(p.consentimento_em, true), p.paga_claude, p.computador, p.idioma]))));
 }
-async function registro() {
+async function registro(areaAba = corpo) {
   const { acoes } = await S.api("/v1/admin/acoes");
-  trocar(corpo, el("section", {}, tabela(["Data", "Quem", "Ação", "Cliente", "Motivo", "Detalhes"], acoes.map((a) => [data(a.criado_em, true), a.admin, a.acao.replaceAll("_", " "), a.cliente, a.motivo, JSON.stringify(a.detalhes)]))));
+  trocar(areaAba, el("section", {}, tabela(["Data", "Quem", "Ação", "Cliente", "Motivo", "Detalhes"], acoes.map((a) => [data(a.criado_em, true), a.admin, a.acao.replaceAll("_", " "), a.cliente, a.motivo, JSON.stringify(a.detalhes)]))));
+}
+try {
+  S = await criarSessao(sessionStorage);
+  $("sair").addEventListener("click", async () => {
+    await S.sair();
+    location.reload();
+  });
+  S.entrou() ? await iniciar() : telaDeLogin(main, S, iniciar, { podeCriar: false, titulo: "Administração" });
+} catch (e) {
+  erroEm(main, e);
 }
 </script>
 </body>

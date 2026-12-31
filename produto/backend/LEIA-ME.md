@@ -63,3 +63,9 @@ npm run teste     # 27 testes
 - **Um computador por licença** é garantido por índice único no banco, não só pelo código.
 - **Sem segredo no aplicativo:** ele leva só o endereço da API e duas chaves públicas.
 - As versões das bibliotecas são fixas e têm mais de um dia de publicadas.
+
+## Administração — etapa 1 (29/12/2026)
+
+Nova navegação lateral responsiva, resumo operacional e Analytics com cadastros por dia (7, 30, 90 dias). A Biblioteca tem tela própria, sem integração nem ações de gestão nesta versão. As rotas anteriores de clientes, planos, versões, configurações, lista de espera e registro permanecem. A interface não inventa dados de visitas, origem ou conversão: esses indicadores aguardam a integração de tráfego e eventos da página de vendas.
+
+Para testar: `npm ci`, `npm run local`, abra `http://127.0.0.1:8787/site/admin.html` com a conta administrativa local indicada no terminal. Para publicar os novos cadastros no painel real, atualizar a Edge Function da API no Supabase e disponibilizar o HTML; nenhuma mudança no banco real é necessária para a consulta de cadastros.

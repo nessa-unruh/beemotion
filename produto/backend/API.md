@@ -246,3 +246,7 @@ Estilos novos e geração exigem login **e** `X-Licenca`. O servidor confere a a
 ## 9. Administração
 
 Prefixo `/v1/admin`, só para quem está na tabela `administradores` e, em produção, com verificação em duas etapas. Toda alteração exige `motivo` e fica registrada. Usado pela página `site/admin.html`.
+
+### Analytics administrativo
+
+`GET /v1/admin/analytics?dias=30` aceita 7, 30 ou 90 dias corridos, incluindo o dia atual, no fuso de Brasília (`America/Sao_Paulo`). Retorna `{ dias, fuso, cadastros, serie: [{ dia, cadastros }], trafego: null }`. Cadastros são contas criadas em `auth.users`, mesmo sem primeiro acesso à API; contas administrativas são excluídas. Dias sem cadastro retornam zero. Sujeito às mesmas permissões e autenticação em duas etapas das demais rotas administrativas. Tráfego é nulo até a conexão da coleta de visitas; não representa zero visitantes.

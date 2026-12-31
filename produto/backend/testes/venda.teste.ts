@@ -170,3 +170,25 @@ test('banco: cada pessoa lê só o que é dela, não escreve nada e não vê dad
   // Nenhuma tabela pública pode ficar sem RLS.
   assert.deepEqual([...(await l.sql`select relname from pg_class where relnamespace = 'public'::regnamespace and relkind = 'r' and not relrowsecurity`)], [])
 })
+
+test('analytics: cadastros do auth, períodos, proteção administrativa e ausência de tráfego', async () => {
+  const admin = await dono()
+  const c = await criarConta(l)
+  const semPerfil = await chamar(l, '/auth/v1/signup', { json: { email: 'analytics-sem-perfil@teste.local', password: 'senha-de-teste' } })
+  assert.equal(semPerfil.status, 200)
+  const id = semPerfil.corpo.user.id
+  assert.equal((await l.sql`select id from public.perfis where id = ${id}`).length, 0)
+  await l.sql`update auth.users set created_at = now() - interval '10 days' where id = ${id}`
+  assert.equal((await chamar(l, '/v1/admin/analytics', { token: c.token })).status, 403)
+  assert.equal((await chamar(l, '/v1/admin/analytics')).status, 401)
+  assert.equal((await chamar(l, '/v1/admin/analytics?dias=100', { token: admin.token })).status, 422)
+  const sete = await chamar(l, '/v1/admin/analytics?dias=7', { token: admin.token })
+  const trinta = await chamar(l, '/v1/admin/analytics?dias=30', { token: admin.token })
+  assert.equal(sete.status, 200)
+  assert.equal(trinta.status, 200)
+  assert.equal(sete.corpo.serie.length, 7)
+  assert.equal(trinta.corpo.serie.length, 30)
+  assert.equal(trinta.corpo.cadastros, sete.corpo.cadastros + 1)
+  assert.equal(trinta.corpo.trafego, null)
+  assert.equal(trinta.corpo.serie.reduce((s: number, d: { cadastros: number }) => s + d.cadastros, 0), trinta.corpo.cadastros)
+})

@@ -76,6 +76,23 @@ export function rotasAdmin({ sql, cfg, provedor }: Deps) {
     return c.json({ ...n, contestacoes })
   })
 
+  // Calendário em Brasília e cadastros no Auth (inclusive antes do primeiro login).
+  r.get('/analytics', async (c) => {
+    const dias = z.coerce.number().int().refine((n) => [7, 30, 90].includes(n)).parse(c.req.query('dias') ?? '30')
+    const serie = await sql`with calendario as (
+      select generate_series((now() at time zone 'America/Sao_Paulo')::date - (${dias}::int - 1),
+        (now() at time zone 'America/Sao_Paulo')::date, '1 day'::interval)::date as dia
+    ), novos as (
+      select (created_at at time zone 'America/Sao_Paulo')::date as dia, count(*)::int as total
+      from auth.users where created_at >= ((now() at time zone 'America/Sao_Paulo')::date - (${dias}::int - 1))::timestamp at time zone 'America/Sao_Paulo'
+      and not exists (select 1 from interno.administradores a where a.usuario_id = auth.users.id)
+      group by 1
+    )
+    select to_char(calendario.dia, 'YYYY-MM-DD') as dia, coalesce(novos.total, 0)::int as cadastros
+    from calendario left join novos using(dia) order by calendario.dia`
+    return c.json({ dias, fuso: 'America/Sao_Paulo', cadastros: serie.reduce((s, d) => s + Number(d.cadastros), 0), serie, trafego: null })
+  })
+
   r.get('/clientes', async (c) => {
     const busca = (c.req.query('busca') ?? '').trim().slice(0, 100)
     const filtro = `%${busca.replace(/[\\%_]/g, (m) => '\\' + m)}%`
