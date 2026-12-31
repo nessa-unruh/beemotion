@@ -82,9 +82,9 @@ test('pacote de créditos: só credita quando o Pix é confirmado', async () => 
 
 test('preço à venda precisa ser igual ao da Stripe', async () => {
   const adm = await criarConta(l); await l.sql`insert into interno.administradores values (${adm.id}, 'dono')`
-  const p = { nome: 'Mensal', tipo: 'assinatura', intervalo: 'mes', moeda: 'BRL', preco_centavos: 2700, creditos: 0, meses_atualizacao: null, id_externo: 'price_m2', ativo: true, ordem: 1, motivo: 'teste' }
-  const salvar = () => chamar(l, '/v1/admin/planos/mensal-2', { token: adm.token, metodo: 'PUT', json: p })
-  respostas = { 'GET /v1/prices/price_m2': { active: true, unit_amount: 2500, currency: 'brl', recurring: { interval: 'month', interval_count: 1 } } }
+  const p = { nome: 'Vitalícia', tipo: 'unico', intervalo: null, moeda: 'BRL', preco_centavos: 2700, creditos: 0, meses_atualizacao: null, id_externo: 'price_m2', ativo: true, ordem: 1, motivo: 'teste' }
+  const salvar = () => chamar(l, '/v1/admin/planos/vitalicia-2', { token: adm.token, metodo: 'PUT', json: p })
+  respostas = { 'GET /v1/prices/price_m2': { active: true, unit_amount: 2500, currency: 'brl', recurring: null } }
   assert.equal((await salvar()).status, 422)
   p.preco_centavos = 2500; assert.equal((await salvar()).status, 200)
 })

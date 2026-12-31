@@ -2,7 +2,7 @@ import { Hono } from 'hono'
 import { z } from 'zod'
 import { type Contexto, type Deps, corpo } from './app.ts'
 import { type Tx, lerAjustes } from './banco.ts'
-import { ajustar, lerCarteira } from './creditos.ts'
+import { ajustar, creditar, lerCarteira } from './creditos.ts'
 import { Erro } from './erros.ts'
 import { type Licenca, desativar, lerLicenca, lerTrocas, situacaoDe } from './licenca.ts'
 import { type Plano } from './pagamentos.ts'
@@ -14,9 +14,8 @@ const inteiro = (min: number, max: number) => z.number().int().min(min).max(max)
 const numeroVersao = z.string().regex(/^\d{1,5}\.\d{1,5}\.\d{1,5}$/)
 
 const LIMITES_CONFIG: Record<string, z.ZodType> = {
-  trocas_por_mes: inteiro(0, 31), carencia_dias: inteiro(0, 60), prazo_exportar_dias: inteiro(0, 90), licenca_minutos: inteiro(5, 1440),
-  renovar_a_cada_s: inteiro(60, 3600), tolerancia_sem_internet_s: inteiro(0, 86400), versao_minima: numeroVersao,
-  reserva_minutos: inteiro(1, 120), creditos_cortesia: inteiro(0, 1000),
+  trocas_por_mes: inteiro(0, 31), carencia_dias: inteiro(0, 60), prazo_exportar_dias: inteiro(0, 90), versao_minima: numeroVersao,
+  reserva_minutos: inteiro(1, 120),
 }
 
 const esquemaAcao = z.discriminatedUnion('acao', [
@@ -25,7 +24,9 @@ const esquemaAcao = z.discriminatedUnion('acao', [
   z.object({ acao: z.literal('bloquear'), motivo }),
   z.object({ acao: z.literal('desbloquear'), motivo }),
   z.object({ acao: z.literal('ajustar_creditos'), motivo, quantidade: inteiro(-100000, 100000).refine((n) => n !== 0) }),
-  z.object({ acao: z.literal('licenca_cortesia'), motivo, dias: inteiro(1, 3650) }),
+  z.object({ acao: z.literal('creditos_cortesia'), motivo, quantidade: inteiro(1, 100000) }),
+  // null significa acesso vitalício; um número significa uma licença temporária.
+  z.object({ acao: z.literal('licenca_cortesia'), motivo, dias: inteiro(1, 3650).nullable() }),
 ])
 // O papel "suporte" só faz o que resolve atendimento e não mexe em dinheiro nem em acesso.
 const DO_SUPORTE = ['liberar_computador', 'troca_extra']
@@ -130,12 +131,17 @@ export function rotasAdmin({ sql, cfg, provedor }: Deps) {
       if (!perfil) throw new Erro(404, 'nao_encontrado', 'Cliente não encontrado.')
       const [lic] = await tx<Licenca[]>`select * from public.licencas where usuario_id = ${id} for update`
       if (p.acao === 'ajustar_creditos') await ajustar(tx, id, p.quantidade, `Ajuste do suporte: ${p.motivo}`)
+      else if (p.acao === 'creditos_cortesia') await creditar(tx, id, 'cortesia', p.quantidade, `Cortesia administrativa: ${p.motivo}`, `admin:${crypto.randomUUID()}`)
       else if (p.acao === 'licenca_cortesia') {
         const [viva] = await tx`select 1 from public.assinaturas where usuario_id = ${id} and status in ('ativa', 'pendente')`
-        if (viva || (lic?.estado === 'ativa' && !lic.valida_ate)) throw new Erro(409, 'ja_tem_licenca', 'Este cliente já tem uma licença paga em andamento.')
-        await tx`insert into public.licencas (usuario_id, estado, valida_ate) values (${id}, 'ativa', now() + make_interval(days => ${p.dias}))
+        if (viva) throw new Erro(409, 'ja_tem_licenca', 'Este cliente já tem uma assinatura em andamento.')
+        const [concedida] = await tx`insert into public.licencas (usuario_id, estado, valida_ate)
+          values (${id}, 'ativa', now() + make_interval(days => ${p.dias}::int))
           on conflict (usuario_id) do update set estado = 'ativa', estado_desde = now(), valida_ate = excluded.valida_ate, plano_codigo = null,
-            assinatura_id = null, atualizacoes_ate = null, cancelamento_agendado = false, atualizado_em = now()`
+            assinatura_id = null, atualizacoes_ate = null, cancelamento_agendado = false, atualizado_em = now()
+          where not (public.licencas.estado = 'ativa' and (public.licencas.valida_ate is null or public.licencas.plano_codigo is not null))
+          returning id`
+        if (!concedida) throw new Erro(409, 'ja_tem_licenca', 'Este cliente já tem uma licença paga ou vitalícia ativa.')
       } else {
         if (!lic) throw new Erro(409, 'sem_licenca', 'Este cliente não tem licença.')
         if (p.acao === 'liberar_computador' && !(await desativar(tx, lic.id, 'suporte'))) throw new Erro(409, 'sem_computador', 'Não há computador ativo.')
@@ -149,7 +155,7 @@ export function rotasAdmin({ sql, cfg, provedor }: Deps) {
     return c.json({ ok: true })
   })
 
-  r.get('/configuracoes', async (c) => c.json({ configuracoes: await sql`select * from interno.configuracoes order by chave` }))
+  r.get('/configuracoes', async (c) => c.json({ configuracoes: await sql`select * from interno.configuracoes where chave not in ('licenca_minutos', 'renovar_a_cada_s', 'tolerancia_sem_internet_s', 'creditos_cortesia') order by chave` }))
   r.put('/configuracoes/:chave', async (c) => {
     soDono(c.get('papel'))
     const chave = c.req.param('chave')
@@ -170,6 +176,7 @@ export function rotasAdmin({ sql, cfg, provedor }: Deps) {
     soDono(c.get('papel'))
     const codigo = z.string().regex(/^[a-z0-9-]{2,60}$/).parse(c.req.param('codigo'))
     const { motivo, ...p } = await corpo(c, esquemaPlano)
+    if (p.ativo && p.tipo === 'assinatura') throw new Erro(422, 'dados_invalidos', 'Novas licenças do Beemotion são vitalícias, com pagamento único.')
     if (p.ativo && !provedor) throw new Erro(503, 'indisponivel', 'O pagamento está desligado. Cadastre o plano como inativo.')
     const problema = p.ativo ? await provedor!.conferirPreco({ codigo, ...p } as Plano) : null
     if (problema) throw new Erro(422, 'dados_invalidos', problema, { campos: ['id_externo'] })

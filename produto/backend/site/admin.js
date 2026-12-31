@@ -116,7 +116,7 @@ async function clientes(areaAba = corpo) {
   const lista = el('div', {})
   const buscar = async (busca) => {
     const { clientes } = await S.api(`/v1/admin/clientes?busca=${encodeURIComponent(busca)}`)
-    por(lista, tabela(['Cliente', 'Nome', 'Licença', 'Válida até', 'Computador', 'Conta criada'], clientes.map((c) => [el('button', { className: 'texto', onclick: () => cliente(c.id) }, c.email), c.nome, c.bloqueada_em ? 'bloqueada' : c.estado?.replace('_', ' ') ?? 'sem licença', data(c.valida_ate, true), c.computador, data(c.criado_em, true)]), 'Nenhum cliente encontrado.'))
+    por(lista, tabela(['Cliente', 'Nome', 'Licença', 'Válida até', 'Computador', 'Conta criada'], clientes.map((c) => [el('button', { className: 'texto', onclick: () => cliente(c.id) }, c.email), c.nome, c.bloqueada_em ? 'bloqueada' : c.estado?.replace('_', ' ') ?? 'sem licença', c.estado && c.valida_ate == null ? 'Sem vencimento' : data(c.valida_ate, true), c.computador, data(c.criado_em, true)]), 'Nenhum cliente encontrado.'))
   }
   const f = el('form', {}, campo('Buscar por e-mail ou nome', { name: 'busca', type: 'search', maxLength: 100 }), el('button', {}, 'Buscar'))
   formulario(f, (d) => buscar(d.busca))
@@ -130,16 +130,27 @@ async function cliente(id, aviso = '', areaCliente = corpo) {
   const l = c.licenca, s = l?.situacao
   const acoes = [
     ...(l ? [['liberar_computador', 'Liberar computador'], ['troca_extra', 'Dar uma troca extra neste mês']] : []),
-    ...(eu.papel === 'dono' ? [...(l ? [s.bloqueada ? ['desbloquear', 'Desbloquear licença'] : ['bloquear', 'Bloquear licença']] : []), ['ajustar_creditos', 'Ajustar créditos'], ['licenca_cortesia', 'Dar licença de cortesia']] : []),
+    ...(eu.papel === 'dono' ? [...(l ? [s.bloqueada ? ['desbloquear', 'Desbloquear licença'] : ['bloquear', 'Bloquear licença']] : []), ['creditos_cortesia', 'Conceder créditos de cortesia'], ['ajustar_creditos', 'Ajustar saldo de créditos'], ['licenca_cortesia', 'Conceder licença de cortesia']] : []),
   ]
   const extra = el('div', {})
   const sel = escolha('Ação', 'acao', acoes)
-  const trocar = () => { const a = sel.querySelector('select').value; por(extra, ...(a === 'ajustar_creditos' ? [campo('Quantidade (negativo retira)', { name: 'quantidade', type: 'number', required: true })] : a === 'licenca_cortesia' ? [campo('Dias', { name: 'dias', type: 'number', min: 1, max: 3650, value: 30, required: true })] : [])) }
+  const trocar = () => {
+    const a = sel.querySelector('select').value
+    if (a === 'licenca_cortesia') {
+      const prazo = escolha('Tipo de cortesia', 'prazo', [['vitalicia', 'Vitalícia (sem vencimento)'], ['temporaria', 'Temporária']], 'vitalicia')
+      const dias = el('div', {})
+      const atualizarPrazo = () => por(dias, ...(prazo.querySelector('select').value === 'temporaria' ? [campo('Validade em dias', { name: 'dias', type: 'number', min: 1, max: 3650, value: 30, required: true })] : []))
+      prazo.addEventListener('change', atualizarPrazo); atualizarPrazo()
+      por(extra, prazo, dias)
+    } else if (a === 'creditos_cortesia' || a === 'ajustar_creditos') {
+      por(extra, campo(a === 'creditos_cortesia' ? 'Quantidade de créditos de cortesia' : 'Quantidade (negativo retira)', { name: 'quantidade', type: 'number', min: a === 'creditos_cortesia' ? 1 : -100000, max: 100000, required: true }))
+    } else por(extra)
+  }
   sel.addEventListener('change', trocar); trocar()
   const f = el('form', {}, sel, extra, motivo(), el('button', {}, 'Aplicar'))
-  formulario(f, async (d) => { for (const k of ['quantidade', 'dias']) if (k in d) d[k] = Number(d[k]); await S.api(`/v1/admin/clientes/${id}/acoes`, d); await cliente(id, 'Feito e registrado.', areaCliente) })
+  formulario(f, async (d) => { if (d.acao === 'licenca_cortesia') { d.dias = d.prazo === 'vitalicia' ? null : Number(d.dias); delete d.prazo } if ('quantidade' in d) d.quantidade = Number(d.quantidade); await S.api(`/v1/admin/clientes/${id}/acoes`, d); await cliente(id, 'Feito e registrado.', areaCliente) })
   por(areaCliente, el('button', { className: 'texto', onclick: () => clientes(areaCliente) }, 'Voltar aos clientes'), el('h1', {}, c.perfil.email), el('p', { role: 'status' }, aviso),
-    el('section', {}, el('h2', {}, 'Licença'), s ? el('dl', {}, ...[['Situação', s.bloqueada ? 'bloqueada' : s.estado.replace('_', ' ')], ['Plano', l.plano ?? 'cortesia'], ['Válida até', data(s.valida_ate, true) || 'sem vencimento'], ['Trocas no mês', `${l.trocas.usadas} de ${l.trocas.limite}`], ['Créditos', `${c.creditos.saldo} (${c.creditos.reservado} reservados)`]].flatMap(([k, v]) => [el('dt', {}, k), el('dd', {}, v)])) : el('p', {}, `Sem licença. Créditos: ${c.creditos.saldo}.`)),
+    el('section', {}, el('h2', {}, 'Licença'), s ? el('dl', {}, ...[['Situação', s.bloqueada ? 'bloqueada' : s.estado.replace('_', ' ')], ['Plano', l.plano ?? 'cortesia'], ['Válida até', s.valida_ate == null ? 'Vitalícia' : data(s.valida_ate, true)], ['Trocas no mês', `${l.trocas.usadas} de ${l.trocas.limite}`], ['Créditos', `${c.creditos.saldo} (${c.creditos.reservado} reservados)`]].flatMap(([k, v]) => [el('dt', {}, k), el('dd', {}, v)])) : el('p', {}, `Sem licença. Créditos: ${c.creditos.saldo}.`)),
     el('section', {}, el('h2', {}, 'Agir'), acoes.length ? f : el('p', {}, 'Não há ação disponível para o seu papel.')),
     el('section', {}, el('h2', {}, 'Computadores'), tabela(['Nome', 'Sistema', 'Versão', 'Ativado', 'Último uso', 'Situação'], c.computadores.map((p) => [p.nome, p.sistema, p.versao_app, data(p.ativado_em, true), data(p.visto_em, true), p.ativo ? 'ativo' : p.motivo_desativacao]))),
     el('section', {}, el('h2', {}, 'Pagamentos'), tabela(['Data', 'Plano', 'Valor', 'Referência', 'Reembolso'], c.pagamentos.map((p) => [data(p.pago_em, true), p.plano_codigo, dinheiro(p.valor_centavos, p.moeda), p.id_externo, data(p.reembolsado_em, true)]))),
@@ -152,11 +163,11 @@ async function planos(areaAba = corpo) {
   const area = el('div', {})
   const editar = (p) => {
     const f = el('form', {}, campo('Código', { name: 'codigo', value: p?.codigo ?? '', readOnly: !!p, required: true, pattern: '[a-z0-9\\-]{2,60}' }), campo('Nome', { name: 'nome', value: p?.nome ?? '', required: true }),
-      escolha('Tipo', 'tipo', [['assinatura', 'Assinatura'], ['unico', 'Pagamento único'], ['creditos', 'Pacote de créditos']], p?.tipo), escolha('Cobrança', 'intervalo', [['', 'Uma vez'], ['mes', 'Mensal'], ['ano', 'Anual']], p?.intervalo ?? (p ? '' : 'mes')),
+      escolha('Tipo', 'tipo', [...(p?.tipo === 'assinatura' ? [['assinatura', 'Assinatura (legado)']] : []), ['unico', 'Licença vitalícia (pagamento único)'], ['creditos', 'Pacote de créditos']], p?.tipo ?? 'unico'), escolha('Cobrança', 'intervalo', p?.tipo === 'assinatura' ? [['mes', 'Mensal'], ['ano', 'Anual']] : [['', 'Uma vez']], p?.intervalo ?? ''),
       escolha('Moeda', 'moeda', [['BRL', 'Real'], ['USD', 'Dólar']], p?.moeda), campo('Preço', { name: 'preco', type: 'number', step: '0.01', min: 0.5, value: p?.preco_centavos ? p.preco_centavos / 100 : '' }),
       campo('Créditos incluídos', { name: 'creditos', type: 'number', min: 0, value: p?.creditos ?? 0, required: true }), campo('Meses de atualização (só pagamento único; vazio = sem prazo)', { name: 'meses', type: 'number', min: 1, value: p?.meses_atualizacao ?? '' }),
       campo('Identificador do preço na Stripe (price_...)', { name: 'externo', value: p?.id_externo ?? '' }), campo('Ordem', { name: 'ordem', type: 'number', min: 0, value: p?.ordem ?? 0, required: true }),
-      el('label', {}, el('input', { type: 'checkbox', name: 'ativo', checked: p?.ativo ?? false }), 'À venda'), motivo(), el('button', {}, 'Salvar plano'))
+      el('label', {}, el('input', { type: 'checkbox', name: 'ativo', checked: p?.tipo !== 'assinatura' && (p?.ativo ?? false), disabled: p?.tipo === 'assinatura' }), 'À venda'), motivo(), el('button', {}, 'Salvar plano'))
     formulario(f, async (d) => {
       await S.api(`/v1/admin/planos/${encodeURIComponent(d.codigo)}`, { nome: d.nome, tipo: d.tipo, intervalo: d.intervalo || null, moeda: d.moeda, preco_centavos: d.preco ? Math.round(Number(d.preco) * 100) : null, creditos: Number(d.creditos), meses_atualizacao: d.meses ? Number(d.meses) : null, id_externo: d.externo || null, ativo: d.ativo === 'on', ordem: Number(d.ordem), motivo: d.motivo }, 'PUT')
       await planos()
@@ -177,7 +188,7 @@ async function versoes(areaAba = corpo) {
 
 async function configuracoes(areaAba = corpo) {
   const { configuracoes: lista } = await S.api('/v1/admin/configuracoes')
-  por(areaAba, ...lista.map((c) => {
+  por(areaAba, el('section', {}, el('h2', {}, 'Licenças e cortesias'), el('p', {}, 'Licenças compradas são vitalícias. Cortesias de licença ou créditos são concedidas somente de forma manual, na ficha de cada cliente.'), el('button', { className: 'leve', onclick: () => abrirAba('Clientes', clientes) }, 'Ir para clientes')), ...lista.filter(c => !['licenca_minutos', 'renovar_a_cada_s', 'tolerancia_sem_internet_s', 'creditos_cortesia'].includes(c.chave)).map((c) => {
     const f = el('form', {}, campo(c.descricao, { name: 'valor', value: String(c.valor), required: true, readOnly: eu.papel !== 'dono' }), eu.papel === 'dono' && motivo(), eu.papel === 'dono' && el('button', {}, 'Salvar'))
     const ok = el('p', { role: 'status' })
     formulario(f, async (d) => { ok.textContent = ''; await S.api(`/v1/admin/configuracoes/${c.chave}`, { valor: typeof c.valor === 'number' ? Number(d.valor) : d.valor, motivo: d.motivo }, 'PUT'); ok.textContent = 'Salvo.' })

@@ -133,8 +133,9 @@ test('administração: configuração e planos', async () => {
   assert.equal((await put('configuracoes/carencia_dias', { valor: 5, motivo: 'teste' })).status, 200)
   const p = { nome: 'Anual', tipo: 'assinatura', intervalo: 'ano', moeda: 'BRL', preco_centavos: null, creditos: 0, meses_atualizacao: null, id_externo: null, ativo: true, ordem: 1, motivo: 'teste' }
   assert.equal((await put('planos/anual', p)).status, 422, 'sem preço não ativa')
-  assert.equal((await put('planos/anual', { ...p, preco_centavos: 24000 })).status, 200)
-  assert.equal((await put('planos/anual', { ...p, preco_centavos: 24000, moeda: 'USD' })).status, 409)
+  assert.equal((await put('planos/anual', { ...p, preco_centavos: 24000 })).status, 422, 'assinatura não pode ser colocada à venda')
+  assert.equal((await put('planos/anual', { ...p, preco_centavos: 24000, ativo: false })).status, 200)
+  assert.equal((await put('planos/anual', { ...p, preco_centavos: 24000, moeda: 'USD', ativo: false })).status, 409)
   assert.ok((await chamar(l, '/v1/admin/acoes', { token: adm.token })).corpo.acoes.length >= 2)
 })
 
@@ -191,4 +192,39 @@ test('analytics: cadastros do auth, períodos, proteção administrativa e ausê
   assert.equal(trinta.corpo.cadastros, sete.corpo.cadastros + 1)
   assert.equal(trinta.corpo.trafego, null)
   assert.equal(trinta.corpo.serie.reduce((s: number, d: { cadastros: number }) => s + d.cadastros, 0), trinta.corpo.cadastros)
+})
+
+test('cortesias manuais: temporária, vitalícia, créditos, sem concessão automática', async () => {
+  const adm = await dono(), sup = await dono('suporte'), c = await criarConta(l), pago = await criarConta(l)
+  const agir = (token: string, id: string, json: object) => chamar(l, `/v1/admin/clientes/${id}/acoes`, { token, json })
+  const cortesia = { acao: 'licenca_cortesia', dias: 30, motivo: 'teste manual' }
+  const conta = async (token: string) => (await chamar(l, '/v1/conta', { token })).corpo
+  assert.equal((await conta(c.token)).licenca, null)
+  assert.equal((await agir(sup.token, c.id, cortesia)).status, 403)
+  assert.equal((await agir(adm.token, c.id, cortesia)).status, 200)
+  assert.ok((await conta(c.token)).licenca.situacao.valida_ate)
+  assert.equal((await agir(adm.token, c.id, { ...cortesia, dias: null })).status, 200)
+  assert.equal((await conta(c.token)).licenca.situacao.valida_ate, null)
+  assert.equal((await new PC('Vitalício').pedir(l, c, 'ativar')).status, 200)
+  assert.equal((await agir(adm.token, c.id, cortesia)).status, 409)
+  const credito = { acao: 'creditos_cortesia', quantidade: 12, motivo: 'bônus manual' }
+  assert.equal((await agir(sup.token, c.id, credito)).status, 403)
+  assert.equal((await agir(adm.token, c.id, credito)).status, 200)
+  assert.equal((await conta(c.token)).creditos.saldo, 12)
+  assert.equal((await agir(adm.token, c.id, { ...credito, quantidade: 0 })).status, 422)
+  const detalhe = (await chamar(l, `/v1/admin/clientes/${c.id}`, { token: adm.token })).corpo
+  assert.equal(detalhe.movimentacoes[0].tipo, 'cortesia')
+  assert.equal(detalhe.acoes[0].acao, 'creditos_cortesia')
+  await l.sql`update interno.configuracoes set valor = '99'::jsonb where chave = 'creditos_cortesia'`
+  try {
+    await comprarDireto(l, pago.id, 'unico')
+    assert.equal((await conta(pago.token)).licenca.situacao.valida_ate, null)
+    assert.equal((await conta(pago.token)).creditos.saldo, 0)
+    assert.equal((await agir(adm.token, pago.id, cortesia)).status, 409)
+    const config = (await chamar(l, '/v1/admin/configuracoes', { token: adm.token })).corpo.configuracoes
+    for (const chave of ['licenca_minutos', 'renovar_a_cada_s', 'tolerancia_sem_internet_s', 'creditos_cortesia']) {
+      assert.ok(!config.some((v: any) => v.chave === chave))
+      assert.equal((await chamar(l, `/v1/admin/configuracoes/${chave}`, { token: adm.token, metodo: 'PUT', json: { valor: 99, motivo: 'teste' } })).status, 404)
+    }
+  } finally { await l.sql`update interno.configuracoes set valor = '0'::jsonb where chave = 'creditos_cortesia'` }
 })

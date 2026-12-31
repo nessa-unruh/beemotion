@@ -136,8 +136,6 @@ async function gravarLicenca(tx: Tx, usuario: string, l: {
       cancelamento_agendado = excluded.cancelamento_agendado, atualizado_em = now()
     returning id, (xmax = 0) as nova`
   if (r.nova) {
-    const { creditos_cortesia } = await lerAjustes(tx)
-    if (creditos_cortesia > 0) await creditar(tx, usuario, 'cortesia', creditos_cortesia, 'Créditos de boas-vindas', `boas-vindas:${usuario}`)
   }
 }
 
